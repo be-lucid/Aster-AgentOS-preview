@@ -1,0 +1,11 @@
+.local-build/
+__pycache__/
+*.py[cod]
+target/
+.env
+.env.*
+*.db
+*.sqlite*
+*.log
+*.key
+*.pem

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1",
+  "profileRef": "V40-REF-WIN1",
+  "contractVersion": "v40-reference-1",
+  "checkpoints": ["PREPARE", "ACTIVATE", "CONSUME"],
+  "operations": {
+    "RISK_REVIEW": {
+      "requiredGuarantees": ["contextFence", "durableWait", "originalResult"],
+      "requiredEndpoints": [],
+      "allowedFeatureSets": [[]],
+      "modes": ["SERVING"]
+    },
+    "PURCHASE_EXECUTE": {
+      "requiredGuarantees": ["contextFence", "managedCut", "originalResult", "sourceCondition"],
+      "requiredEndpoints": ["egress_ref", "source_account_ref"],
+      "allowedFeatureSets": [[]],
+      "modes": ["SERVING"]
+    },
+    "WORK_CONTINUATION": {
+      "requiredGuarantees": ["contextFence", "managedCut", "originalResult", "workContinuation"],
+      "requiredEndpoints": ["egress_ref"],
+      "allowedFeatureSets": [[]],
+      "modes": ["SERVING"]
+    },
+    "PURCHASE_ORIGINAL_QUERY": {
+      "requiredGuarantees": ["originalResult"],
+      "requiredEndpoints": ["egress_ref", "source_account_ref"],
+      "allowedFeatureSets": [[]],
+      "modes": ["SERVING", "DRAINING", "RECOVERY_ONLY"]
+    },
+    "PURCHASE_ORIGINAL_BILLING": {
+      "requiredGuarantees": ["originalBilling"],
+      "requiredEndpoints": ["source_account_ref"],
+      "allowedFeatureSets": [[]],
+      "modes": ["SERVING", "DRAINING", "RECOVERY_ONLY"]
+    },
+    "PROVIDER_ORIGINAL_BILLING": {
+      "requiredGuarantees": ["originalBilling"],
+      "requiredEndpoints": ["provider_contract_ref"],
+      "allowedFeatureSets": [[]],
+      "modes": ["SERVING", "DRAINING", "RECOVERY_ONLY"]
+    },
+    "SERVICE_INFERENCE": {
+      "requiredGuarantees": ["contextFence", "managedCut", "originalResult"],
+      "requiredEndpoints": ["egress_ref", "provider_contract_ref"],
+      "allowedFeatureSets": [[]],
+      "modes": ["SERVING"]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "extensionId": "v40-reference-1",
+  "schemaVersion": "1",
+  "vectors": {
+    "AdoptReferenceFact": {
+      "payloadDigest": "c8133b2b2d5153648e28ad3563fc916489ff2e7da5445e4d0ed45a3df0e4b149",
+      "fingerprint": "ae2d3540459bef55bdf5b50f7da326e8eea13c0b99d552b2d8048a99da1e0f8b"
+    },
+    "RecordVerificationResult": {
+      "payloadDigest": "ad58d4250ee5499689e4ca4ef2b607fe7dd5cf4de4d5bb01a6132c2da95162fd",
+      "fingerprint": "015918c5066fa417b7715cdd2ddf0271128b5be603eb3fbf92c4cbbbcf29b8b3"
+    },
+    "AdoptWorkOutcome": {
+      "payloadDigest": "5f66524a0ab4eb58b8d35c4da94d57e6767934e80b05921cd824683eabbc6eb9",
+      "fingerprint": "1f820308f7806d8a492a666f55b34413c92ba9d5e7f0992c45e2224bc042f33a"
+    },
+    "BeginManagedCut": {
+      "payloadDigest": "ca0dc43cab96f0ef81eacd6f994523b35f8ed1b1a134d0b2745b9b36613a9b1e",
+      "fingerprint": "137d9be92aff7891eb68422b904e2f8317af2a4d67a7bd2def7284892367c080"
+    },
+    "AdoptCutWitness": {
+      "payloadDigest": "8eea52b22c249d495a493b2844d7ab06ec8d158c4c163eba96f3172c2603bbff",
+      "fingerprint": "41a15727d06da4b1382829633e08b75d4236f14b3f7701ca0230d6d5247040e3"
+    },
+    "AdoptContextWitness": {
+      "payloadDigest": "7e774e39130b92d4cfc6b2ee6afc64356b60dbe61cb46771d871e5246c670de0",
+      "fingerprint": "67f5b9cbb400d61e9c8a630b517f8a366bec32ed07f3ecdcdc8fd97c94c6696b"
+    },
+    "ReserveServiceInference": {
+      "payloadDigest": "2d2607b7717488cc32431e0d93c636ec13338db4183e368738c7f750db69a506",
+      "fingerprint": "3257b6d064e9752b51eaaabfe8868420e0ca6c859d14f350ab557e02491072d6"
+    },
+    "QueryOriginalResult": {
+      "payloadDigest": "44bd21203c1a2b128cf33049acec69ea238a2d14795e9a8fcce62ebe8b34866d",
+      "fingerprint": "05077c114db649f23e4f648178f28539a1c0c18825c18b2368d118aa19c6173d"
+    }
+  }
+}

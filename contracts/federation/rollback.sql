@@ -1,0 +1,26 @@
+-- Rollback only an empty, never enrolled migration inside a transaction.
+CREATE TEMP TABLE federation_rollback_guard(ok INTEGER CHECK(ok=1));
+INSERT INTO federation_rollback_guard SELECT CASE WHEN NOT EXISTS(SELECT 1 FROM federation_local) THEN 1 ELSE 0 END;
+DROP TABLE federation_query_intents;
+DROP TABLE federation_disposition_holds;
+DROP TABLE federation_tombstones;
+DROP TABLE federation_settlement_applications;
+DROP TABLE federation_settlements;
+DROP TABLE federation_freezes;
+DROP TABLE federation_evidence;
+DROP TABLE federation_grant_imports;
+DROP TABLE federation_grants;
+DROP TABLE delegation_slices;
+DROP TABLE delegation_obligations;
+DROP TABLE delegated_child_origins;
+DROP TABLE delegations;
+DROP TABLE federation_disputes;
+DROP TABLE federation_deliveries;
+DROP TABLE federation_outbox;
+DROP TABLE federation_stream_heads;
+DROP TABLE federation_inbox;
+DROP TABLE federation_peer_heads;
+DROP TABLE federation_peers;
+DROP TABLE federation_local;
+DROP TABLE federation_schema;
+DROP TABLE federation_rollback_guard;

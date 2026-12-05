@@ -1,0 +1,14 @@
+{
+  "s1": {
+    "interfaceVersion": "evidence-check/1",
+    "ruleProfile": "BASELINE_ORDER",
+    "admissibleOperationContractRefs": ["native.read.1"],
+    "bounds": { "maxCandidates": "2", "maxReads": "1" }
+  },
+  "s2": {
+    "interfaceVersion": "evidence-check/1",
+    "ruleProfile": "INDEPENDENT_CHECK_FIRST",
+    "admissibleOperationContractRefs": ["native.read.1"],
+    "bounds": { "maxCandidates": "2", "maxReads": "1" }
+  }
+}

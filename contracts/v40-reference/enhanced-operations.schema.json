@@ -1,0 +1,323 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agentos:v40-reference:enhanced-operations:1",
+  "title": "V40-REF-WIN1 enhanced operation candidates",
+  "$defs": {
+    "ContinuationLedgerBasis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ledgerWatermark",
+        "originalCommandRefs",
+        "actionRefs",
+        "attemptRefs",
+        "claimRefs",
+        "reservationRefs",
+        "obligationRefs"
+      ],
+      "properties": {
+        "ledgerWatermark": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Qty"},
+        "originalCommandRefs": {
+          "type": "array",
+          "items": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+          "maxItems": 128,
+          "uniqueItems": true
+        },
+        "actionRefs": {
+          "type": "array",
+          "items": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+          "maxItems": 128,
+          "uniqueItems": true
+        },
+        "attemptRefs": {
+          "type": "array",
+          "items": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+          "maxItems": 128,
+          "uniqueItems": true
+        },
+        "claimRefs": {
+          "type": "array",
+          "items": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+          "maxItems": 128,
+          "uniqueItems": true
+        },
+        "reservationRefs": {
+          "type": "array",
+          "items": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+          "maxItems": 128,
+          "uniqueItems": true
+        },
+        "obligationRefs": {
+          "type": "array",
+          "items": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+          "maxItems": 128,
+          "uniqueItems": true
+        }
+      }
+    },
+    "AdmitAttempt": {
+      "properties": {
+        "payloadType": {"const":"AdmitAttempt"},
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "actionRef",
+            "attemptId",
+            "purpose",
+            "mappedRequestRef",
+            "bindingRef",
+            "previousAttemptRefs",
+            "retryProofRefs",
+            "executionEpoch",
+            "contextEpoch",
+            "dependencySetDigest"
+          ],
+          "properties": {
+            "actionRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+            "attemptId": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Id"},
+            "purpose": {"const":"EXECUTE"},
+            "mappedRequestRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+            "bindingRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+            "previousAttemptRefs": {
+              "type": "array",
+              "items": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+              "maxItems": 128,
+              "uniqueItems": true
+            },
+            "retryProofRefs": {
+              "type": "array",
+              "items": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+              "maxItems": 128,
+              "uniqueItems": true
+            },
+            "executionEpoch": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Qty"},
+            "contextEpoch": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Qty"},
+            "dependencySetDigest": {
+              "allOf": [
+                {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Digest"},
+                {"properties":{"kind":{"const":"DEPENDENCY_SET"}}}
+              ]
+            },
+            "occurrenceRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"}
+          }
+        },
+        "expectedVersions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["domain","action","binding"],
+          "properties": {
+            "domain": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "action": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "binding": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"}
+          }
+        }
+      }
+    },
+    "RecordAdaptiveRound": {
+      "properties": {
+        "payloadType": {"const":"RecordAdaptiveRound"},
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["decisionRef","evaluationRef","roundRef","gapRef","progressRefs","roundDeadline"],
+          "properties": {
+            "decisionRef": {"$ref":"urn:agentos:adapt-1:commands#/$defs/PayloadRecordAdaptiveRound/properties/decisionRef"},
+            "evaluationRef": {
+              "$ref": "urn:agentos:adapt-1:commands#/$defs/PayloadRecordAdaptiveRound/properties/evaluationRef"
+            },
+            "roundRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+            "gapRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+            "progressRefs": {
+              "type": "array",
+              "items": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+              "maxItems": 128,
+              "uniqueItems": true
+            },
+            "roundDeadline": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Instant"},
+            "originalWitnessRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+            "authorityFactRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"}
+          },
+          "dependentRequired": {"originalWitnessRef":["authorityFactRef"],"authorityFactRef":["originalWitnessRef"]}
+        },
+        "expectedVersions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["domain","work","coordination","round"],
+          "properties": {
+            "domain": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "work": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "coordination": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "round": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"}
+          }
+        }
+      }
+    },
+    "PrepareContinuation": {
+      "properties": {
+        "payloadType": {"const":"PrepareContinuation"},
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["manifest","basis"],
+          "properties": {
+            "manifest": {"$ref":"urn:agentos:hetero-1:commands#/$defs/ContinuationManifest"},
+            "basis": {"$ref":"#/$defs/ContinuationLedgerBasis"}
+          }
+        },
+        "expectedVersions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["domain","work","contract","plan","oldBinding","continuationHead","control","context"],
+          "properties": {
+            "domain": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "work": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "contract": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "plan": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "oldBinding": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "continuationHead": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "control": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "context": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"}
+          }
+        }
+      }
+    },
+    "CommitContinuation": {
+      "properties": {
+        "payloadType": {"const":"CommitContinuation"},
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "continuationRef",
+            "manifestDigest",
+            "targetRunId",
+            "recoveryWitnessRefs",
+            "basisDigest",
+            "ledgerWatermark"
+          ],
+          "properties": {
+            "continuationRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+            "manifestDigest": {
+              "allOf": [
+                {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Digest"},
+                {"properties":{"kind":{"const":"CONTINUATION_MANIFEST"}}}
+              ]
+            },
+            "targetRunId": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Id"},
+            "recoveryWitnessRefs": {
+              "$ref": "urn:agentos:hetero-1:commands#/$defs/PayloadCommitContinuation/properties/recoveryWitnessRefs"
+            },
+            "basisDigest": {
+              "allOf": [
+                {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Digest"},
+                {"properties":{"kind":{"const":"CONTINUATION_BASIS"}}}
+              ]
+            },
+            "ledgerWatermark": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Qty"}
+          }
+        },
+        "expectedVersions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "domain",
+            "continuation",
+            "work",
+            "contract",
+            "plan",
+            "oldBinding",
+            "control",
+            "context",
+            "qualification"
+          ],
+          "properties": {
+            "domain": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "continuation": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "work": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "contract": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "plan": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "oldBinding": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "control": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "context": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "qualification": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"}
+          }
+        }
+      }
+    },
+    "ConfirmEnvironment": {
+      "properties": {
+        "payloadType": {"const":"ConfirmEnvironment"},
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "bindingRef",
+            "appliedReceiptRef",
+            "prepareDispatchRef",
+            "environmentEpoch",
+            "contextEpoch",
+            "manifestDigest",
+            "contextProjectionWitnessRef"
+          ],
+          "properties": {
+            "bindingRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+            "appliedReceiptRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+            "prepareDispatchRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+            "environmentEpoch": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Qty"},
+            "contextEpoch": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Qty"},
+            "manifestDigest": {
+              "allOf": [
+                {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Digest"},
+                {"properties":{"kind":{"const":"CONTINUATION_MANIFEST"}}}
+              ]
+            },
+            "contextProjectionWitnessRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"}
+          }
+        },
+        "expectedVersions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["domain","binding","control","context","environment"],
+          "properties": {
+            "domain": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "binding": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "control": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "context": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "environment": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"}
+          }
+        }
+      }
+    },
+    "ActivateBinding": {
+      "properties": {
+        "payloadType": {"const":"ActivateBinding"},
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["bindingRef","confirmationRef","prepareDispatchRef","environmentEpoch","contextEpoch"],
+          "properties": {
+            "bindingRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+            "confirmationRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+            "prepareDispatchRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+            "environmentEpoch": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Qty"},
+            "contextEpoch": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Qty"}
+          }
+        },
+        "expectedVersions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["domain","binding","control","context","environment","qualification"],
+          "properties": {
+            "domain": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "binding": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "control": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "context": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "environment": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"},
+            "qualification": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Version"}
+          }
+        }
+      }
+    }
+  }
+}

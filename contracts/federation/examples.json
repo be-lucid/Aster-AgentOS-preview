@@ -1,0 +1,1294 @@
+{
+  "commands": [
+    {
+      "protocolVersion": "agentos/1",
+      "extensionId": "federation-1",
+      "schemaVersion": "1",
+      "requestId": "f1",
+      "targetRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "d"
+      },
+      "expectedVersions": {
+        "domain": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "d"
+          },
+          "revision": "0"
+        },
+        "peerHead": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        }
+      },
+      "payloadType": "RegisterFederationPeer",
+      "payload": {
+        "peer": {
+          "peerDomain": "x",
+          "stableAuthority": "x",
+          "installationId": "00000000000000000000000000000000",
+          "authorityEpoch": "1",
+          "revision": "0",
+          "state": "ACTIVE",
+          "keys": [
+            {
+              "keyId": "x",
+              "publicKeyHex": "0000000000000000000000000000000000000000000000000000000000000000",
+              "notAfter": "2026-11-03T00:00:00.000Z"
+            }
+          ],
+          "qualification": "DEV_BOUNDED",
+          "assessorRef": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "evidenceRefs": [],
+          "validUntil": "2026-11-03T00:00:00.000Z",
+          "protocolDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+          "retentionDays": "0",
+          "queryWindowDays": "0",
+          "maxClockSkewSeconds": "0"
+        },
+        "approvalRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        }
+      },
+      "payloadDigest": {
+        "kind": "COMMAND_PAYLOAD",
+        "schemaVersion": "1",
+        "algorithm": "SHA-256",
+        "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "deadline": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "protocolVersion": "agentos/1",
+      "extensionId": "federation-1",
+      "schemaVersion": "1",
+      "requestId": "f2",
+      "targetRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "d"
+      },
+      "expectedVersions": {
+        "domain": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "d"
+          },
+          "revision": "0"
+        },
+        "parent": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        },
+        "contract": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        },
+        "allocation": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        },
+        "dispositionAllocation": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        },
+        "peerHead": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        }
+      },
+      "payloadType": "OfferDelegation",
+      "payload": {
+        "delegationId": "x",
+        "peerDomain": "x",
+        "peerRevision": "0",
+        "contract": {
+          "parentRef": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "businessObligationRef": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "parentContractRevision": "0",
+          "targetDomain": "x",
+          "targetOwnerId": "x",
+          "childContract": {
+            "mode": "DISCOVERY",
+            "purpose": "x",
+            "goal": "x",
+            "nonGoals": [],
+            "ownerRef": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "dataScope": {
+              "allowedRefs": [],
+              "purposes": []
+            },
+            "toolScope": {
+              "allowedRefs": [],
+              "purposes": []
+            },
+            "modelScope": {
+              "allowedRefs": [],
+              "purposes": []
+            },
+            "delegationScope": {
+              "allowedPrincipals": [],
+              "maxDepth": "0",
+              "maxChildren": "0"
+            },
+            "resourceLimits": [],
+            "deadline": "2026-11-03T00:00:00.000Z",
+            "stopConditions": [],
+            "criteria": [],
+            "closeRules": {
+              "requireAcceptedDelivery": true,
+              "allowUnresolvedWithOwner": true
+            },
+            "recoveryPolicy": {
+              "ownerRef": {
+                "tenantId": "t",
+                "authorityDomain": "d",
+                "objectId": "x"
+              },
+              "queryContractRef": {
+                "tenantId": "t",
+                "authorityDomain": "d",
+                "objectId": "x"
+              },
+              "maxAutomaticQueries": "0",
+              "queryReserve": []
+            },
+            "amendmentRules": {
+              "decisionRole": "x",
+              "requireImpactReview": true
+            },
+            "adaptiveBounds": {
+              "maxCandidates": "0",
+              "maxNoProgressRounds": "0",
+              "maxChildDepth": "0",
+              "maxChildren": "0"
+            }
+          },
+          "slices": [
+            {
+              "allocationRef": {
+                "tenantId": "t",
+                "authorityDomain": "d",
+                "objectId": "x"
+              },
+              "dimension": "MODEL",
+              "unit": "x",
+              "amount": "0"
+            }
+          ],
+          "disclosureRefs": [],
+          "dispositionAllocationRef": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "dispositionOwnerRef": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "dispositionReserve": "0",
+          "maxDepth": "1",
+          "maxChildren": "0",
+          "resultKind": "REPORT_ONLY",
+          "offlineSeconds": "0",
+          "notAfter": "2026-11-03T00:00:00.000Z"
+        },
+        "approvalRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        }
+      },
+      "payloadDigest": {
+        "kind": "COMMAND_PAYLOAD",
+        "schemaVersion": "1",
+        "algorithm": "SHA-256",
+        "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "deadline": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "protocolVersion": "agentos/1",
+      "extensionId": "federation-1",
+      "schemaVersion": "1",
+      "requestId": "f3",
+      "targetRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "d"
+      },
+      "expectedVersions": {
+        "domain": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "d"
+          },
+          "revision": "0"
+        },
+        "inbox": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        },
+        "peerHead": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        },
+        "dispositionAllocation": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        }
+      },
+      "payloadType": "PrepareDelegation",
+      "payload": {
+        "messageId": "x",
+        "ownerRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "dispositionAllocationRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "dispositionReserve": "0",
+        "approvalRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        }
+      },
+      "payloadDigest": {
+        "kind": "COMMAND_PAYLOAD",
+        "schemaVersion": "1",
+        "algorithm": "SHA-256",
+        "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "deadline": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "protocolVersion": "agentos/1",
+      "extensionId": "federation-1",
+      "schemaVersion": "1",
+      "requestId": "f4",
+      "targetRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "d"
+      },
+      "expectedVersions": {
+        "domain": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "d"
+          },
+          "revision": "0"
+        },
+        "delegation": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        },
+        "parent": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        },
+        "peerHead": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        }
+      },
+      "payloadType": "GrantDelegation",
+      "payload": {
+        "messageId": "x",
+        "delegationRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        }
+      },
+      "payloadDigest": {
+        "kind": "COMMAND_PAYLOAD",
+        "schemaVersion": "1",
+        "algorithm": "SHA-256",
+        "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "deadline": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "protocolVersion": "agentos/1",
+      "extensionId": "federation-1",
+      "schemaVersion": "1",
+      "requestId": "f5",
+      "targetRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "d"
+      },
+      "expectedVersions": {
+        "domain": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "d"
+          },
+          "revision": "0"
+        },
+        "delegation": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        },
+        "peerHead": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        }
+      },
+      "payloadType": "ActivateDelegation",
+      "payload": {
+        "messageId": "x",
+        "delegationRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        }
+      },
+      "payloadDigest": {
+        "kind": "COMMAND_PAYLOAD",
+        "schemaVersion": "1",
+        "algorithm": "SHA-256",
+        "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "deadline": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "protocolVersion": "agentos/1",
+      "extensionId": "federation-1",
+      "schemaVersion": "1",
+      "requestId": "f6",
+      "targetRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "d"
+      },
+      "expectedVersions": {
+        "domain": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "d"
+          },
+          "revision": "0"
+        },
+        "delegation": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        }
+      },
+      "payloadType": "RequestDelegationStop",
+      "payload": {
+        "delegationRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "reason": "x"
+      },
+      "payloadDigest": {
+        "kind": "COMMAND_PAYLOAD",
+        "schemaVersion": "1",
+        "algorithm": "SHA-256",
+        "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "deadline": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "protocolVersion": "agentos/1",
+      "extensionId": "federation-1",
+      "schemaVersion": "1",
+      "requestId": "f7",
+      "targetRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "d"
+      },
+      "expectedVersions": {
+        "domain": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "d"
+          },
+          "revision": "0"
+        },
+        "inbox": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        },
+        "peerHead": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        }
+      },
+      "payloadType": "ApplyDelegationStop",
+      "payload": {
+        "messageId": "x"
+      },
+      "payloadDigest": {
+        "kind": "COMMAND_PAYLOAD",
+        "schemaVersion": "1",
+        "algorithm": "SHA-256",
+        "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "deadline": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "protocolVersion": "agentos/1",
+      "extensionId": "federation-1",
+      "schemaVersion": "1",
+      "requestId": "f8",
+      "targetRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "d"
+      },
+      "expectedVersions": {
+        "domain": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "d"
+          },
+          "revision": "0"
+        },
+        "delegation": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        },
+        "peerHead": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        }
+      },
+      "payloadType": "RecordDelegationEvidence",
+      "payload": {
+        "messageId": "x",
+        "evidence": {
+          "delegationId": "x",
+          "childRef": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "grantId": "x",
+          "contractDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+          "kind": "RESULT",
+          "artifactRef": {
+            "ref": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "digest": {
+              "kind": "COMMAND_PAYLOAD",
+              "schemaVersion": "1",
+              "algorithm": "SHA-256",
+              "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "sizeBytes": "0",
+            "mediaType": "x",
+            "storageVersion": "x"
+          },
+          "sourceRevision": "0",
+          "sourceIdentity": "x",
+          "resultPackage": {
+            "packageRef": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "childRef": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "grantId": "x",
+            "contractDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+            "resultCriteriaRevision": "0",
+            "expectedResultContractDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+            "artifactRefs": [
+              {
+                "ref": {
+                  "tenantId": "t",
+                  "authorityDomain": "d",
+                  "objectId": "x"
+                },
+                "digest": {
+                  "kind": "COMMAND_PAYLOAD",
+                  "schemaVersion": "1",
+                  "algorithm": "SHA-256",
+                  "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+                },
+                "sizeBytes": "0",
+                "mediaType": "x",
+                "storageVersion": "x"
+              }
+            ],
+            "sourceUsageRefs": [],
+            "sourceWatermark": "0",
+            "unresolvedRefs": [],
+            "ownerRefs": []
+          }
+        }
+      },
+      "payloadDigest": {
+        "kind": "COMMAND_PAYLOAD",
+        "schemaVersion": "1",
+        "algorithm": "SHA-256",
+        "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "deadline": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "protocolVersion": "agentos/1",
+      "extensionId": "federation-1",
+      "schemaVersion": "1",
+      "requestId": "f9",
+      "targetRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "d"
+      },
+      "expectedVersions": {
+        "domain": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "d"
+          },
+          "revision": "0"
+        },
+        "delegation": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        }
+      },
+      "payloadType": "FreezeDelegationSlice",
+      "payload": {
+        "delegationRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        }
+      },
+      "payloadDigest": {
+        "kind": "COMMAND_PAYLOAD",
+        "schemaVersion": "1",
+        "algorithm": "SHA-256",
+        "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "deadline": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "protocolVersion": "agentos/1",
+      "extensionId": "federation-1",
+      "schemaVersion": "1",
+      "requestId": "f10",
+      "targetRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "d"
+      },
+      "expectedVersions": {
+        "domain": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "d"
+          },
+          "revision": "0"
+        },
+        "delegation": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        }
+      },
+      "payloadType": "SealDelegationSettlement",
+      "payload": {
+        "delegationRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "closureEvidenceRefs": []
+      },
+      "payloadDigest": {
+        "kind": "COMMAND_PAYLOAD",
+        "schemaVersion": "1",
+        "algorithm": "SHA-256",
+        "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "deadline": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "protocolVersion": "agentos/1",
+      "extensionId": "federation-1",
+      "schemaVersion": "1",
+      "requestId": "f11",
+      "targetRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "d"
+      },
+      "expectedVersions": {
+        "domain": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "d"
+          },
+          "revision": "0"
+        },
+        "delegation": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        },
+        "peerHead": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        }
+      },
+      "payloadType": "ApplyDelegationSettlement",
+      "payload": {
+        "messageId": "x",
+        "delegationRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        }
+      },
+      "payloadDigest": {
+        "kind": "COMMAND_PAYLOAD",
+        "schemaVersion": "1",
+        "algorithm": "SHA-256",
+        "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "deadline": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "protocolVersion": "agentos/1",
+      "extensionId": "federation-1",
+      "schemaVersion": "1",
+      "requestId": "f12",
+      "targetRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "d"
+      },
+      "expectedVersions": {
+        "domain": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "d"
+          },
+          "revision": "0"
+        },
+        "delegation": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        },
+        "allocation": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "revision": "0"
+        }
+      },
+      "payloadType": "QueryDelegationOriginal",
+      "payload": {
+        "delegationRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "purpose": "x",
+        "queryAllocationRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        }
+      },
+      "payloadDigest": {
+        "kind": "COMMAND_PAYLOAD",
+        "schemaVersion": "1",
+        "algorithm": "SHA-256",
+        "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "deadline": "2026-11-03T00:00:00.000Z"
+    }
+  ],
+  "messages": [
+    {
+      "schemaVersion": "1",
+      "tenant": "x",
+      "senderDomain": "alpha",
+      "receiverDomain": "beta",
+      "senderInstallationId": "00000000000000000000000000000000",
+      "authorityEpoch": "1",
+      "logicalStreamId": "x",
+      "streamSeq": "1",
+      "messageId": "m1",
+      "kind": "OFFER",
+      "delegationId": "x",
+      "causationId": "x",
+      "payloadDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "issuedAt": "2026-11-02T00:00:00.000Z",
+      "notAfter": "2026-11-03T00:00:00.000Z",
+      "protocol": "agentos-federation/1",
+      "payload": {
+        "delegationId": "x",
+        "contract": {
+          "parentRef": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "businessObligationRef": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "parentContractRevision": "0",
+          "targetDomain": "x",
+          "targetOwnerId": "x",
+          "childContract": {
+            "mode": "DISCOVERY",
+            "purpose": "x",
+            "goal": "x",
+            "nonGoals": [],
+            "ownerRef": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "dataScope": {
+              "allowedRefs": [],
+              "purposes": []
+            },
+            "toolScope": {
+              "allowedRefs": [],
+              "purposes": []
+            },
+            "modelScope": {
+              "allowedRefs": [],
+              "purposes": []
+            },
+            "delegationScope": {
+              "allowedPrincipals": [],
+              "maxDepth": "0",
+              "maxChildren": "0"
+            },
+            "resourceLimits": [],
+            "deadline": "2026-11-03T00:00:00.000Z",
+            "stopConditions": [],
+            "criteria": [],
+            "closeRules": {
+              "requireAcceptedDelivery": true,
+              "allowUnresolvedWithOwner": true
+            },
+            "recoveryPolicy": {
+              "ownerRef": {
+                "tenantId": "t",
+                "authorityDomain": "d",
+                "objectId": "x"
+              },
+              "queryContractRef": {
+                "tenantId": "t",
+                "authorityDomain": "d",
+                "objectId": "x"
+              },
+              "maxAutomaticQueries": "0",
+              "queryReserve": []
+            },
+            "amendmentRules": {
+              "decisionRole": "x",
+              "requireImpactReview": true
+            },
+            "adaptiveBounds": {
+              "maxCandidates": "0",
+              "maxNoProgressRounds": "0",
+              "maxChildDepth": "0",
+              "maxChildren": "0"
+            }
+          },
+          "slices": [
+            {
+              "allocationRef": {
+                "tenantId": "t",
+                "authorityDomain": "d",
+                "objectId": "x"
+              },
+              "dimension": "MODEL",
+              "unit": "x",
+              "amount": "0"
+            }
+          ],
+          "disclosureRefs": [],
+          "dispositionAllocationRef": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "dispositionOwnerRef": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "dispositionReserve": "0",
+          "maxDepth": "1",
+          "maxChildren": "0",
+          "resultKind": "REPORT_ONLY",
+          "offlineSeconds": "0",
+          "notAfter": "2026-11-03T00:00:00.000Z"
+        },
+        "contractDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+        "vectorDigest": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schemaVersion": "1",
+      "tenant": "x",
+      "senderDomain": "alpha",
+      "receiverDomain": "beta",
+      "senderInstallationId": "00000000000000000000000000000000",
+      "authorityEpoch": "1",
+      "logicalStreamId": "x",
+      "streamSeq": "1",
+      "messageId": "m2",
+      "kind": "PREPARED",
+      "delegationId": "x",
+      "causationId": "x",
+      "payloadDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "issuedAt": "2026-11-02T00:00:00.000Z",
+      "notAfter": "2026-11-03T00:00:00.000Z",
+      "protocol": "agentos-federation/1",
+      "payload": {
+        "delegationId": "x",
+        "offerDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+        "childRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "contractDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+        "vectorDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+        "ownerId": "x"
+      }
+    },
+    {
+      "schemaVersion": "1",
+      "tenant": "x",
+      "senderDomain": "alpha",
+      "receiverDomain": "beta",
+      "senderInstallationId": "00000000000000000000000000000000",
+      "authorityEpoch": "1",
+      "logicalStreamId": "x",
+      "streamSeq": "1",
+      "messageId": "m3",
+      "kind": "GRANT",
+      "delegationId": "x",
+      "causationId": "x",
+      "payloadDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "issuedAt": "2026-11-02T00:00:00.000Z",
+      "notAfter": "2026-11-03T00:00:00.000Z",
+      "protocol": "agentos-federation/1",
+      "payload": {
+        "delegationId": "x",
+        "grantId": "x",
+        "offerDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+        "preparedDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+        "childRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "contractDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+        "vectorDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+        "slices": [
+          {
+            "allocationRef": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "dimension": "MODEL",
+            "unit": "x",
+            "amount": "0"
+          }
+        ],
+        "notAfter": "2026-11-03T00:00:00.000Z"
+      }
+    },
+    {
+      "schemaVersion": "1",
+      "tenant": "x",
+      "senderDomain": "alpha",
+      "receiverDomain": "beta",
+      "senderInstallationId": "00000000000000000000000000000000",
+      "authorityEpoch": "1",
+      "logicalStreamId": "x",
+      "streamSeq": "1",
+      "messageId": "m4",
+      "kind": "ACTIVATED",
+      "delegationId": "x",
+      "causationId": "x",
+      "payloadDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "issuedAt": "2026-11-02T00:00:00.000Z",
+      "notAfter": "2026-11-03T00:00:00.000Z",
+      "protocol": "agentos-federation/1",
+      "payload": {
+        "delegationId": "x",
+        "grantId": "x",
+        "childRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "importDigest": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "schemaVersion": "1",
+      "tenant": "x",
+      "senderDomain": "alpha",
+      "receiverDomain": "beta",
+      "senderInstallationId": "00000000000000000000000000000000",
+      "authorityEpoch": "1",
+      "logicalStreamId": "x",
+      "streamSeq": "1",
+      "messageId": "m5",
+      "kind": "STOP",
+      "delegationId": "x",
+      "causationId": "x",
+      "payloadDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "issuedAt": "2026-11-02T00:00:00.000Z",
+      "notAfter": "2026-11-03T00:00:00.000Z",
+      "protocol": "agentos-federation/1",
+      "payload": {
+        "delegationId": "x",
+        "controlRevision": "0",
+        "reason": "x"
+      }
+    },
+    {
+      "schemaVersion": "1",
+      "tenant": "x",
+      "senderDomain": "alpha",
+      "receiverDomain": "beta",
+      "senderInstallationId": "00000000000000000000000000000000",
+      "authorityEpoch": "1",
+      "logicalStreamId": "x",
+      "streamSeq": "1",
+      "messageId": "m6",
+      "kind": "STOP_APPLIED",
+      "delegationId": "x",
+      "causationId": "x",
+      "payloadDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "issuedAt": "2026-11-02T00:00:00.000Z",
+      "notAfter": "2026-11-03T00:00:00.000Z",
+      "protocol": "agentos-federation/1",
+      "payload": {
+        "delegationId": "x",
+        "controlRevision": "0",
+        "admissionBlocked": true,
+        "workersExited": true,
+        "sourceGateFrozen": true,
+        "costFinal": true,
+        "unresolvedRefs": []
+      }
+    },
+    {
+      "schemaVersion": "1",
+      "tenant": "x",
+      "senderDomain": "alpha",
+      "receiverDomain": "beta",
+      "senderInstallationId": "00000000000000000000000000000000",
+      "authorityEpoch": "1",
+      "logicalStreamId": "x",
+      "streamSeq": "1",
+      "messageId": "m7",
+      "kind": "EVIDENCE",
+      "delegationId": "x",
+      "causationId": "x",
+      "payloadDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "issuedAt": "2026-11-02T00:00:00.000Z",
+      "notAfter": "2026-11-03T00:00:00.000Z",
+      "protocol": "agentos-federation/1",
+      "payload": {
+        "delegationId": "x",
+        "childRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "grantId": "x",
+        "contractDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+        "kind": "RESULT",
+        "artifactRef": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "digest": {
+            "kind": "COMMAND_PAYLOAD",
+            "schemaVersion": "1",
+            "algorithm": "SHA-256",
+            "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "sizeBytes": "0",
+          "mediaType": "x",
+          "storageVersion": "x"
+        },
+        "sourceRevision": "0",
+        "sourceIdentity": "x",
+        "resultPackage": {
+          "packageRef": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "childRef": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "grantId": "x",
+          "contractDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+          "resultCriteriaRevision": "0",
+          "expectedResultContractDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+          "artifactRefs": [
+            {
+              "ref": {
+                "tenantId": "t",
+                "authorityDomain": "d",
+                "objectId": "x"
+              },
+              "digest": {
+                "kind": "COMMAND_PAYLOAD",
+                "schemaVersion": "1",
+                "algorithm": "SHA-256",
+                "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+              },
+              "sizeBytes": "0",
+              "mediaType": "x",
+              "storageVersion": "x"
+            }
+          ],
+          "sourceUsageRefs": [],
+          "sourceWatermark": "0",
+          "unresolvedRefs": [],
+          "ownerRefs": []
+        }
+      }
+    },
+    {
+      "schemaVersion": "1",
+      "tenant": "x",
+      "senderDomain": "alpha",
+      "receiverDomain": "beta",
+      "senderInstallationId": "00000000000000000000000000000000",
+      "authorityEpoch": "1",
+      "logicalStreamId": "x",
+      "streamSeq": "1",
+      "messageId": "m8",
+      "kind": "SETTLEMENT",
+      "delegationId": "x",
+      "causationId": "x",
+      "payloadDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "issuedAt": "2026-11-02T00:00:00.000Z",
+      "notAfter": "2026-11-03T00:00:00.000Z",
+      "protocol": "agentos-federation/1",
+      "payload": {
+        "delegationId": "x",
+        "grantId": "x",
+        "settlementId": "x",
+        "childRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "contractDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+        "vectorDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+        "finalVector": [
+          {
+            "allocationRef": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "dimension": "MODEL",
+            "unit": "x",
+            "amount": "0",
+            "charged": "0",
+            "unusedReturn": "0",
+            "overrun": "0",
+            "usageRefs": []
+          }
+        ],
+        "freezeRevision": "0",
+        "closedEpoch": "0",
+        "futureReject": true,
+        "unresolvedRefs": [],
+        "downstreamRefs": [],
+        "closureEvidenceRefs": [],
+        "owners": []
+      }
+    },
+    {
+      "schemaVersion": "1",
+      "tenant": "x",
+      "senderDomain": "alpha",
+      "receiverDomain": "beta",
+      "senderInstallationId": "00000000000000000000000000000000",
+      "authorityEpoch": "1",
+      "logicalStreamId": "x",
+      "streamSeq": "1",
+      "messageId": "m9",
+      "kind": "QUERY",
+      "delegationId": "x",
+      "causationId": "x",
+      "payloadDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "issuedAt": "2026-11-02T00:00:00.000Z",
+      "notAfter": "2026-11-03T00:00:00.000Z",
+      "protocol": "agentos-federation/1",
+      "payload": {
+        "delegationId": "x",
+        "purpose": "x",
+        "queryId": "x"
+      }
+    }
+  ]
+}

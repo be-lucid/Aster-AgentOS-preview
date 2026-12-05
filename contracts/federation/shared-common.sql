@@ -1,0 +1,16 @@
+PRAGMA journal_mode=WAL;
+PRAGMA synchronous=FULL;
+PRAGMA foreign_keys=ON;
+PRAGMA trusted_schema=OFF;
+CREATE TABLE IF NOT EXISTS authority_installation(installation_key INTEGER PRIMARY KEY CHECK(installation_key=1),installation_id TEXT NOT NULL CHECK(length(installation_id)=32));
+CREATE TABLE IF NOT EXISTS shared_meta(singleton INTEGER PRIMARY KEY CHECK(singleton=1),role TEXT NOT NULL,issuer TEXT NOT NULL,tenant TEXT NOT NULL,scope TEXT NOT NULL,account TEXT NOT NULL,public_key TEXT NOT NULL,mode TEXT NOT NULL CHECK(mode IN('SERVING','RECOVERY_ONLY')),revision INTEGER NOT NULL CHECK(revision>=0));
+CREATE TABLE IF NOT EXISTS shared_requests(actor TEXT NOT NULL,request_id TEXT NOT NULL,fingerprint TEXT NOT NULL,result BLOB NOT NULL,PRIMARY KEY(actor,request_id));
+CREATE TRIGGER IF NOT EXISTS shared_requests_no_update BEFORE UPDATE ON shared_requests BEGIN SELECT RAISE(ABORT,'immutable shared result'); END;
+CREATE TRIGGER IF NOT EXISTS shared_requests_no_delete BEFORE DELETE ON shared_requests BEGIN SELECT RAISE(ABORT,'retain shared original identity'); END;
+CREATE TRIGGER IF NOT EXISTS shared_install_no_update BEFORE UPDATE ON authority_installation BEGIN SELECT RAISE(ABORT,'immutable shared installation'); END;
+CREATE TRIGGER IF NOT EXISTS shared_install_no_delete BEFORE DELETE ON authority_installation BEGIN SELECT RAISE(ABORT,'immutable shared installation'); END;
+CREATE TABLE IF NOT EXISTS shared_trust(name TEXT PRIMARY KEY,body BLOB NOT NULL);
+CREATE TRIGGER IF NOT EXISTS shared_trust_no_update BEFORE UPDATE ON shared_trust BEGIN SELECT RAISE(ABORT,'immutable shared source pin'); END;
+CREATE TRIGGER IF NOT EXISTS shared_trust_no_delete BEFORE DELETE ON shared_trust BEGIN SELECT RAISE(ABORT,'retain shared source pin'); END;
+CREATE TABLE IF NOT EXISTS shared_clock(singleton INTEGER PRIMARY KEY CHECK(singleton=1),seconds INTEGER NOT NULL CHECK(seconds>=0));
+CREATE TABLE IF NOT EXISTS shared_schema(version TEXT PRIMARY KEY CHECK(version='shared-authority/1'),ddl_digest TEXT NOT NULL);

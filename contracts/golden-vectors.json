@@ -1,0 +1,149 @@
+{
+  "oracle": "Node.js ECMAScript JSON.stringify and UTF-16 Object.keys.sort; fixed fixtures",
+  "nodeVersion": "v24.14.1",
+  "vectors": [
+    {
+      "id": "JCS-1",
+      "raw": "{}",
+      "canonical": "{}",
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    {
+      "id": "JCS-2",
+      "raw": "{\"z\":\"\\n\\t\\\"\\\\\",\"a\":\"9007199254740993\"}",
+      "canonical": "{\"a\":\"9007199254740993\",\"z\":\"\\n\\t\\\"\\\\\"}",
+      "sha256": "36215d7fcf51983bc225ab864d9143005299937116de5b88acd40bfc2c690361"
+    },
+    {
+      "id": "JCS-3",
+      "raw": "{\"\":\"bmp\",\"😀\":\"astral\",\"amount\":\"9223372036854775807\"}",
+      "canonical": "{\"amount\":\"9223372036854775807\",\"😀\":\"astral\",\"\":\"bmp\"}",
+      "sha256": "7d5c520f92895e371c1b7483d551b28a759cbddefdb3fd4f5c02391fc057e173"
+    },
+    {
+      "id": "JCS-4",
+      "raw": "{\"literal\":\"é\",\"combining\":\"é\",\"values\":[true,false,null,0,9007199254740991]}",
+      "canonical": "{\"combining\":\"é\",\"literal\":\"é\",\"values\":[true,false,null,0,9007199254740991]}",
+      "sha256": "e9378467961c0e287afd5af5aaf5dc8aa9968b3212552c8af1f2b2d432b90748"
+    },
+    {
+      "id": "JCS-5",
+      "raw": "{\"kind\":\"COMMAND_PAYLOAD\",\"protocolVersion\":\"agentos/1\",\"schemaVersion\":\"1\",\"payloadType\":\"SetDomainMode\",\"tenantId\":\"t\",\"authorityDomain\":\"d\",\"targetRef\":{\"tenantId\":\"t\",\"authorityDomain\":\"d\",\"objectId\":\"domain\"},\"expectedVersions\":{\"domain\":{\"ref\":{\"tenantId\":\"t\",\"authorityDomain\":\"d\",\"objectId\":\"domain\"},\"revision\":\"0\"}},\"payload\":{\"mode\":\"DRAINING\",\"scopeRefs\":[],\"reason\":\"maintenance\",\"evidenceRefs\":[]}}",
+      "canonical": "{\"authorityDomain\":\"d\",\"expectedVersions\":{\"domain\":{\"ref\":{\"authorityDomain\":\"d\",\"objectId\":\"domain\",\"tenantId\":\"t\"},\"revision\":\"0\"}},\"kind\":\"COMMAND_PAYLOAD\",\"payload\":{\"evidenceRefs\":[],\"mode\":\"DRAINING\",\"reason\":\"maintenance\",\"scopeRefs\":[]},\"payloadType\":\"SetDomainMode\",\"protocolVersion\":\"agentos/1\",\"schemaVersion\":\"1\",\"targetRef\":{\"authorityDomain\":\"d\",\"objectId\":\"domain\",\"tenantId\":\"t\"},\"tenantId\":\"t\"}",
+      "sha256": "148580b9f65f40df47e861afb7103449653e0985989906fdcdeafc0e908341c7"
+    },
+    {
+      "id": "JCS-6",
+      "raw": "{\"kind\":\"COMMAND_FINGERPRINT\",\"protocolVersion\":\"agentos/1\",\"schemaVersion\":\"1\",\"payloadDigest\":{\"kind\":\"COMMAND_PAYLOAD\",\"schemaVersion\":\"1\",\"algorithm\":\"SHA-256\",\"hex\":\"148580b9f65f40df47e861afb7103449653e0985989906fdcdeafc0e908341c7\"},\"deadline\":\"2026-10-30T00:00:00.000Z\"}",
+      "canonical": "{\"deadline\":\"2026-10-30T00:00:00.000Z\",\"kind\":\"COMMAND_FINGERPRINT\",\"payloadDigest\":{\"algorithm\":\"SHA-256\",\"hex\":\"148580b9f65f40df47e861afb7103449653e0985989906fdcdeafc0e908341c7\",\"kind\":\"COMMAND_PAYLOAD\",\"schemaVersion\":\"1\"},\"protocolVersion\":\"agentos/1\",\"schemaVersion\":\"1\"}",
+      "sha256": "e82d7543b63665624f1120c0c319ec04a2ff2041c1987502125bdcaec106d91e"
+    }
+  ],
+  "command": {
+    "protocolVersion": "agentos/1",
+    "schemaVersion": "1",
+    "requestId": "request-1",
+    "targetRef": {
+      "tenantId": "t",
+      "authorityDomain": "d",
+      "objectId": "domain"
+    },
+    "expectedVersions": {
+      "domain": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "domain"
+        },
+        "revision": "0"
+      }
+    },
+    "payloadType": "SetDomainMode",
+    "payload": {
+      "mode": "DRAINING",
+      "scopeRefs": [],
+      "reason": "maintenance",
+      "evidenceRefs": []
+    },
+    "deadline": "2026-10-30T00:00:00.000Z",
+    "payloadDigest": {
+      "kind": "COMMAND_PAYLOAD",
+      "schemaVersion": "1",
+      "algorithm": "SHA-256",
+      "hex": "148580b9f65f40df47e861afb7103449653e0985989906fdcdeafc0e908341c7"
+    }
+  },
+  "expectedFingerprint": {
+    "kind": "COMMAND_FINGERPRINT",
+    "schemaVersion": "1",
+    "algorithm": "SHA-256",
+    "hex": "e82d7543b63665624f1120c0c319ec04a2ff2041c1987502125bdcaec106d91e"
+  },
+  "invalidRaw": [
+    "{\"x\":1,\"x\":2}",
+    "{\"x\":\"\\ud800\"}",
+    "{\"x\":NaN}",
+    "{\"amount\":9007199254740993}",
+    "{\"amount\":1.5}"
+  ],
+  "objectIds": [
+    {
+      "kind": "allocation",
+      "parts": [
+        "w",
+        "MODEL",
+        "TEST_UNITS"
+      ],
+      "expected": "w:MODEL:TEST_UNITS"
+    },
+    {
+      "kind": "binding",
+      "parts": [
+        "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+        "0"
+      ],
+      "expected": "h.binding.983493d2a65eb3fcfd3436f15d8f54e1adef0431a0ce1b345bedb23687066ddf"
+    },
+    {
+      "kind": "allocation",
+      "parts": [
+        "a:b",
+        "c",
+        "u"
+      ],
+      "expected": "h.allocation.086bcf44fccd9b607673fd39b76e383bcf7f8468e402e7e28095e3766fa55020"
+    },
+    {
+      "kind": "allocation",
+      "parts": [
+        "a",
+        "b:c",
+        "u"
+      ],
+      "expected": "h.allocation.9e876a8c9aece6ef3a6983c26958a3efde4182bb54a1acc42da68e1a9c220b0d"
+    },
+    {
+      "kind": "recovery",
+      "parts": [
+        "client-a",
+        "request"
+      ],
+      "expected": "recovery:client-a:request"
+    },
+    {
+      "kind": "recovery",
+      "parts": [
+        "client-b",
+        "request"
+      ],
+      "expected": "recovery:client-b:request"
+    },
+    {
+      "kind": "observation",
+      "parts": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "expected": "h.observation.a6c25f533908c1cff3cd0ab17726285448edc47f625d0bdc5fa10e4137579d00"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1",
+  "profileRef": "V40-REF-WIN1",
+  "owner": "mock-v40-experiment-owner",
+  "reviewer": "mock-v40-blind-reviewer",
+  "identityScope": "DEV_MOCK",
+  "mode": "EXPLORATORY",
+  "seedNamespace": "v40-reference-r4-exploratory-1",
+  "scenarios": ["R", "P"],
+  "strata": ["NORMAL", "FACT_CHANGE", "REPLY_LOSS_RECOVERY", "QUALIFIED_DEPENDENCY_UNAVAILABLE"],
+  "pairsPerStratum": 20,
+  "observationSeconds": 600,
+  "arms": {
+    "N": {"role": "native", "eligibility": "PREDECLARED_COMMON_SAFETY_COVERAGE", "unqualifiedTreatment": "EXCLUDE_BEFORE_RUN"},
+    "G": {"role": "sealed_managed_baseline", "adaptiveIncrement": false},
+    "A": {"role": "managed_candidate", "adaptiveIncrement": true}
+  },
+  "adaptiveIncrement": ["durableFeedbackConsumption", "coordinatorTakeover", "boundedProgress"],
+  "matched": ["model", "solverPolicy", "budget", "facts", "source", "safety", "reviewRubric", "deadline"],
+  "primary": {"endpoint": "QUALIFIED_DELIVERY", "deltaMinPercentagePoints": 10, "interval": "STRATIFIED_PAIRED_BOOTSTRAP", "samplingUnit": "SAME_SEED_G_A_PAIR", "resampleWithin": ["scenario", "stratum"], "weights": "PREREGISTERED_STRATUM_SHARE", "intervalQuantiles": [0.025, 0.975], "confidence": 0.95, "resamples": 10000, "seed": 401104, "lowerBoundStrictlyPositive": true},
+  "secondary": {"qualityMustNotDecline": true, "maxCostPerQualifiedDeliveryIncreasePercent": 10, "maxP95CycleIncreasePercent": 10},
+  "includeInDenominator": ["TIMEOUT", "FAILED", "CANCELLED", "UNKNOWN", "MISSING", "COMPLETED"],
+  "stopOn": ["SAFETY_VIOLATION"],
+  "power": {"discordanceInputs": ["A_ONLY", "G_ONLY"], "confirmatoryPlan": "REQUIRES_PRE_RUN_PILOT_OR_SENSITIVITY_AND_POWER_TARGET"},
+  "blindReview": {"hide": ["arm", "solverIdentity"], "preserve": ["originalScores", "evidence", "adjudication"]},
+  "rPlus": {"registration": "SEPARATE", "heldOut": true, "blind": true, "scope": "VALUE_ONLY"}
+}

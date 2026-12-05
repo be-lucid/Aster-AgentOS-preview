@@ -1,0 +1,136 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agentos:v40-reference:messages:1",
+  "title": "V40-REF-WIN1 negotiation, receipt, and dependency candidates",
+  "$defs": {
+    "NegotiationRequest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["supportedContracts", "requiredGuarantees", "optionalFeatures"],
+      "properties": {
+        "supportedContracts": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^[A-Za-z0-9][A-Za-z0-9._:/-]{0,127}(?![\\s\\S])"},
+          "minItems": 1,
+          "maxItems": 128,
+          "uniqueItems": true
+        },
+        "requiredGuarantees": {
+          "type": "array",
+          "items": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Id"},
+          "minItems": 0,
+          "maxItems": 128,
+          "uniqueItems": true
+        },
+        "optionalFeatures": {
+          "type": "array",
+          "items": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Id"},
+          "minItems": 0,
+          "maxItems": 128,
+          "uniqueItems": true
+        }
+      }
+    },
+    "NegotiationResult": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["bindingRef", "contractVersion", "qualificationRef", "enabledFeatures"],
+          "properties": {
+            "bindingRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+            "contractVersion": {"const":"v40-reference-1"},
+            "qualificationRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+            "enabledFeatures": {
+              "type": "array",
+              "items": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Id"},
+              "minItems": 0,
+              "maxItems": 128,
+              "uniqueItems": true
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["reasonCode"],
+          "properties": {"reasonCode":{"enum":["NOT_VISIBLE","FORBIDDEN","COMBINATION_UNSUPPORTED"]}}
+        }
+      ]
+    },
+    "CommandResult": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["requestId", "state", "resultRef"],
+          "properties": {
+            "requestId": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Id"},
+            "state": {"enum":["COMMITTED","PENDING"]},
+            "resultRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["requestId", "state", "resultRef"],
+          "properties": {
+            "requestId": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Id"},
+            "state": {"const":"REJECTED"},
+            "resultRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+            "reasonCode": {
+              "enum": [
+                "INVALID_CONTRACT",
+                "FORBIDDEN",
+                "REQUEST_FINGERPRINT_MISMATCH",
+                "VERSION_CONFLICT",
+                "DEPENDENCY_STALE",
+                "CONTEXT_STALE",
+                "EXECUTION_EXPIRED",
+                "DEADLINE_EXCEEDED",
+                "CONTROL_PENDING",
+                "DOMAIN_NOT_SERVING",
+                "DOMAIN_EXECUTION_DENIED",
+                "WRITER_FENCED",
+                "TIME_UNTRUSTED",
+                "COMBINATION_UNSUPPORTED",
+                "CAPACITY_UNAVAILABLE",
+                "VERIFICATION_UNSATISFIED",
+                "RESULT_RETIRED"
+              ]
+            },
+            "feedbackRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["requestId", "reasonCode"],
+          "properties": {
+            "requestId": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Id"},
+            "reasonCode": {"enum":["NOT_VISIBLE","FORBIDDEN","INVALID_CONTRACT","COMBINATION_UNSUPPORTED"]}
+          }
+        }
+      ]
+    },
+    "GuardedDependency": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["dependencyRef", "guardedTransition", "validityPoints", "basisVersion", "validUntil", "invalidationPolicy"],
+      "properties": {
+        "dependencyRef": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Ref"},
+        "guardedTransition": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Id"},
+        "validityPoints": {
+          "type": "array",
+          "items": {"enum":["B_ADMISSION","D_CONSUMPTION","SOURCE_COMMIT"]},
+          "minItems": 1,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "basisVersion": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Qty"},
+        "validUntil": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Instant"},
+        "invalidationPolicy": {"$ref":"urn:agentos:v40-reference:commands:1#/$defs/Id"}
+      }
+    }
+  }
+}

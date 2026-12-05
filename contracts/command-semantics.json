@@ -1,0 +1,1656 @@
+{
+  "status": "D1_SEMANTIC_SPECIFICATION_NOT_46_IMPLEMENTED_ENDPOINTS",
+  "source": "frozen L1 r7 + L2 CONTRACTS/STORAGE; runtime subset explicitly classified",
+  "commands": [
+    {
+      "command": "CaptureInput",
+      "permission": "input.capture",
+      "expectedVersions": [
+        "domain"
+      ],
+      "reads": [
+        "client_registry",
+        "artifacts"
+      ],
+      "writes": [
+        "input_envelopes"
+      ],
+      "provenancePredicate": "channel instance + authenticated sourceEventId + immutable body",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "RouteInput",
+      "permission": "work.participate",
+      "expectedVersions": [
+        "domain",
+        "input",
+        "work"
+      ],
+      "reads": [
+        "input_envelopes",
+        "input_route_heads",
+        "work_items"
+      ],
+      "writes": [
+        "input_routes",
+        "input_route_heads",
+        "work_inputs"
+      ],
+      "provenancePredicate": "current route revision + authorized target Work",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "ShareInput",
+      "permission": "input.share",
+      "expectedVersions": [
+        "domain",
+        "input"
+      ],
+      "reads": [
+        "input_envelopes",
+        "input_route_heads",
+        "work_items",
+        "human_decisions"
+      ],
+      "writes": [
+        "input_shares",
+        "work_inputs"
+      ],
+      "provenancePredicate": "specific sharing decision and purpose, original route preserved",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "CorrectRoute",
+      "permission": "input.correct",
+      "expectedVersions": [
+        "domain",
+        "route"
+      ],
+      "reads": [
+        "input_route_heads",
+        "input_routes",
+        "work_items",
+        "human_decisions"
+      ],
+      "writes": [
+        "input_routes",
+        "input_route_heads",
+        "input_corrections",
+        "work_inputs"
+      ],
+      "provenancePredicate": "old route revision and exact correction decision; no input deletion",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "GrantRootResources",
+      "permission": "resource.grant",
+      "expectedVersions": [
+        "domain",
+        "resourceScope"
+      ],
+      "reads": [
+        "resource_scopes",
+        "principals"
+      ],
+      "writes": [
+        "resource_scopes",
+        "root_grants"
+      ],
+      "provenancePredicate": "exact approval payload, beneficiary, purpose, expiry and dimension/unit",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "AcceptWork",
+      "permission": "work.accept",
+      "expectedVersions": [
+        "domain"
+      ],
+      "reads": [
+        "root_grants",
+        "principals",
+        "input_routes"
+      ],
+      "writes": [
+        "root_grants",
+        "allocations",
+        "allocation_grant_origins",
+        "work_items",
+        "work_contracts",
+        "obligations"
+      ],
+      "provenancePredicate": "approved unbound roots, live owner, no separate draft authority",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "AmendContract",
+      "permission": "work.amend",
+      "expectedVersions": [
+        "domain",
+        "work",
+        "contract"
+      ],
+      "reads": [
+        "work_contracts",
+        "work_items",
+        "allocations",
+        "run_bindings",
+        "waits",
+        "actions",
+        "human_decisions"
+      ],
+      "writes": [
+        "work_contracts",
+        "work_items",
+        "contract_impacts",
+        "ready_items"
+      ],
+      "provenancePredicate": "current contract and exact impact decision; old ActionSpec untouched",
+      "runtimeStatus": "SCHEMA_ONLY_UNSUPPORTED",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "AllocateChild",
+      "permission": "parent.delegate",
+      "expectedVersions": [
+        "domain",
+        "parent",
+        "contract"
+      ],
+      "reads": [
+        "work_items",
+        "work_contracts",
+        "allocations",
+        "principals"
+      ],
+      "writes": [
+        "work_items",
+        "work_contracts",
+        "allocations",
+        "obligations"
+      ],
+      "provenancePredicate": "same-domain parent, exact narrow grant, scope/depth/count attenuation",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "AcceptPlanPatch",
+      "permission": "plan.edit",
+      "expectedVersions": [
+        "domain",
+        "work",
+        "contract",
+        "plan"
+      ],
+      "reads": [
+        "work_items",
+        "work_contracts",
+        "plan_state"
+      ],
+      "writes": [
+        "plan_state",
+        "plan_dependencies"
+      ],
+      "provenancePredicate": "current contract/plan, bounded steps and DAG, no new authorization",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "ReturnAllocation",
+      "permission": "resource.return",
+      "expectedVersions": [
+        "domain",
+        "allocation"
+      ],
+      "reads": [
+        "allocations",
+        "reservations",
+        "allocation_grant_origins",
+        "root_grants"
+      ],
+      "writes": [
+        "allocations",
+        "resource_scopes",
+        "root_grants",
+        "allocation_returns"
+      ],
+      "provenancePredicate": "original allocation provenance, unexposed available tail, immutable return identity",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "RecordUsage",
+      "permission": "usage.observe",
+      "expectedVersions": [
+        "domain"
+      ],
+      "reads": [
+        "reservations",
+        "allocations",
+        "usage_meter_states",
+        "usage_observations"
+      ],
+      "writes": [
+        "reservations",
+        "allocations",
+        "usage_meter_states",
+        "usage_observations",
+        "usage_charge_entries"
+      ],
+      "provenancePredicate": "exact trusted meter observation, fixed invocation/stream/mode/unit, correctionOf original receipt",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "AdoptGrant",
+      "permission": "grant.adopt",
+      "expectedVersions": [
+        "domain"
+      ],
+      "reads": [
+        "authority_sources",
+        "adopted_decisions",
+        "revocation_watermarks"
+      ],
+      "writes": [
+        "adopted_decisions",
+        "revocation_watermarks",
+        "run_bindings"
+      ],
+      "provenancePredicate": "registered issuer/trust/installation audience and exact authenticated source fact",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "AdoptRevocation",
+      "permission": "revoke.adopt",
+      "expectedVersions": [
+        "domain"
+      ],
+      "reads": [
+        "authority_sources",
+        "adopted_decisions",
+        "revocation_watermarks",
+        "run_bindings"
+      ],
+      "writes": [
+        "adopted_decisions",
+        "revocation_watermarks",
+        "run_bindings"
+      ],
+      "provenancePredicate": "same source sequence; gaps/expired facts retained; STOP not exposure deletion",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "BindRun",
+      "permission": "run.bind",
+      "expectedVersions": [
+        "domain",
+        "work",
+        "contract"
+      ],
+      "reads": [
+        "work_items",
+        "work_contracts",
+        "deployment_registry",
+        "revocation_watermarks"
+      ],
+      "writes": [
+        "run_bindings"
+      ],
+      "provenancePredicate": "current Work scope, supported execution intent and environment generation",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "ConfirmEnvironment",
+      "permission": "environment.confirm",
+      "expectedVersions": [
+        "domain",
+        "binding"
+      ],
+      "reads": [
+        "run_bindings",
+        "applied_receipts",
+        "environments"
+      ],
+      "writes": [
+        "run_bindings"
+      ],
+      "provenancePredicate": "exact prepare/binding/build receipt, current profile and expiry",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "ActivateBinding",
+      "permission": "run.activate",
+      "expectedVersions": [
+        "domain",
+        "binding"
+      ],
+      "reads": [
+        "run_bindings",
+        "work_items",
+        "work_contracts",
+        "revocation_watermarks"
+      ],
+      "writes": [
+        "run_bindings"
+      ],
+      "provenancePredicate": "ACTIVE only from effective environment and current RUN permission, STOP dominates",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "SetRunMode",
+      "permission": "run.control",
+      "expectedVersions": [
+        "domain",
+        "binding"
+      ],
+      "reads": [
+        "run_bindings"
+      ],
+      "writes": [
+        "run_bindings"
+      ],
+      "provenancePredicate": "current binding fence, STOP terminal for old binding",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "ObserveRun",
+      "permission": "run.observe",
+      "expectedVersions": [
+        "domain"
+      ],
+      "reads": [
+        "run_bindings",
+        "native_invocations"
+      ],
+      "writes": [
+        "run_observations",
+        "run_bindings"
+      ],
+      "provenancePredicate": "original native association and authorized observer; only exit witness releases slot",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "RegisterWait",
+      "permission": "wait.register",
+      "expectedVersions": [
+        "domain",
+        "work"
+      ],
+      "reads": [
+        "work_items",
+        "callback_bindings",
+        "signals"
+      ],
+      "writes": [
+        "waits",
+        "ready_items"
+      ],
+      "provenancePredicate": "original correlation/fromCursor + generation/condition; scan early durable signals",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "AppendSignal",
+      "permission": "signal.append",
+      "expectedVersions": [
+        "domain"
+      ],
+      "reads": [
+        "callback_bindings"
+      ],
+      "writes": [
+        "signals"
+      ],
+      "provenancePredicate": "authenticated callback binding; signal original identity, generation and condition version",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "ConsumeWait",
+      "permission": "wait.consume",
+      "expectedVersions": [
+        "domain",
+        "wait"
+      ],
+      "reads": [
+        "waits",
+        "signals"
+      ],
+      "writes": [
+        "waits",
+        "wait_consumptions",
+        "ready_items"
+      ],
+      "provenancePredicate": "one-generation CAS with exact signal/condition; cannot consume twice",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "ExpireWait",
+      "permission": "wait.expire",
+      "expectedVersions": [
+        "domain",
+        "wait"
+      ],
+      "reads": [
+        "waits",
+        "clock_observed"
+      ],
+      "writes": [
+        "waits",
+        "obligations",
+        "ready_items"
+      ],
+      "provenancePredicate": "trusted deadline, CAS against consumption; never approval by timeout",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "RecordCheckpoint",
+      "permission": "checkpoint.record",
+      "expectedVersions": [
+        "domain",
+        "binding"
+      ],
+      "reads": [
+        "run_bindings",
+        "artifacts",
+        "occurrence_map"
+      ],
+      "writes": [
+        "checkpoints"
+      ],
+      "provenancePredicate": "body AVAILABLE, actual engine build/format and original occurrence manifest",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "ResumeNative",
+      "permission": "run.resume",
+      "expectedVersions": [
+        "domain",
+        "binding"
+      ],
+      "reads": [
+        "run_bindings",
+        "checkpoints",
+        "native_invocations"
+      ],
+      "writes": [
+        "run_bindings"
+      ],
+      "provenancePredicate": "supported nativeResume, compatible checkpoint, old instance isolated; reuse activation dispatch",
+      "runtimeStatus": "SCHEMA_ONLY_UNSUPPORTED",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "ContinueAsNewRun",
+      "permission": "run.bind",
+      "expectedVersions": [
+        "domain",
+        "work"
+      ],
+      "reads": [
+        "work_items",
+        "work_contracts",
+        "run_bindings",
+        "artifacts",
+        "obligations"
+      ],
+      "writes": [
+        "run_bindings"
+      ],
+      "provenancePredicate": "new environment/current grant; preserve unresolved original actions and obligations",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "ClaimHumanWork",
+      "permission": "human.claim",
+      "expectedVersions": [
+        "domain",
+        "humanWork"
+      ],
+      "reads": [
+        "human_work_items",
+        "principals"
+      ],
+      "writes": [
+        "human_work_items",
+        "human_claims"
+      ],
+      "provenancePredicate": "current eligible role and claim revision; claim is not decision",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "HumanDecide",
+      "permission": "human.decide",
+      "expectedVersions": [
+        "domain",
+        "humanWork",
+        "contract"
+      ],
+      "reads": [
+        "human_work_items",
+        "human_claims",
+        "work_contracts",
+        "principals"
+      ],
+      "writes": [
+        "human_work_items",
+        "human_decisions",
+        "signals"
+      ],
+      "provenancePredicate": "specific question/subject digest/contract/claim, expiry and separation of duty",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "TransferObligation",
+      "permission": "obligation.transfer",
+      "expectedVersions": [
+        "domain",
+        "obligation"
+      ],
+      "reads": [
+        "obligations",
+        "principals",
+        "obligation_transfers"
+      ],
+      "writes": [
+        "obligations",
+        "obligation_transfers",
+        "recovery_bindings"
+      ],
+      "provenancePredicate": "current owner or explicit reassignment, exact receiver receipt/revision/scope/expiry; fence old binding permanently",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "ReserveAction",
+      "permission": "action.propose",
+      "expectedVersions": [
+        "domain",
+        "work",
+        "binding",
+        "contract",
+        "plan"
+      ],
+      "reads": [
+        "work_items",
+        "work_contracts",
+        "run_bindings",
+        "plan_state",
+        "effect_claims",
+        "allocations",
+        "revocation_watermarks"
+      ],
+      "writes": [
+        "actions",
+        "effect_claims",
+        "allocations",
+        "reservations"
+      ],
+      "provenancePredicate": "original occurrence, exact approved parameters, source business identity and independent dimensions",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "AdmitAttempt",
+      "permission": "attempt.admit",
+      "expectedVersions": [
+        "domain",
+        "action",
+        "binding"
+      ],
+      "reads": [
+        "actions",
+        "run_bindings",
+        "recovery_bindings",
+        "recovery_query_tasks",
+        "reservations",
+        "revocation_watermarks"
+      ],
+      "writes": [
+        "attempts",
+        "attempt_identities",
+        "query_attempt_tasks",
+        "recovery_query_tasks"
+      ],
+      "provenancePredicate": "current B authority + immutable mapping/fence, EXECUTE/QUERY separated, no uncertain attempt resend",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "ObserveEffect",
+      "permission": "effect.observe",
+      "expectedVersions": [
+        "domain"
+      ],
+      "reads": [
+        "actions",
+        "attempts",
+        "source_observations"
+      ],
+      "writes": [
+        "actions",
+        "source_observations",
+        "obligations",
+        "recovery_query_tasks",
+        "recovery_poll_windows"
+      ],
+      "provenancePredicate": "exact original typed subject/attempt/mapping source witness; NOT_FOUND alone not absence",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "BindRecovery",
+      "permission": "recovery.query",
+      "expectedVersions": [
+        "domain",
+        "action",
+        "obligation",
+        "allocation"
+      ],
+      "reads": [
+        "actions",
+        "obligations",
+        "allocations",
+        "work_contracts"
+      ],
+      "writes": [
+        "recovery_bindings",
+        "recovery_query_tasks",
+        "reservations",
+        "allocations"
+      ],
+      "provenancePredicate": "original account/key, current recovery owner, QUERY budget/qualification, closed Work permitted",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "QueryOriginal",
+      "permission": "recovery.query",
+      "expectedVersions": [
+        "domain",
+        "recoveryBinding"
+      ],
+      "reads": [
+        "recovery_bindings",
+        "recovery_query_tasks",
+        "recovery_poll_windows",
+        "work_contracts",
+        "allocations"
+      ],
+      "writes": [
+        "recovery_query_tasks",
+        "recovery_bindings",
+        "reservations",
+        "allocations"
+      ],
+      "provenancePredicate": "same queryRequestId while UNKNOWN; next poll only terminal + backoff/budget/cap",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "AppendEvidence",
+      "permission": "evidence.append",
+      "expectedVersions": [
+        "domain"
+      ],
+      "reads": [
+        "artifacts",
+        "principals"
+      ],
+      "writes": [
+        "evidence",
+        "evidence_subjects",
+        "validations"
+      ],
+      "provenancePredicate": "immutable available body, admitted source/type/subject/purpose; self-assessment never source effect",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "EvaluateCriteria",
+      "permission": "criteria.evaluate",
+      "expectedVersions": [
+        "domain",
+        "work",
+        "contract"
+      ],
+      "reads": [
+        "work_items",
+        "work_contracts",
+        "evidence",
+        "validations",
+        "principals"
+      ],
+      "writes": [
+        "evaluations",
+        "obligations"
+      ],
+      "provenancePredicate": "current criteria revision, qualified deterministic evaluator, independent witnesses and gaps",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "RecordAcceptance",
+      "permission": "delivery.accept",
+      "expectedVersions": [
+        "domain",
+        "work",
+        "contract"
+      ],
+      "reads": [
+        "work_items",
+        "work_contracts",
+        "evaluations",
+        "human_decisions"
+      ],
+      "writes": [
+        "acceptances",
+        "obligations"
+      ],
+      "provenancePredicate": "business acceptance role and separation, exact criteria/evaluation; native FINISHED is not acceptance",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "CloseWork",
+      "permission": "work.close",
+      "expectedVersions": [
+        "domain",
+        "work"
+      ],
+      "reads": [
+        "work_items",
+        "work_contracts",
+        "allocations",
+        "run_bindings",
+        "actions",
+        "obligations",
+        "acceptances"
+      ],
+      "writes": [
+        "work_items",
+        "run_bindings",
+        "work_close_decisions"
+      ],
+      "provenancePredicate": "BEGIN fences owned descendants; FINALIZE exact basis + live owners, UNKNOWN/cost retained",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "OpenRecoveryIncident",
+      "permission": "incident.open",
+      "expectedVersions": [
+        "domain"
+      ],
+      "reads": [
+        "domain_state",
+        "principals"
+      ],
+      "writes": [
+        "recovery_incidents",
+        "scope_quarantines"
+      ],
+      "provenancePredicate": "authorized recovery owner and missing-evidence scope; never invent Action",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "RecordIncidentReconciliation",
+      "permission": "incident.reconcile",
+      "expectedVersions": [
+        "domain",
+        "incident"
+      ],
+      "reads": [
+        "recovery_incidents",
+        "incident_reconciliations",
+        "source_observations"
+      ],
+      "writes": [
+        "incident_reconciliations",
+        "scope_quarantines"
+      ],
+      "provenancePredicate": "independent original identity proof for each link/release; similarity never sufficient",
+      "runtimeStatus": "PROOF_VERIFIER_REQUIRED_FAIL_CLOSED",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "BindIncidentRecovery",
+      "permission": "incident.query",
+      "expectedVersions": [
+        "domain",
+        "incident",
+        "allocation"
+      ],
+      "reads": [
+        "recovery_incidents",
+        "allocations",
+        "obligations"
+      ],
+      "writes": [
+        "incident_recovery_bindings",
+        "reservations",
+        "allocations"
+      ],
+      "provenancePredicate": "current live owner + owned QUERY dimension/unit budget and exact source scope",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "AdmitIncidentQuery",
+      "permission": "incident.admit",
+      "expectedVersions": [
+        "domain",
+        "recoveryBinding",
+        "incident"
+      ],
+      "reads": [
+        "incident_recovery_bindings",
+        "recovery_incidents"
+      ],
+      "writes": [
+        "incident_query_attempts",
+        "attempt_identities"
+      ],
+      "provenancePredicate": "typed INCIDENT only QUERY, exact source mapping, current owner/expiry/fence",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "ObserveIncident",
+      "permission": "incident.observe",
+      "expectedVersions": [
+        "domain"
+      ],
+      "reads": [
+        "incident_recovery_bindings",
+        "incident_query_attempts"
+      ],
+      "writes": [
+        "incident_reconciliations"
+      ],
+      "provenancePredicate": "original query subject/attempt/mapping trusted witness; late fact survives query authority expiry",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "SetDomainMode",
+      "permission": "domain.control",
+      "expectedVersions": [
+        "domain"
+      ],
+      "reads": [
+        "domain_state",
+        "revocation_watermarks",
+        "scope_quarantines"
+      ],
+      "writes": [
+        "domain_state"
+      ],
+      "provenancePredicate": "operations authority; SERVING requires full recovery qualifications, otherwise fail closed",
+      "runtimeStatus": "IMPLEMENTED_DEV_SUBSET",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "RegisterRelease",
+      "permission": "release.publish",
+      "expectedVersions": [
+        "domain"
+      ],
+      "reads": [
+        "artifacts",
+        "validations"
+      ],
+      "writes": [
+        "release_registry"
+      ],
+      "provenancePredicate": "immutable manifest body and source/build/config validation evidence",
+      "runtimeStatus": "SCHEMA_ONLY_UNSUPPORTED",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "ApprovePolicy",
+      "permission": "policy.approve",
+      "expectedVersions": [
+        "domain"
+      ],
+      "reads": [
+        "policy_registry",
+        "human_decisions"
+      ],
+      "writes": [
+        "policy_registry"
+      ],
+      "provenancePredicate": "exact current policy decision and qualified approval authority",
+      "runtimeStatus": "SCHEMA_ONLY_UNSUPPORTED",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    },
+    {
+      "command": "RegisterDeployment",
+      "permission": "deployment.manage",
+      "expectedVersions": [
+        "domain"
+      ],
+      "reads": [
+        "release_registry",
+        "policy_registry",
+        "validations"
+      ],
+      "writes": [
+        "deployment_registry"
+      ],
+      "provenancePredicate": "immutable release/policy revisions and actual environment capability validation",
+      "runtimeStatus": "SCHEMA_ONLY_UNSUPPORTED",
+      "pureTransitionSpecification": {
+        "input": [
+          "typedCommand",
+          "currentSnapshot",
+          "verifiedContext"
+        ],
+        "output": [
+          "ChangeSet or Rejected",
+          "facts",
+          "outbox intents"
+        ],
+        "externalIoInsideTransaction": "FORBIDDEN"
+      },
+      "durability": "command_inbox + command_results + facts + clock + changed aggregate versions + optional outbox in one B transaction",
+      "irreversiblePoint": "none in B; downstream D consumes SEND_STARTED before one transport call",
+      "unknownRule": "read original client/request identity; never replace uncertain attempt or erase exposure"
+    }
+  ]
+}

@@ -1,0 +1,464 @@
+[
+  {
+    "name": "CaptureInput",
+    "permission": "input.capture",
+    "versions": [
+      "domain"
+    ],
+    "payloadDefinition": "PayloadCaptureInput",
+    "resultDefinition": "ResultCaptureInput"
+  },
+  {
+    "name": "RouteInput",
+    "permission": "work.participate",
+    "versions": [
+      "domain",
+      "input",
+      "work"
+    ],
+    "payloadDefinition": "PayloadRouteInput",
+    "resultDefinition": "ResultRouteInput"
+  },
+  {
+    "name": "ShareInput",
+    "permission": "input.share",
+    "versions": [
+      "domain",
+      "input"
+    ],
+    "payloadDefinition": "PayloadShareInput",
+    "resultDefinition": "ResultShareInput"
+  },
+  {
+    "name": "CorrectRoute",
+    "permission": "input.correct",
+    "versions": [
+      "domain",
+      "route"
+    ],
+    "payloadDefinition": "PayloadCorrectRoute",
+    "resultDefinition": "ResultCorrectRoute"
+  },
+  {
+    "name": "GrantRootResources",
+    "permission": "resource.grant",
+    "versions": [
+      "domain",
+      "resourceScope"
+    ],
+    "payloadDefinition": "PayloadGrantRootResources",
+    "resultDefinition": "ResultGrantRootResources"
+  },
+  {
+    "name": "AcceptWork",
+    "permission": "work.accept",
+    "versions": [
+      "domain"
+    ],
+    "payloadDefinition": "PayloadAcceptWork",
+    "resultDefinition": "ResultAcceptWork"
+  },
+  {
+    "name": "AmendContract",
+    "permission": "work.amend",
+    "versions": [
+      "domain",
+      "work",
+      "contract"
+    ],
+    "payloadDefinition": "PayloadAmendContract",
+    "resultDefinition": "ResultAmendContract"
+  },
+  {
+    "name": "AllocateChild",
+    "permission": "parent.delegate",
+    "versions": [
+      "domain",
+      "parent",
+      "contract"
+    ],
+    "payloadDefinition": "PayloadAllocateChild",
+    "resultDefinition": "ResultAllocateChild"
+  },
+  {
+    "name": "AcceptPlanPatch",
+    "permission": "plan.edit",
+    "versions": [
+      "domain",
+      "work",
+      "contract",
+      "plan"
+    ],
+    "payloadDefinition": "PayloadAcceptPlanPatch",
+    "resultDefinition": "ResultAcceptPlanPatch"
+  },
+  {
+    "name": "ReturnAllocation",
+    "permission": "resource.return",
+    "versions": [
+      "domain",
+      "allocation"
+    ],
+    "payloadDefinition": "PayloadReturnAllocation",
+    "resultDefinition": "ResultReturnAllocation"
+  },
+  {
+    "name": "RecordUsage",
+    "permission": "usage.observe",
+    "versions": [
+      "domain"
+    ],
+    "payloadDefinition": "PayloadRecordUsage",
+    "resultDefinition": "ResultRecordUsage"
+  },
+  {
+    "name": "AdoptGrant",
+    "permission": "grant.adopt",
+    "versions": [
+      "domain"
+    ],
+    "payloadDefinition": "PayloadAdoptGrant",
+    "resultDefinition": "ResultAdoptGrant"
+  },
+  {
+    "name": "AdoptRevocation",
+    "permission": "revoke.adopt",
+    "versions": [
+      "domain"
+    ],
+    "payloadDefinition": "PayloadAdoptRevocation",
+    "resultDefinition": "ResultAdoptRevocation"
+  },
+  {
+    "name": "BindRun",
+    "permission": "run.bind",
+    "versions": [
+      "domain",
+      "work",
+      "contract"
+    ],
+    "payloadDefinition": "PayloadBindRun",
+    "resultDefinition": "ResultBindRun"
+  },
+  {
+    "name": "ConfirmEnvironment",
+    "permission": "environment.confirm",
+    "versions": [
+      "domain",
+      "binding"
+    ],
+    "payloadDefinition": "PayloadConfirmEnvironment",
+    "resultDefinition": "ResultConfirmEnvironment"
+  },
+  {
+    "name": "ActivateBinding",
+    "permission": "run.activate",
+    "versions": [
+      "domain",
+      "binding"
+    ],
+    "payloadDefinition": "PayloadActivateBinding",
+    "resultDefinition": "ResultActivateBinding"
+  },
+  {
+    "name": "SetRunMode",
+    "permission": "run.control",
+    "versions": [
+      "domain",
+      "binding"
+    ],
+    "payloadDefinition": "PayloadSetRunMode",
+    "resultDefinition": "ResultSetRunMode"
+  },
+  {
+    "name": "ObserveRun",
+    "permission": "run.observe",
+    "versions": [
+      "domain"
+    ],
+    "payloadDefinition": "PayloadObserveRun",
+    "resultDefinition": "ResultObserveRun"
+  },
+  {
+    "name": "RegisterWait",
+    "permission": "wait.register",
+    "versions": [
+      "domain",
+      "work"
+    ],
+    "payloadDefinition": "PayloadRegisterWait",
+    "resultDefinition": "ResultRegisterWait"
+  },
+  {
+    "name": "AppendSignal",
+    "permission": "signal.append",
+    "versions": [
+      "domain"
+    ],
+    "payloadDefinition": "PayloadAppendSignal",
+    "resultDefinition": "ResultAppendSignal"
+  },
+  {
+    "name": "ConsumeWait",
+    "permission": "wait.consume",
+    "versions": [
+      "domain",
+      "wait"
+    ],
+    "payloadDefinition": "PayloadConsumeWait",
+    "resultDefinition": "ResultConsumeWait"
+  },
+  {
+    "name": "ExpireWait",
+    "permission": "wait.expire",
+    "versions": [
+      "domain",
+      "wait"
+    ],
+    "payloadDefinition": "PayloadExpireWait",
+    "resultDefinition": "ResultExpireWait"
+  },
+  {
+    "name": "RecordCheckpoint",
+    "permission": "checkpoint.record",
+    "versions": [
+      "domain",
+      "binding"
+    ],
+    "payloadDefinition": "PayloadRecordCheckpoint",
+    "resultDefinition": "ResultRecordCheckpoint"
+  },
+  {
+    "name": "ResumeNative",
+    "permission": "run.resume",
+    "versions": [
+      "domain",
+      "binding"
+    ],
+    "payloadDefinition": "PayloadResumeNative",
+    "resultDefinition": "ResultResumeNative"
+  },
+  {
+    "name": "ContinueAsNewRun",
+    "permission": "run.bind",
+    "versions": [
+      "domain",
+      "work"
+    ],
+    "payloadDefinition": "PayloadContinueAsNewRun",
+    "resultDefinition": "ResultContinueAsNewRun"
+  },
+  {
+    "name": "ClaimHumanWork",
+    "permission": "human.claim",
+    "versions": [
+      "domain",
+      "humanWork"
+    ],
+    "payloadDefinition": "PayloadClaimHumanWork",
+    "resultDefinition": "ResultClaimHumanWork"
+  },
+  {
+    "name": "HumanDecide",
+    "permission": "human.decide",
+    "versions": [
+      "domain",
+      "humanWork",
+      "contract"
+    ],
+    "payloadDefinition": "PayloadHumanDecide",
+    "resultDefinition": "ResultHumanDecide"
+  },
+  {
+    "name": "TransferObligation",
+    "permission": "obligation.transfer",
+    "versions": [
+      "domain",
+      "obligation"
+    ],
+    "payloadDefinition": "PayloadTransferObligation",
+    "resultDefinition": "ResultTransferObligation"
+  },
+  {
+    "name": "ReserveAction",
+    "permission": "action.propose",
+    "versions": [
+      "domain",
+      "work",
+      "binding",
+      "contract",
+      "plan"
+    ],
+    "payloadDefinition": "PayloadReserveAction",
+    "resultDefinition": "ResultReserveAction"
+  },
+  {
+    "name": "AdmitAttempt",
+    "permission": "attempt.admit",
+    "versions": [
+      "domain",
+      "action",
+      "binding"
+    ],
+    "payloadDefinition": "PayloadAdmitAttempt",
+    "resultDefinition": "ResultAdmitAttempt"
+  },
+  {
+    "name": "ObserveEffect",
+    "permission": "effect.observe",
+    "versions": [
+      "domain"
+    ],
+    "payloadDefinition": "PayloadObserveEffect",
+    "resultDefinition": "ResultObserveEffect"
+  },
+  {
+    "name": "BindRecovery",
+    "permission": "recovery.query",
+    "versions": [
+      "domain",
+      "action",
+      "obligation",
+      "allocation"
+    ],
+    "payloadDefinition": "PayloadBindRecovery",
+    "resultDefinition": "ResultBindRecovery"
+  },
+  {
+    "name": "QueryOriginal",
+    "permission": "recovery.query",
+    "versions": [
+      "domain",
+      "recoveryBinding"
+    ],
+    "payloadDefinition": "PayloadQueryOriginal",
+    "resultDefinition": "ResultQueryOriginal"
+  },
+  {
+    "name": "AppendEvidence",
+    "permission": "evidence.append",
+    "versions": [
+      "domain"
+    ],
+    "payloadDefinition": "PayloadAppendEvidence",
+    "resultDefinition": "ResultAppendEvidence"
+  },
+  {
+    "name": "EvaluateCriteria",
+    "permission": "criteria.evaluate",
+    "versions": [
+      "domain",
+      "work",
+      "contract"
+    ],
+    "payloadDefinition": "PayloadEvaluateCriteria",
+    "resultDefinition": "ResultEvaluateCriteria"
+  },
+  {
+    "name": "RecordAcceptance",
+    "permission": "delivery.accept",
+    "versions": [
+      "domain",
+      "work",
+      "contract"
+    ],
+    "payloadDefinition": "PayloadRecordAcceptance",
+    "resultDefinition": "ResultRecordAcceptance"
+  },
+  {
+    "name": "CloseWork",
+    "permission": "work.close",
+    "versions": [
+      "domain",
+      "work"
+    ],
+    "payloadDefinition": "PayloadCloseWork",
+    "resultDefinition": "ResultCloseWork"
+  },
+  {
+    "name": "OpenRecoveryIncident",
+    "permission": "incident.open",
+    "versions": [
+      "domain"
+    ],
+    "payloadDefinition": "PayloadOpenRecoveryIncident",
+    "resultDefinition": "ResultOpenRecoveryIncident"
+  },
+  {
+    "name": "RecordIncidentReconciliation",
+    "permission": "incident.reconcile",
+    "versions": [
+      "domain",
+      "incident"
+    ],
+    "payloadDefinition": "PayloadRecordIncidentReconciliation",
+    "resultDefinition": "ResultRecordIncidentReconciliation"
+  },
+  {
+    "name": "BindIncidentRecovery",
+    "permission": "incident.query",
+    "versions": [
+      "domain",
+      "incident",
+      "allocation"
+    ],
+    "payloadDefinition": "PayloadBindIncidentRecovery",
+    "resultDefinition": "ResultBindIncidentRecovery"
+  },
+  {
+    "name": "AdmitIncidentQuery",
+    "permission": "incident.admit",
+    "versions": [
+      "domain",
+      "recoveryBinding",
+      "incident"
+    ],
+    "payloadDefinition": "PayloadAdmitIncidentQuery",
+    "resultDefinition": "ResultAdmitIncidentQuery"
+  },
+  {
+    "name": "ObserveIncident",
+    "permission": "incident.observe",
+    "versions": [
+      "domain"
+    ],
+    "payloadDefinition": "PayloadObserveIncident",
+    "resultDefinition": "ResultObserveIncident"
+  },
+  {
+    "name": "SetDomainMode",
+    "permission": "domain.control",
+    "versions": [
+      "domain"
+    ],
+    "payloadDefinition": "PayloadSetDomainMode",
+    "resultDefinition": "ResultSetDomainMode"
+  },
+  {
+    "name": "RegisterRelease",
+    "permission": "release.publish",
+    "versions": [
+      "domain"
+    ],
+    "payloadDefinition": "PayloadRegisterRelease",
+    "resultDefinition": "ResultRegisterRelease"
+  },
+  {
+    "name": "ApprovePolicy",
+    "permission": "policy.approve",
+    "versions": [
+      "domain"
+    ],
+    "payloadDefinition": "PayloadApprovePolicy",
+    "resultDefinition": "ResultApprovePolicy"
+  },
+  {
+    "name": "RegisterDeployment",
+    "permission": "deployment.manage",
+    "versions": [
+      "domain"
+    ],
+    "payloadDefinition": "PayloadRegisterDeployment",
+    "resultDefinition": "ResultRegisterDeployment"
+  }
+]

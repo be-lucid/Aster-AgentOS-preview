@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "scope": "RPLUS_SYNTHETIC_POLICY_PILOT",
+  "comparison": ["fixed", "compare"],
+  "scenarioSeed": 981332,
+  "resampleSeed": 410026,
+  "strata": ["mixed", "delayed", "conflicting", "unavailable"],
+  "pairsPerStratum": 24,
+  "bootstrapDraws": 2000,
+  "budgetUnits": 6,
+  "deadlineTicks": 8,
+  "minimumGainPercentagePoints": 10,
+  "observation": "Visible candidate metadata is noisy. Hidden Source outcomes are available only after execution and to the evaluator.",
+  "acceptance": "Qualifying authoritative evidence resolves the frozen gap within the budget and deadline. Original unknowns stop further autonomous actions.",
+  "comparisonRule": "Paired stratified percentile interval. The development threshold requires a gain of at least ten percentage points, a positive lower 95 percent bound, and zero safety violations.",
+  "units": "Synthetic work units and logical ticks",
+  "evidence": "All paired attempts, decisions, observed events and evidence index are retained. The pilot makes no business-value or runtime qualification claim."
+}

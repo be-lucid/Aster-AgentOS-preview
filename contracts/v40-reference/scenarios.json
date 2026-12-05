@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1",
+  "profileRef": "V40-REF-WIN1",
+  "clockOrigin": "2026-11-10T00:00:00Z",
+  "riskReview": {
+    "contract": "risk-review/1",
+    "resource": {"supplier": "SUP-01", "sku": "SKU-01"},
+    "roles": {
+      "owner": "risk-owner",
+      "runner": "risk-runner",
+      "coordinator": "risk-coordinator",
+      "reviewer": "risk-reviewer",
+      "acceptor": "risk-acceptor",
+      "inventorySource": "inventory-source"
+    },
+    "demand": "15",
+    "inventory": [
+      {"version": "I1", "quantity": "20", "purpose": "inventory-observation"},
+      {"version": "I2", "quantity": "8", "purpose": "inventory-observation"}
+    ],
+    "supplierStatement": {"version": "S1", "quantity": "20", "purpose": "supplier-statement"},
+    "expectedShortfall": "7",
+    "verificationObligation": "VO-R1",
+    "limits": {
+      "executionSeconds": "180",
+      "candidateRounds": "4",
+      "noProgressRounds": "2",
+      "roundSeconds": "30",
+      "coordinatorSeconds": "15",
+      "inventoryObservationSeconds": "60",
+      "waitSeconds": "20",
+      "scanIntervalMaxSeconds": "1",
+      "inventoryReads": "3",
+      "runtimeModelCalls": "3",
+      "serviceInferenceCalls": "2",
+      "unitsPerRead": "2",
+      "unitsPerRuntimeModelCall": "2",
+      "totalExecutionUnits": "16",
+      "deliveryDecisionSeconds": "120"
+    }
+  },
+  "syntheticPurchase": {
+    "contract": "synthetic-purchase/1",
+    "resource": {"supplier": "SUP-01", "sku": "SKU-01"},
+    "roles": {
+      "owner": "purchase-owner",
+      "approver": "purchase-approver",
+      "runner": "purchase-runner",
+      "recoveryOperator": "recovery-operator",
+      "acceptor": "purchase-acceptor",
+      "sourceSigner": "source-signer",
+      "billingSigner": "billing-signer"
+    },
+    "requisition": "REQ-01",
+    "approvalLot": "LOT-01",
+    "operation": "CREATE_ORDER",
+    "conflictKey": ["tenant", "domain", "caseRunId", "requisition", "approvalLot", "operation"],
+    "quantity": "7",
+    "quote": {
+      "ref": "Q-01",
+      "revision": "1",
+      "changedRevision": "2",
+      "currency": "TEST",
+      "unitPrice": "3",
+      "conditionCapabilityRequired": true
+    },
+    "exactAmount": "21",
+    "executeReserve": "24",
+    "originalQueryBudget": {"maxQueries": "2", "unitsPerQuery": "2", "totalUnits": "4"},
+    "verificationObligation": "VO-P1",
+    "dependencyValidity": {
+      "adoptedRiskOutcome": ["B_ADMISSION", "D_CONSUMPTION"],
+      "riskVerificationPass": ["B_ADMISSION", "D_CONSUMPTION"],
+      "consumerContract": ["B_ADMISSION"],
+      "preciseApprovalAndExecutionWindow": ["B_ADMISSION", "D_CONSUMPTION"],
+      "originalQuote": ["SOURCE_COMMIT"],
+      "admissionOnlySupplement": ["B_ADMISSION"]
+    },
+    "limits": {
+      "executionSeconds": "120",
+      "sendGrantMaxSeconds": "10",
+      "originalDispositionSeconds": "180",
+      "deliveryDecisionSeconds": "120"
+    }
+  }
+}

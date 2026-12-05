@@ -1,0 +1,76 @@
+{
+  "approvalRefs": [
+    {
+      "authorityDomain": "d",
+      "objectId": "p-approval",
+      "tenantId": "t"
+    }
+  ],
+  "businessConflictRef": {
+    "approvedBatchId": "LOT-01",
+    "effectScope": "synthetic-account:PURCHASE_SUBMIT",
+    "obligationType": "PURCHASE_SUBMIT",
+    "organizationId": "case-purchase",
+    "requisitionId": "REQ-01"
+  },
+  "contextManifestRef": {
+    "authorityDomain": "d",
+    "objectId": "context",
+    "tenantId": "t"
+  },
+  "effectDomain": "synthetic-purchase",
+  "maxExposure": [
+    {
+      "amount": "24",
+      "dimension": "PURCHASE",
+      "unit": "TEST_CNY_FEN"
+    }
+  ],
+  "occurrenceRef": {
+    "authorityDomain": "d",
+    "objectId": "purchase-occurrence",
+    "tenantId": "t"
+  },
+  "operationContractRef": {
+    "authorityDomain": "d",
+    "objectId": "synthetic.purchase.submit.1",
+    "tenantId": "t"
+  },
+  "originWorkRef": {
+    "authorityDomain": "d",
+    "objectId": "p",
+    "tenantId": "t"
+  },
+  "parameters": {
+    "approvedBatchId": "LOT-01",
+    "currency": "TEST_CNY_FEN",
+    "expectedRequisitionRevision": "1",
+    "lineItems": [
+      {
+        "itemId": "SKU-01",
+        "quantity": "7",
+        "unitPriceMinor": "3"
+      }
+    ],
+    "organizationId": "case-purchase",
+    "requisitionId": "REQ-01",
+    "supplierId": "SUP-01",
+    "totalMinor": "21"
+  },
+  "parametersDigest": {
+    "algorithm": "SHA-256",
+    "hex": "17c95b8ef7931c7ca44979ee9f0b709a3bb529ba6b6af23a7ce2866abc54fc61",
+    "kind": "ACTION_PARAMETERS",
+    "schemaVersion": "1"
+  },
+  "planStepRef": {
+    "authorityDomain": "d",
+    "objectId": "purchase-step",
+    "tenantId": "t"
+  },
+  "sourceAccountRef": {
+    "authorityDomain": "d",
+    "objectId": "synthetic-account",
+    "tenantId": "t"
+  }
+}

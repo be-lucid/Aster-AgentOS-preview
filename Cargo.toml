@@ -1,0 +1,183 @@
+[package]
+name = "agentos-kernel"
+version = "0.1.0"
+license = "Apache-2.0"
+edition = "2024"
+publish = false
+autotests = false
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_jcs = "0.2"
+sha2 = "0.10"
+rusqlite = { version = "0.41", features = ["bundled"] }
+fs2 = "0.4"
+getrandom = "=0.4.3"
+jsonschema = { version = "0.60", default-features = false }
+
+ed25519-dalek = { version = "=2.2.0", default-features = false, features = ["std", "fast", "zeroize"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+# Embedded test modules are included by their parent; only standalone targets appear here.
+
+[[test]]
+name = "actions"
+path = "tests/actions.rs"
+
+[[test]]
+name = "adaptive"
+path = "tests/adaptive.rs"
+
+[[test]]
+name = "admission"
+path = "tests/admission.rs"
+
+[[test]]
+name = "auth_clock_precision"
+path = "tests/auth_clock_precision.rs"
+
+[[test]]
+name = "backup_authorization51"
+path = "tests/backup_authorization51.rs"
+
+[[test]]
+name = "contracts"
+path = "tests/contracts.rs"
+
+[[test]]
+name = "development_profiles"
+path = "tests/development_profiles.rs"
+
+[[test]]
+name = "draft_schema"
+path = "tests/draft_schema.rs"
+
+[[test]]
+name = "egress"
+path = "tests/egress.rs"
+
+[[test]]
+name = "federation"
+path = "tests/federation.rs"
+
+[[test]]
+name = "hetero"
+path = "tests/hetero.rs"
+
+[[test]]
+name = "host"
+path = "tests/host.rs"
+
+[[test]]
+name = "incident_proofs"
+path = "tests/incident_proofs.rs"
+
+[[test]]
+name = "kernel"
+path = "tests/kernel.rs"
+
+[[test]]
+name = "metering"
+path = "tests/metering.rs"
+
+[[test]]
+name = "product"
+path = "tests/product.rs"
+
+[[test]]
+name = "prompt_assets"
+path = "tests/prompt_assets.rs"
+
+[[test]]
+name = "reference_bridge"
+path = "tests/reference_bridge.rs"
+
+[[test]]
+name = "requalification"
+path = "tests/requalification.rs"
+
+[[test]]
+name = "risk_s1"
+path = "tests/risk_s1.rs"
+
+[[test]]
+name = "runtime_state"
+path = "tests/runtime_state.rs"
+
+[[test]]
+name = "s2_egress"
+path = "tests/s2_egress.rs"
+
+[[test]]
+name = "security49_native"
+path = "tests/security49_native.rs"
+
+[[test]]
+name = "security50_native"
+path = "tests/security50_native.rs"
+
+[[test]]
+name = "security52_receipts"
+path = "tests/security52_receipts.rs"
+
+[[test]]
+name = "security52_shared_replay"
+path = "tests/security52_shared_replay.rs"
+
+[[test]]
+name = "security52_visibility"
+path = "tests/security52_visibility.rs"
+
+[[test]]
+name = "security54_storage"
+path = "tests/security54_storage.rs"
+
+[[test]]
+name = "security55_ledger"
+path = "tests/security55_ledger.rs"
+
+[[test]]
+name = "service_http"
+path = "tests/service_http.rs"
+
+[[test]]
+name = "service_source"
+path = "tests/service_source.rs"
+
+[[test]]
+name = "shared_authority"
+path = "tests/shared_authority.rs"
+
+[[test]]
+name = "shared_http"
+path = "tests/shared_http.rs"
+
+[[test]]
+name = "source_process"
+path = "tests/source_process.rs"
+
+[[test]]
+name = "standing_admission"
+path = "tests/standing_admission.rs"
+
+[[test]]
+name = "standing_observation"
+path = "tests/standing_observation.rs"
+
+[[test]]
+name = "utc_instant"
+path = "tests/utc_instant.rs"
+
+[[test]]
+name = "utc_precision"
+path = "tests/utc_precision.rs"
+
+[[test]]
+name = "work"
+path = "tests/work.rs"

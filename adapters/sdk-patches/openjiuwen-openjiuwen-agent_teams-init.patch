@@ -1,0 +1,157 @@
+--- a/openjiuwen/agent_teams/__init__.py
++++ b/openjiuwen/agent_teams/__init__.py
+@@ -3,69 +3,69 @@
+ 
+ """AgentTeam public interfaces."""
+ 
+-from openjiuwen.agent_teams.agent.team_agent import TeamAgent
+-from openjiuwen.agent_teams.constants import (
+-    DEFAULT_LEADER_MEMBER_NAME,
+-    HUMAN_AGENT_MEMBER_NAME,
+-    RESERVED_MEMBER_NAMES,
+-    USER_PSEUDO_MEMBER_NAME,
+-)
+-from openjiuwen.agent_teams.external import (
+-    TEAM_JOIN_ENV,
+-    ExternalTeamClient,
+-    TeamJoinDescriptor,
+-)
+-from openjiuwen.agent_teams.fork import ForkContext
+-from openjiuwen.agent_teams.interaction import (
+-    HumanAgentInbox,
+-    HumanAgentNotEnabledError,
+-    UnknownHumanAgentError,
+-    UserInbox,
+-    is_reserved_name,
+-    parse_mention,
+-)
+-from openjiuwen.agent_teams.messager import (
+-    InProcessMessager,
+-    Messager,
+-    MessagerPeerConfig,
+-    MessagerTransportConfig,
+-    PyZmqMessager,
+-    create_messager,
+-)
+-from openjiuwen.agent_teams.schema.blueprint import (
+-    DeepAgentSpec,
+-    LeaderSpec,
+-    StorageSpec,
+-    TeamAgentSpec,
+-    TinyAgentSpec,
+-    TransportSpec,
+-)
+-from openjiuwen.agent_teams.schema.events import TeamEvent
+-from openjiuwen.agent_teams.schema.stream import TeamOutputSchema
+-from openjiuwen.agent_teams.models import ModelPoolEntry
+-from openjiuwen.agent_teams.runtime import (
+-    RunAction,
+-    RunActionKind,
+-    TeamRuntimeActivation,
+-    TeamRuntimeManager,
+-)
+-from openjiuwen.agent_teams.schema.team import (
+-    TeamLifecycle,
+-    TeamMemberSpec,
+-    TeamRole,
+-    TeamRuntimeContext,
+-    TeamSpec,
+-)
+-from openjiuwen.agent_teams.reliability import ReliabilityConfig
+-from openjiuwen.agent_teams.spawn import InProcessSpawnHandle
+-from openjiuwen.agent_teams.tiny_agent import (
+-    TinyAgent,
+-    create_summary_agent,
+-    create_tiny_agent,
+-    create_title_agent,
+-    generate_summary,
+-    generate_title,
+-)
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+ 
+ __all__ = [
+     "DEFAULT_LEADER_MEMBER_NAME",
+@@ -115,4 +115,20 @@
+     "create_summary_agent",
+     "generate_title",
+     "generate_summary",
+-]
++]
++
++# Local image optimization: original objects, with declared bootstrap imports.
++from importlib import import_module as _agentos_import_module
++_agentos_lazy_exports = {'TeamAgent': ('openjiuwen.agent_teams.agent.team_agent', 'TeamAgent'), 'DEFAULT_LEADER_MEMBER_NAME': ('openjiuwen.agent_teams.constants', 'DEFAULT_LEADER_MEMBER_NAME'), 'HUMAN_AGENT_MEMBER_NAME': ('openjiuwen.agent_teams.constants', 'HUMAN_AGENT_MEMBER_NAME'), 'RESERVED_MEMBER_NAMES': ('openjiuwen.agent_teams.constants', 'RESERVED_MEMBER_NAMES'), 'USER_PSEUDO_MEMBER_NAME': ('openjiuwen.agent_teams.constants', 'USER_PSEUDO_MEMBER_NAME'), 'TEAM_JOIN_ENV': ('openjiuwen.agent_teams.external', 'TEAM_JOIN_ENV'), 'ExternalTeamClient': ('openjiuwen.agent_teams.external', 'ExternalTeamClient'), 'TeamJoinDescriptor': ('openjiuwen.agent_teams.external', 'TeamJoinDescriptor'), 'ForkContext': ('openjiuwen.agent_teams.fork', 'ForkContext'), 'HumanAgentInbox': ('openjiuwen.agent_teams.interaction', 'HumanAgentInbox'), 'HumanAgentNotEnabledError': ('openjiuwen.agent_teams.interaction', 'HumanAgentNotEnabledError'), 'UnknownHumanAgentError': ('openjiuwen.agent_teams.interaction', 'UnknownHumanAgentError'), 'UserInbox': ('openjiuwen.agent_teams.interaction', 'UserInbox'), 'is_reserved_name': ('openjiuwen.agent_teams.interaction', 'is_reserved_name'), 'parse_mention': ('openjiuwen.agent_teams.interaction', 'parse_mention'), 'InProcessMessager': ('openjiuwen.agent_teams.messager', 'InProcessMessager'), 'Messager': ('openjiuwen.agent_teams.messager', 'Messager'), 'MessagerPeerConfig': ('openjiuwen.agent_teams.messager', 'MessagerPeerConfig'), 'MessagerTransportConfig': ('openjiuwen.agent_teams.messager', 'MessagerTransportConfig'), 'PyZmqMessager': ('openjiuwen.agent_teams.messager', 'PyZmqMessager'), 'create_messager': ('openjiuwen.agent_teams.messager', 'create_messager'), 'DeepAgentSpec': ('openjiuwen.agent_teams.schema.blueprint', 'DeepAgentSpec'), 'LeaderSpec': ('openjiuwen.agent_teams.schema.blueprint', 'LeaderSpec'), 'StorageSpec': ('openjiuwen.agent_teams.schema.blueprint', 'StorageSpec'), 'TeamAgentSpec': ('openjiuwen.agent_teams.schema.blueprint', 'TeamAgentSpec'), 'TinyAgentSpec': ('openjiuwen.agent_teams.schema.blueprint', 'TinyAgentSpec'), 'TransportSpec': ('openjiuwen.agent_teams.schema.blueprint', 'TransportSpec'), 'TeamEvent': ('openjiuwen.agent_teams.schema.events', 'TeamEvent'), 'TeamOutputSchema': ('openjiuwen.agent_teams.schema.stream', 'TeamOutputSchema'), 'ModelPoolEntry': ('openjiuwen.agent_teams.models', 'ModelPoolEntry'), 'RunAction': ('openjiuwen.agent_teams.runtime', 'RunAction'), 'RunActionKind': ('openjiuwen.agent_teams.runtime', 'RunActionKind'), 'TeamRuntimeActivation': ('openjiuwen.agent_teams.runtime', 'TeamRuntimeActivation'), 'TeamRuntimeManager': ('openjiuwen.agent_teams.runtime', 'TeamRuntimeManager'), 'TeamLifecycle': ('openjiuwen.agent_teams.schema.team', 'TeamLifecycle'), 'TeamMemberSpec': ('openjiuwen.agent_teams.schema.team', 'TeamMemberSpec'), 'TeamRole': ('openjiuwen.agent_teams.schema.team', 'TeamRole'), 'TeamRuntimeContext': ('openjiuwen.agent_teams.schema.team', 'TeamRuntimeContext'), 'TeamSpec': ('openjiuwen.agent_teams.schema.team', 'TeamSpec'), 'ReliabilityConfig': ('openjiuwen.agent_teams.reliability', 'ReliabilityConfig'), 'InProcessSpawnHandle': ('openjiuwen.agent_teams.spawn', 'InProcessSpawnHandle'), 'TinyAgent': ('openjiuwen.agent_teams.tiny_agent', 'TinyAgent'), 'create_summary_agent': ('openjiuwen.agent_teams.tiny_agent', 'create_summary_agent'), 'create_tiny_agent': ('openjiuwen.agent_teams.tiny_agent', 'create_tiny_agent'), 'create_title_agent': ('openjiuwen.agent_teams.tiny_agent', 'create_title_agent'), 'generate_summary': ('openjiuwen.agent_teams.tiny_agent', 'generate_summary'), 'generate_title': ('openjiuwen.agent_teams.tiny_agent', 'generate_title')}
++
++def __getattr__(name):
++    target = _agentos_lazy_exports.get(name)
++    if target is None:
++        raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
++    value = getattr(_agentos_import_module(target[0]), target[1])
++    globals()[name] = value
++    return value
++
++
++def __dir__():
++    return sorted(set(globals()) | set(_agentos_lazy_exports))

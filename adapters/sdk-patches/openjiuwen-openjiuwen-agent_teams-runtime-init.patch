@@ -1,0 +1,61 @@
+--- a/openjiuwen/agent_teams/runtime/__init__.py
++++ b/openjiuwen/agent_teams/runtime/__init__.py
+@@ -3,21 +3,21 @@
+ 
+ """Runner-scoped runtime management for TeamAgent."""
+ 
+-from openjiuwen.agent_teams.runtime.dispatch import (
+-    RunAction,
+-    RunActionKind,
+-)
+-from openjiuwen.agent_teams.runtime.manager import (
+-    TeamRuntimeActivation,
+-    TeamRuntimeManager,
+-    TeamSessionReleaseInfo,
+-)
+-from openjiuwen.agent_teams.runtime.pool import (
+-    ActiveTeam,
+-    ActiveTeamInfo,
+-    RuntimeState,
+-    TeamRuntimePool,
+-)
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+ 
+ __all__ = [
+     "ActiveTeam",
+@@ -29,4 +29,20 @@
+     "TeamRuntimeManager",
+     "TeamRuntimePool",
+     "TeamSessionReleaseInfo",
+-]
++]
++
++# Local image optimization: original objects, with declared bootstrap imports.
++from importlib import import_module as _agentos_import_module
++_agentos_lazy_exports = {'RunAction': ('openjiuwen.agent_teams.runtime.dispatch', 'RunAction'), 'RunActionKind': ('openjiuwen.agent_teams.runtime.dispatch', 'RunActionKind'), 'TeamRuntimeActivation': ('openjiuwen.agent_teams.runtime.manager', 'TeamRuntimeActivation'), 'TeamRuntimeManager': ('openjiuwen.agent_teams.runtime.manager', 'TeamRuntimeManager'), 'TeamSessionReleaseInfo': ('openjiuwen.agent_teams.runtime.manager', 'TeamSessionReleaseInfo'), 'ActiveTeam': ('openjiuwen.agent_teams.runtime.pool', 'ActiveTeam'), 'ActiveTeamInfo': ('openjiuwen.agent_teams.runtime.pool', 'ActiveTeamInfo'), 'RuntimeState': ('openjiuwen.agent_teams.runtime.pool', 'RuntimeState'), 'TeamRuntimePool': ('openjiuwen.agent_teams.runtime.pool', 'TeamRuntimePool')}
++
++def __getattr__(name):
++    target = _agentos_lazy_exports.get(name)
++    if target is None:
++        raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
++    value = getattr(_agentos_import_module(target[0]), target[1])
++    globals()[name] = value
++    return value
++
++
++def __dir__():
++    return sorted(set(globals()) | set(_agentos_lazy_exports))

@@ -1,0 +1,1258 @@
+[
+  {
+    "protocolVersion": "agentos/1",
+    "extensionId": "hetero-1",
+    "schemaVersion": "1",
+    "requestId": "h1",
+    "targetRef": {
+      "tenantId": "t",
+      "authorityDomain": "d",
+      "objectId": "d"
+    },
+    "expectedVersions": {
+      "domain": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "d"
+        },
+        "revision": "0"
+      },
+      "deployment": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      }
+    },
+    "payloadType": "RegisterEngineProfile",
+    "payload": {
+      "profile": {
+        "profileRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "engineNamespace": "x",
+        "language": "python",
+        "sdkIdentity": {
+          "repositoryUrl": "x",
+          "commit": "8af9d25784e704a4b11d71bd673257c68505fcb8",
+          "releaseLabel": "x",
+          "packageArtifactRef": {
+            "ref": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "digest": {
+              "kind": "COMMAND_PAYLOAD",
+              "schemaVersion": "1",
+              "algorithm": "SHA-256",
+              "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "sizeBytes": "0",
+            "mediaType": "x",
+            "storageVersion": "x"
+          },
+          "interpreterArtifactRef": {
+            "ref": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "digest": {
+              "kind": "COMMAND_PAYLOAD",
+              "schemaVersion": "1",
+              "algorithm": "SHA-256",
+              "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "sizeBytes": "0",
+            "mediaType": "x",
+            "storageVersion": "x"
+          },
+          "dependencyManifestRef": {
+            "ref": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "digest": {
+              "kind": "COMMAND_PAYLOAD",
+              "schemaVersion": "1",
+              "algorithm": "SHA-256",
+              "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "sizeBytes": "0",
+            "mediaType": "x",
+            "storageVersion": "x"
+          }
+        },
+        "hostBuild": {
+          "kind": "COMMAND_PAYLOAD",
+          "schemaVersion": "1",
+          "algorithm": "SHA-256",
+          "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "adapterBuild": {
+          "kind": "COMMAND_PAYLOAD",
+          "schemaVersion": "1",
+          "algorithm": "SHA-256",
+          "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "applicationReleaseRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "deploymentRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "protocolDigests": [
+          {
+            "kind": "COMMAND_PAYLOAD",
+            "schemaVersion": "1",
+            "algorithm": "SHA-256",
+            "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+          }
+        ],
+        "executionMode": "HOSTED_ENGINE",
+        "capabilityVector": {
+          "identity": {
+            "state": "SUPPORTED_WITH_EVIDENCE",
+            "scopeRef": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "evidenceRefs": [],
+            "limitationCodes": []
+          },
+          "startDedup": {
+            "state": "SUPPORTED_WITH_EVIDENCE",
+            "scopeRef": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "evidenceRefs": [],
+            "limitationCodes": []
+          },
+          "observe": {
+            "state": "SUPPORTED_WITH_EVIDENCE",
+            "scopeRef": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "evidenceRefs": [],
+            "limitationCodes": []
+          },
+          "cancelGranularity": {
+            "state": "SUPPORTED_WITH_EVIDENCE",
+            "scopeRef": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "evidenceRefs": [],
+            "limitationCodes": []
+          },
+          "nativeResume": {
+            "state": "SUPPORTED_WITH_EVIDENCE",
+            "scopeRef": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "evidenceRefs": [],
+            "limitationCodes": []
+          },
+          "occurrenceMapping": {
+            "state": "SUPPORTED_WITH_EVIDENCE",
+            "scopeRef": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "evidenceRefs": [],
+            "limitationCodes": []
+          },
+          "egressCoverage": {
+            "state": "SUPPORTED_WITH_EVIDENCE",
+            "scopeRef": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "evidenceRefs": [],
+            "limitationCodes": []
+          },
+          "quotaMetering": {
+            "state": "SUPPORTED_WITH_EVIDENCE",
+            "scopeRef": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "evidenceRefs": [],
+            "limitationCodes": []
+          },
+          "evidenceProvenance": {
+            "state": "SUPPORTED_WITH_EVIDENCE",
+            "scopeRef": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "evidenceRefs": [],
+            "limitationCodes": []
+          },
+          "federation": {
+            "state": "SUPPORTED_WITH_EVIDENCE",
+            "scopeRef": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "evidenceRefs": [],
+            "limitationCodes": []
+          },
+          "recoveryQuery": {
+            "state": "SUPPORTED_WITH_EVIDENCE",
+            "scopeRef": {
+              "tenantId": "t",
+              "authorityDomain": "d",
+              "objectId": "x"
+            },
+            "evidenceRefs": [],
+            "limitationCodes": []
+          }
+        },
+        "supportedCheckpointFormats": [],
+        "operationContractRefs": [
+          {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          }
+        ],
+        "policyDigest": {
+          "kind": "COMMAND_PAYLOAD",
+          "schemaVersion": "1",
+          "algorithm": "SHA-256",
+          "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "environmentContractRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "dependencyManifestRef": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "digest": {
+            "kind": "COMMAND_PAYLOAD",
+            "schemaVersion": "1",
+            "algorithm": "SHA-256",
+            "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "sizeBytes": "0",
+          "mediaType": "x",
+          "storageVersion": "x"
+        },
+        "limitations": []
+      }
+    },
+    "payloadDigest": {
+      "kind": "COMMAND_PAYLOAD",
+      "schemaVersion": "1",
+      "algorithm": "SHA-256",
+      "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "deadline": "2026-11-03T00:00:00.000Z"
+  },
+  {
+    "protocolVersion": "agentos/1",
+    "extensionId": "hetero-1",
+    "schemaVersion": "1",
+    "requestId": "h2",
+    "targetRef": {
+      "tenantId": "t",
+      "authorityDomain": "d",
+      "objectId": "d"
+    },
+    "expectedVersions": {
+      "domain": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "d"
+        },
+        "revision": "0"
+      },
+      "deployment": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      },
+      "qualificationHead": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      }
+    },
+    "payloadType": "RecordQualification",
+    "payload": {
+      "qualification": {
+        "qualificationRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "key": {
+          "kind": "COMMAND_PAYLOAD",
+          "schemaVersion": "1",
+          "algorithm": "SHA-256",
+          "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "profileRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "deploymentRevision": "0",
+        "scopeRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "operationContractRefs": [
+          {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          }
+        ],
+        "providerProfileRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "environmentDigest": {
+          "kind": "COMMAND_PAYLOAD",
+          "schemaVersion": "1",
+          "algorithm": "SHA-256",
+          "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "policyDigest": {
+          "kind": "COMMAND_PAYLOAD",
+          "schemaVersion": "1",
+          "algorithm": "SHA-256",
+          "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "identityPolicyRevision": "0",
+        "testedCapabilities": [],
+        "caseResultRefs": [
+          {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          }
+        ],
+        "assessorRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "assessedAt": "2026-11-03T00:00:00.000Z",
+        "validUntil": "2026-11-03T00:00:00.000Z",
+        "status": "DEV_BOUNDED"
+      }
+    },
+    "payloadDigest": {
+      "kind": "COMMAND_PAYLOAD",
+      "schemaVersion": "1",
+      "algorithm": "SHA-256",
+      "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "deadline": "2026-11-03T00:00:00.000Z"
+  },
+  {
+    "protocolVersion": "agentos/1",
+    "extensionId": "hetero-1",
+    "schemaVersion": "1",
+    "requestId": "h3",
+    "targetRef": {
+      "tenantId": "t",
+      "authorityDomain": "d",
+      "objectId": "d"
+    },
+    "expectedVersions": {
+      "domain": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "d"
+        },
+        "revision": "0"
+      },
+      "qualificationHead": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      }
+    },
+    "payloadType": "WithdrawQualification",
+    "payload": {
+      "qualificationRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "x"
+      },
+      "reason": "x",
+      "affectedScope": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "x"
+      },
+      "critical": true
+    },
+    "payloadDigest": {
+      "kind": "COMMAND_PAYLOAD",
+      "schemaVersion": "1",
+      "algorithm": "SHA-256",
+      "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "deadline": "2026-11-03T00:00:00.000Z"
+  },
+  {
+    "protocolVersion": "agentos/1",
+    "extensionId": "hetero-1",
+    "schemaVersion": "1",
+    "requestId": "h4",
+    "targetRef": {
+      "tenantId": "t",
+      "authorityDomain": "d",
+      "objectId": "d"
+    },
+    "expectedVersions": {
+      "domain": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "d"
+        },
+        "revision": "0"
+      },
+      "endpointHead": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      }
+    },
+    "payloadType": "RegisterServiceEndpoint",
+    "payload": {
+      "endpoint": {
+        "endpointRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0",
+        "serviceIdentityRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "providerAccountRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "origin": "http://127.0.0.1:8181",
+        "tlsPolicyRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "remoteTenantBindingRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "allowedAgentRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "credentialAudience": "x",
+        "credentialReference": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "connectorProfileRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "apiMappingArtifact": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "digest": {
+            "kind": "COMMAND_PAYLOAD",
+            "schemaVersion": "1",
+            "algorithm": "SHA-256",
+            "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "sizeBytes": "0",
+          "mediaType": "x",
+          "storageVersion": "x"
+        },
+        "operationContractRefs": [
+          {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          }
+        ],
+        "privacyPolicyRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "retentionPolicyRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "priceContractRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "recoveryAdapterRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "callbackPolicyRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "availabilityDeadline": "2026-11-03T00:00:00.000Z",
+        "state": "REGISTERED"
+      },
+      "sourceIdentityEvidenceRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "x"
+      }
+    },
+    "payloadDigest": {
+      "kind": "COMMAND_PAYLOAD",
+      "schemaVersion": "1",
+      "algorithm": "SHA-256",
+      "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "deadline": "2026-11-03T00:00:00.000Z"
+  },
+  {
+    "protocolVersion": "agentos/1",
+    "extensionId": "hetero-1",
+    "schemaVersion": "1",
+    "requestId": "h5",
+    "targetRef": {
+      "tenantId": "t",
+      "authorityDomain": "d",
+      "objectId": "d"
+    },
+    "expectedVersions": {
+      "domain": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "d"
+        },
+        "revision": "0"
+      },
+      "binding": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      },
+      "action": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      },
+      "endpoint": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      }
+    },
+    "payloadType": "LinkServiceInvocation",
+    "payload": {
+      "callId": "x",
+      "bindingRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "x"
+      },
+      "startDispatchId": "x",
+      "invokeActionRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "x"
+      },
+      "endpointRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "x"
+      },
+      "endpointRevision": "0",
+      "sourceSessionRef": "x",
+      "sourceGeneration": "0",
+      "clientCorrelationId": "x",
+      "inputManifestRef": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "digest": {
+          "kind": "COMMAND_PAYLOAD",
+          "schemaVersion": "1",
+          "algorithm": "SHA-256",
+          "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "sizeBytes": "0",
+        "mediaType": "x",
+        "storageVersion": "x"
+      },
+      "inputDigest": {
+        "kind": "COMMAND_PAYLOAD",
+        "schemaVersion": "1",
+        "algorithm": "SHA-256",
+        "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    "payloadDigest": {
+      "kind": "COMMAND_PAYLOAD",
+      "schemaVersion": "1",
+      "algorithm": "SHA-256",
+      "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "deadline": "2026-11-03T00:00:00.000Z"
+  },
+  {
+    "protocolVersion": "agentos/1",
+    "extensionId": "hetero-1",
+    "schemaVersion": "1",
+    "requestId": "h6",
+    "targetRef": {
+      "tenantId": "t",
+      "authorityDomain": "d",
+      "objectId": "d"
+    },
+    "expectedVersions": {
+      "domain": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "d"
+        },
+        "revision": "0"
+      },
+      "call": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      },
+      "sourceHead": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      }
+    },
+    "payloadType": "RecordServiceObservation",
+    "payload": {
+      "observation": {
+        "observationRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "callRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "endpointRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "endpointRevision": "0",
+        "sourceGeneration": "0",
+        "sourceEventId": "x",
+        "kind": "INVOCATION_ID",
+        "bodyArtifactRef": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "digest": {
+            "kind": "COMMAND_PAYLOAD",
+            "schemaVersion": "1",
+            "algorithm": "SHA-256",
+            "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "sizeBytes": "0",
+          "mediaType": "x",
+          "storageVersion": "x"
+        },
+        "bodyDigest": {
+          "kind": "COMMAND_PAYLOAD",
+          "schemaVersion": "1",
+          "algorithm": "SHA-256",
+          "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "observedAt": "2026-11-03T00:00:00.000Z",
+        "verifiedSourceRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "requestCorrelation": "x",
+        "assurance": "SERVICE_CLAIM"
+      }
+    },
+    "payloadDigest": {
+      "kind": "COMMAND_PAYLOAD",
+      "schemaVersion": "1",
+      "algorithm": "SHA-256",
+      "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "deadline": "2026-11-03T00:00:00.000Z"
+  },
+  {
+    "protocolVersion": "agentos/1",
+    "extensionId": "hetero-1",
+    "schemaVersion": "1",
+    "requestId": "h7",
+    "targetRef": {
+      "tenantId": "t",
+      "authorityDomain": "d",
+      "objectId": "d"
+    },
+    "expectedVersions": {
+      "domain": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "d"
+        },
+        "revision": "0"
+      },
+      "call": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      },
+      "reservation": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      }
+    },
+    "payloadType": "RecordServiceCapacity",
+    "payload": {
+      "witness": {
+        "witnessRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "callRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "resourceReservationRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "sourceGeneration": "0",
+        "status": "TERMINATED_AND_RELEASED",
+        "noFurtherExecution": true,
+        "inflightDispatchCleared": true,
+        "sourceEvidenceRefs": [
+          {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          }
+        ],
+        "verifiedAt": "2026-11-03T00:00:00.000Z",
+        "verificationContractRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        }
+      }
+    },
+    "payloadDigest": {
+      "kind": "COMMAND_PAYLOAD",
+      "schemaVersion": "1",
+      "algorithm": "SHA-256",
+      "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "deadline": "2026-11-03T00:00:00.000Z"
+  },
+  {
+    "protocolVersion": "agentos/1",
+    "extensionId": "hetero-1",
+    "schemaVersion": "1",
+    "requestId": "h8",
+    "targetRef": {
+      "tenantId": "t",
+      "authorityDomain": "d",
+      "objectId": "d"
+    },
+    "expectedVersions": {
+      "domain": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "d"
+        },
+        "revision": "0"
+      },
+      "work": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      },
+      "contract": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      },
+      "plan": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      },
+      "oldBinding": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      },
+      "continuationHead": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      }
+    },
+    "payloadType": "PrepareContinuation",
+    "payload": {
+      "manifest": {
+        "continuationRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "workRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "workRevision": "0",
+        "contractRevision": "0",
+        "planRevision": "0",
+        "oldBindingRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "oldBindingRevision": "0",
+        "targetDeploymentRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "targetProfileRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "requiredCapabilities": [],
+        "targetScope": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "targetContextManifestRef": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "digest": {
+            "kind": "COMMAND_PAYLOAD",
+            "schemaVersion": "1",
+            "algorithm": "SHA-256",
+            "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "sizeBytes": "0",
+          "mediaType": "x",
+          "storageVersion": "x"
+        },
+        "confirmedArtifactRefs": [],
+        "dependencyRefs": [],
+        "occurrenceMapRef": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "digest": {
+            "kind": "COMMAND_PAYLOAD",
+            "schemaVersion": "1",
+            "algorithm": "SHA-256",
+            "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "sizeBytes": "0",
+          "mediaType": "x",
+          "storageVersion": "x"
+        },
+        "unresolvedRefs": [],
+        "unresolvedDigest": {
+          "kind": "COMMAND_PAYLOAD",
+          "schemaVersion": "1",
+          "algorithm": "SHA-256",
+          "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "resourceSnapshotRef": {
+          "ref": {
+            "tenantId": "t",
+            "authorityDomain": "d",
+            "objectId": "x"
+          },
+          "digest": {
+            "kind": "COMMAND_PAYLOAD",
+            "schemaVersion": "1",
+            "algorithm": "SHA-256",
+            "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          "sizeBytes": "0",
+          "mediaType": "x",
+          "storageVersion": "x"
+        },
+        "sourceObservationWatermarks": [],
+        "waitRefs": [],
+        "reason": "x",
+        "ownerRef": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "validUntil": "2026-11-03T00:00:00.000Z"
+      }
+    },
+    "payloadDigest": {
+      "kind": "COMMAND_PAYLOAD",
+      "schemaVersion": "1",
+      "algorithm": "SHA-256",
+      "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "deadline": "2026-11-03T00:00:00.000Z"
+  },
+  {
+    "protocolVersion": "agentos/1",
+    "extensionId": "hetero-1",
+    "schemaVersion": "1",
+    "requestId": "h9",
+    "targetRef": {
+      "tenantId": "t",
+      "authorityDomain": "d",
+      "objectId": "d"
+    },
+    "expectedVersions": {
+      "domain": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "d"
+        },
+        "revision": "0"
+      },
+      "continuation": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      },
+      "work": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      },
+      "contract": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      },
+      "plan": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      },
+      "oldBinding": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      }
+    },
+    "payloadType": "CommitContinuation",
+    "payload": {
+      "continuationRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "x"
+      },
+      "manifestDigest": {
+        "kind": "COMMAND_PAYLOAD",
+        "schemaVersion": "1",
+        "algorithm": "SHA-256",
+        "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "targetRunId": "x",
+      "recoveryWitnessRefs": [
+        {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        }
+      ]
+    },
+    "payloadDigest": {
+      "kind": "COMMAND_PAYLOAD",
+      "schemaVersion": "1",
+      "algorithm": "SHA-256",
+      "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "deadline": "2026-11-03T00:00:00.000Z"
+  },
+  {
+    "protocolVersion": "agentos/1",
+    "extensionId": "hetero-1",
+    "schemaVersion": "1",
+    "requestId": "h10",
+    "targetRef": {
+      "tenantId": "t",
+      "authorityDomain": "d",
+      "objectId": "d"
+    },
+    "expectedVersions": {
+      "domain": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "d"
+        },
+        "revision": "0"
+      },
+      "endpointHead": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      }
+    },
+    "payloadType": "RetireServiceEndpoint",
+    "payload": {
+      "endpointRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "x"
+      },
+      "expectedRevision": "0",
+      "mode": "DRAIN",
+      "retentionManifestRef": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "digest": {
+          "kind": "COMMAND_PAYLOAD",
+          "schemaVersion": "1",
+          "algorithm": "SHA-256",
+          "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "sizeBytes": "0",
+        "mediaType": "x",
+        "storageVersion": "x"
+      }
+    },
+    "payloadDigest": {
+      "kind": "COMMAND_PAYLOAD",
+      "schemaVersion": "1",
+      "algorithm": "SHA-256",
+      "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "deadline": "2026-11-03T00:00:00.000Z"
+  },
+  {
+    "protocolVersion": "agentos/1",
+    "extensionId": "hetero-1",
+    "schemaVersion": "1",
+    "requestId": "h11",
+    "targetRef": {
+      "tenantId": "t",
+      "authorityDomain": "d",
+      "objectId": "d"
+    },
+    "expectedVersions": {
+      "domain": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "d"
+        },
+        "revision": "0"
+      },
+      "binding": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      },
+      "endpoint": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      },
+      "qualificationHead": {
+        "ref": {
+          "tenantId": "t",
+          "authorityDomain": "d",
+          "objectId": "x"
+        },
+        "revision": "0"
+      }
+    },
+    "payloadType": "ConfirmServiceBinding",
+    "payload": {
+      "bindingRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "x"
+      },
+      "connectorAppliedReceiptRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "x"
+      },
+      "endpointRef": {
+        "tenantId": "t",
+        "authorityDomain": "d",
+        "objectId": "x"
+      },
+      "endpointRevision": "0"
+    },
+    "payloadDigest": {
+      "kind": "COMMAND_PAYLOAD",
+      "schemaVersion": "1",
+      "algorithm": "SHA-256",
+      "hex": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "deadline": "2026-11-03T00:00:00.000Z"
+  }
+]

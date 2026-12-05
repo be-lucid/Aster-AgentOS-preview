@@ -1,0 +1,34 @@
+{
+  "extensionId": "v40-reference-1",
+  "schemaVersion": "1",
+  "vectors": {
+    "AdmitAttempt": {
+      "payloadDigest": "d3be3493761bbcd444f098724c0beaa3ceda19a0077e13f20632f277149e13f8",
+      "fingerprint": "370f5dade9b56fd59ae9aa359a74e5d4d0f150497e31bb9bcc9b3ee250dfffe1"
+    },
+    "RecordAdaptiveRound": {
+      "payloadDigest": "ec71a467a89b7d0f83aa2f867225e165c4344d40da483ad58e0221364d3bebe7",
+      "fingerprint": "3974c57e688f56a517a12edcce4dfe61f2990b4a89193cf1e0ddb7a347dd2d8e"
+    },
+    "PrepareContinuation": {
+      "payloadDigest": "576b2fa90f091c4b39b36c69a0952e31b5d3f0cba7e78620cfba8ff50212b9b5",
+      "fingerprint": "a9524d05f588d4e47554dce3e56c03145d35d7bcdbddd4b3d4fc717b4b0b9326"
+    },
+    "CommitContinuation": {
+      "payloadDigest": "fe2d9ce87e68829861de4f9f3f1d898d48774a5806d3ce52f764456dfb3e41ed",
+      "fingerprint": "39b79f92ebfa797a6b69a35fa4f0a567506cd9ce9d6612dc919b42629621e89a"
+    },
+    "ConfirmEnvironment": {
+      "payloadDigest": "2cf8e8b622cabf6d2d9a0ab228842b9e8d8efaa0fd285f5de13008a205b79bb0",
+      "fingerprint": "638326d857b7815717ec14d860f086293571042c5e74d85743576c90ebd36fad"
+    },
+    "ActivateBinding": {
+      "payloadDigest": "8e5f8e1ff300ae127168b4f2bbc14b7b51228a654d149ab5436b1a70b9bf4993",
+      "fingerprint": "f6b4c0e6bc531a2aad36c479d06593243bb6a4860e4ee0dda0474bd9bfb04cca"
+    }
+  },
+  "continuation": {
+    "manifestDigest": "412e84a91be768678b299699524d5da7e80cd4d007bdb74fb3411089c18ac028",
+    "basisDigest": "bffb9ff5291cda7bd99039c26fc6de09a471c71f5cb6bb8d9d9ecd31af69c258"
+  }
+}

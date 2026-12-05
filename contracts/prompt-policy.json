@@ -1,0 +1,13 @@
+{
+  "interfaceVersion": "risk-report-prompt/1",
+  "baseline": {
+    "literalPrefix": "Assess the supplier inventory against demand 15 using this adopted observation: ",
+    "slot": {"name": "inventoryEvidence", "type": "ADOPTED_INVENTORY_OBSERVATION"}
+  },
+  "clauses": [
+    {"id": "SOURCE_CONFLICT", "instruction": "State any conflict between visible sources. Identify the sources and give each claim its own attribution."},
+    {"id": "VERIFICATION_GAP", "instruction": "Distinguish current verified facts from claims that still require verification. Describe the missing evidence."},
+    {"id": "CONDITIONAL_RECOMMENDATION", "instruction": "Give a conditional recommendation when evidence is incomplete and state the conditions that would change it."},
+    {"id": "NEXT_OWNER", "instruction": "Name the next verification owner only when the current Work assigns one. Otherwise state that assignment is pending."}
+  ]
+}

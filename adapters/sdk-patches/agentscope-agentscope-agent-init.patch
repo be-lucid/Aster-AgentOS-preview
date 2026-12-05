@@ -1,0 +1,32 @@
+--- a/agentscope/agent/__init__.py
++++ b/agentscope/agent/__init__.py
+@@ -1,18 +1,11 @@
+-# -*- coding: utf-8 -*-
+-"""Initialize the agent module."""
+-from ._agent import Agent
+-from ._a2a_agent import A2AAgent
+-from ._config import ContextConfig, InjectionConfig, ModelConfig, ReActConfig
+-from ._realtime import RealtimeAgent, TurnAggregator, TurnMetrics
+-
+-__all__ = [
+-    "Agent",
+-    "A2AAgent",
+-    "RealtimeAgent",
+-    "TurnAggregator",
+-    "TurnMetrics",
+-    "ContextConfig",
+-    "InjectionConfig",
+-    "ModelConfig",
+-    "ReActConfig",
+-]
++"""Lazy forwarding of the original SDK namespace; class implementations are unchanged."""
++from importlib import import_module as _import_module
++_EXPORTS = {'Agent': ('._agent', 'Agent'), 'A2AAgent': ('._a2a_agent', 'A2AAgent'), 'ContextConfig': ('._config', 'ContextConfig'), 'InjectionConfig': ('._config', 'InjectionConfig'), 'ModelConfig': ('._config', 'ModelConfig'), 'ReActConfig': ('._config', 'ReActConfig'), 'RealtimeAgent': ('._realtime', 'RealtimeAgent'), 'TurnAggregator': ('._realtime', 'TurnAggregator'), 'TurnMetrics': ('._realtime', 'TurnMetrics')}
++__all__ = ['Agent', 'A2AAgent', 'RealtimeAgent', 'TurnAggregator', 'TurnMetrics', 'ContextConfig', 'InjectionConfig', 'ModelConfig', 'ReActConfig']
++def __getattr__(name):
++    target=_EXPORTS.get(name)
++    if target is None:raise AttributeError("module %r has no attribute %r" % (__name__,name))
++    value=getattr(_import_module(target[0],__name__),target[1])
++    globals()[name]=value
++    return value
++def __dir__():return sorted(set(globals())|set(__all__))

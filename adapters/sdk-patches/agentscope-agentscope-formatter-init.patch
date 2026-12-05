@@ -1,0 +1,88 @@
+--- a/agentscope/formatter/__init__.py
++++ b/agentscope/formatter/__init__.py
+@@ -1,74 +1,11 @@
+-# -*- coding: utf-8 -*-
+-"""The formatter module in agentscope."""
+-
+-from ._formatter_base import FormatterBase
+-from ._dashscope_formatter import (
+-    DashScopeChatFormatter,
+-    DashScopeMultiAgentFormatter,
+-)
+-from ._anthropic_formatter import (
+-    AnthropicChatFormatter,
+-    AnthropicMultiAgentFormatter,
+-)
+-from ._openai_formatter import (
+-    OpenAIChatFormatter,
+-    OpenAIMultiAgentFormatter,
+-)
+-from ._gemini_formatter import (
+-    GeminiChatFormatter,
+-    GeminiMultiAgentFormatter,
+-)
+-from ._ollama_formatter import (
+-    OllamaChatFormatter,
+-    OllamaMultiAgentFormatter,
+-)
+-from ._deepseek_formatter import (
+-    DeepSeekChatFormatter,
+-    DeepSeekMultiAgentFormatter,
+-)
+-from ._openai_response_formatter import (
+-    OpenAIResponseFormatter,
+-    OpenAIResponseMultiAgentFormatter,
+-)
+-from ._minimax_formatter import (
+-    MiniMaxChatFormatter,
+-    MiniMaxMultiAgentFormatter,
+-)
+-from ._moonshot_formatter import (
+-    MoonshotChatFormatter,
+-    MoonshotMultiAgentFormatter,
+-)
+-from ._xai_formatter import (
+-    XAIChatFormatter,
+-    XAIMultiAgentFormatter,
+-)
+-from ._volcengine_formatter import (
+-    VolcengineChatFormatter,
+-    VolcengineMultiAgentFormatter,
+-)
+-
+-__all__ = [
+-    "FormatterBase",
+-    "DashScopeChatFormatter",
+-    "DashScopeMultiAgentFormatter",
+-    "OpenAIChatFormatter",
+-    "OpenAIMultiAgentFormatter",
+-    "AnthropicChatFormatter",
+-    "AnthropicMultiAgentFormatter",
+-    "GeminiChatFormatter",
+-    "GeminiMultiAgentFormatter",
+-    "OllamaChatFormatter",
+-    "OllamaMultiAgentFormatter",
+-    "DeepSeekChatFormatter",
+-    "DeepSeekMultiAgentFormatter",
+-    "OpenAIResponseFormatter",
+-    "OpenAIResponseMultiAgentFormatter",
+-    "MiniMaxChatFormatter",
+-    "MiniMaxMultiAgentFormatter",
+-    "MoonshotChatFormatter",
+-    "MoonshotMultiAgentFormatter",
+-    "XAIChatFormatter",
+-    "XAIMultiAgentFormatter",
+-    "VolcengineChatFormatter",
+-    "VolcengineMultiAgentFormatter",
+-]
++"""Lazy forwarding of the original SDK namespace; class implementations are unchanged."""
++from importlib import import_module as _import_module
++_EXPORTS = {'FormatterBase': ('._formatter_base', 'FormatterBase'), 'DashScopeChatFormatter': ('._dashscope_formatter', 'DashScopeChatFormatter'), 'DashScopeMultiAgentFormatter': ('._dashscope_formatter', 'DashScopeMultiAgentFormatter'), 'AnthropicChatFormatter': ('._anthropic_formatter', 'AnthropicChatFormatter'), 'AnthropicMultiAgentFormatter': ('._anthropic_formatter', 'AnthropicMultiAgentFormatter'), 'OpenAIChatFormatter': ('._openai_formatter', 'OpenAIChatFormatter'), 'OpenAIMultiAgentFormatter': ('._openai_formatter', 'OpenAIMultiAgentFormatter'), 'GeminiChatFormatter': ('._gemini_formatter', 'GeminiChatFormatter'), 'GeminiMultiAgentFormatter': ('._gemini_formatter', 'GeminiMultiAgentFormatter'), 'OllamaChatFormatter': ('._ollama_formatter', 'OllamaChatFormatter'), 'OllamaMultiAgentFormatter': ('._ollama_formatter', 'OllamaMultiAgentFormatter'), 'DeepSeekChatFormatter': ('._deepseek_formatter', 'DeepSeekChatFormatter'), 'DeepSeekMultiAgentFormatter': ('._deepseek_formatter', 'DeepSeekMultiAgentFormatter'), 'OpenAIResponseFormatter': ('._openai_response_formatter', 'OpenAIResponseFormatter'), 'OpenAIResponseMultiAgentFormatter': ('._openai_response_formatter', 'OpenAIResponseMultiAgentFormatter'), 'MiniMaxChatFormatter': ('._minimax_formatter', 'MiniMaxChatFormatter'), 'MiniMaxMultiAgentFormatter': ('._minimax_formatter', 'MiniMaxMultiAgentFormatter'), 'MoonshotChatFormatter': ('._moonshot_formatter', 'MoonshotChatFormatter'), 'MoonshotMultiAgentFormatter': ('._moonshot_formatter', 'MoonshotMultiAgentFormatter'), 'XAIChatFormatter': ('._xai_formatter', 'XAIChatFormatter'), 'XAIMultiAgentFormatter': ('._xai_formatter', 'XAIMultiAgentFormatter'), 'VolcengineChatFormatter': ('._volcengine_formatter', 'VolcengineChatFormatter'), 'VolcengineMultiAgentFormatter': ('._volcengine_formatter', 'VolcengineMultiAgentFormatter')}
++__all__ = ['FormatterBase', 'DashScopeChatFormatter', 'DashScopeMultiAgentFormatter', 'OpenAIChatFormatter', 'OpenAIMultiAgentFormatter', 'AnthropicChatFormatter', 'AnthropicMultiAgentFormatter', 'GeminiChatFormatter', 'GeminiMultiAgentFormatter', 'OllamaChatFormatter', 'OllamaMultiAgentFormatter', 'DeepSeekChatFormatter', 'DeepSeekMultiAgentFormatter', 'OpenAIResponseFormatter', 'OpenAIResponseMultiAgentFormatter', 'MiniMaxChatFormatter', 'MiniMaxMultiAgentFormatter', 'MoonshotChatFormatter', 'MoonshotMultiAgentFormatter', 'XAIChatFormatter', 'XAIMultiAgentFormatter', 'VolcengineChatFormatter', 'VolcengineMultiAgentFormatter']
++def __getattr__(name):
++    target=_EXPORTS.get(name)
++    if target is None:raise AttributeError("module %r has no attribute %r" % (__name__,name))
++    value=getattr(_import_module(target[0],__name__),target[1])
++    globals()[name]=value
++    return value
++def __dir__():return sorted(set(globals())|set(__all__))

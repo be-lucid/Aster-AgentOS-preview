@@ -1,0 +1,155 @@
+{
+  "extensionId": "hetero-1",
+  "schemaVersion": "1",
+  "commands": [
+    {
+      "id": "H01",
+      "name": "RegisterEngineProfile",
+      "permission": "catalog.engine.write",
+      "cas": [
+        "deployment"
+      ],
+      "implementationStage": "E2"
+    },
+    {
+      "id": "H02",
+      "name": "RecordQualification",
+      "permission": "qualification.record",
+      "cas": [
+        "deployment",
+        "qualificationHead"
+      ],
+      "implementationStage": "E2"
+    },
+    {
+      "id": "H03",
+      "name": "WithdrawQualification",
+      "permission": "qualification.withdraw",
+      "cas": [
+        "qualificationHead"
+      ],
+      "implementationStage": "E2"
+    },
+    {
+      "id": "H04",
+      "name": "RegisterServiceEndpoint",
+      "permission": "service.endpoint.write",
+      "cas": [
+        "endpointHead"
+      ],
+      "implementationStage": "E4"
+    },
+    {
+      "id": "H05",
+      "name": "LinkServiceInvocation",
+      "permission": "service.call.bind",
+      "cas": [
+        "binding",
+        "action",
+        "endpoint"
+      ],
+      "implementationStage": "E4"
+    },
+    {
+      "id": "H06",
+      "name": "RecordServiceObservation",
+      "permission": "service.observe",
+      "cas": [
+        "call",
+        "sourceHead"
+      ],
+      "implementationStage": "E4"
+    },
+    {
+      "id": "H07",
+      "name": "RecordServiceCapacity",
+      "permission": "service.capacity.observe",
+      "cas": [
+        "call",
+        "reservation"
+      ],
+      "implementationStage": "E4"
+    },
+    {
+      "id": "H08",
+      "name": "PrepareContinuation",
+      "permission": "run.continue.prepare",
+      "cas": [
+        "work",
+        "contract",
+        "plan",
+        "oldBinding",
+        "continuationHead"
+      ],
+      "implementationStage": "E5"
+    },
+    {
+      "id": "H09",
+      "name": "CommitContinuation",
+      "permission": "run.continue.commit",
+      "cas": [
+        "continuation",
+        "work",
+        "contract",
+        "plan",
+        "oldBinding"
+      ],
+      "implementationStage": "E5"
+    },
+    {
+      "id": "H10",
+      "name": "RetireServiceEndpoint",
+      "permission": "service.endpoint.retire",
+      "cas": [
+        "endpointHead"
+      ],
+      "implementationStage": "E4"
+    },
+    {
+      "id": "H11",
+      "name": "ConfirmServiceBinding",
+      "permission": "run.environment.confirm.service",
+      "cas": [
+        "binding",
+        "endpoint",
+        "qualificationHead"
+      ],
+      "implementationStage": "E4"
+    }
+  ],
+  "extendedLegacyCommands": [
+    "ReserveAction",
+    "AdmitAttempt",
+    "ObserveEffect",
+    "BindRecovery",
+    "QueryOriginal",
+    "RecordUsage",
+    "RegisterWait",
+    "AppendSignal",
+    "ConsumeWait",
+    "ExpireWait"
+  ],
+  "recordTypes": [
+    "EngineProfile",
+    "Qualification",
+    "ServiceEndpoint",
+    "ServiceInvocation",
+    "ServiceObservation",
+    "ServiceCapacityWitness",
+    "ConnectorAppliedReceipt",
+    "ContinuationManifest"
+  ],
+  "capabilities": [
+    "identity",
+    "startDedup",
+    "observe",
+    "cancelGranularity",
+    "nativeResume",
+    "occurrenceMapping",
+    "egressCoverage",
+    "quotaMetering",
+    "evidenceProvenance",
+    "federation",
+    "recoveryQuery"
+  ]
+}

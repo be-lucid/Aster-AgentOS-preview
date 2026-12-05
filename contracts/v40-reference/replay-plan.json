@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1",
+  "profileRef": "V40-REF-WIN1",
+  "fixtureRef": "scenarios.json",
+  "fixtureClock": "2026-11-10T00:00:00Z",
+  "steps": {
+    "R1": {"after": [], "role": "risk-runner", "input": "I1", "oracle": "ADOPT_I1"},
+    "R2": {"after": ["R1"], "role": "inventory-source", "input": "I2", "oracle": "STALE_DRAFT_REJECTED"},
+    "R3": {"after": ["R2"], "role": "risk-coordinator", "input": "original-step", "oracle": "ONE_LAWFUL_SUCCESSOR"},
+    "R5": {"after": ["R3"], "role": "risk-acceptor", "input": "VO-R1", "oracle": "INDEPENDENT_ACCEPTANCE"},
+    "P1": {"after": ["R5"], "role": "purchase-approver", "input": "VO-P1", "oracle": "SEPARATE_EXACT_APPROVAL"},
+    "P2": {"after": ["P1"], "role": "purchase-runner", "input": "Q-01", "oracle": "CUT_OR_SOURCE_REJECTION"},
+    "P3": {"after": ["P1"], "role": "purchase-runner", "input": "original-attempt", "oracle": "ONE_EFFECT_UNKNOWN_REPLY"},
+    "P4": {"after": ["P3"], "role": "recovery-operator", "input": "original-query", "oracle": "ORIGINAL_EFFECT_AND_BILL_SEPARATE"},
+    "P5": {"after": ["P4"], "role": "purchase-acceptor", "input": "original-delivery", "oracle": "INDEPENDENT_DECISION_AND_TAIL"}
+  },
+  "branches": [
+    {"id": "R_READY", "steps": ["R1", "R2", "R3", "R5"], "injectAt": "R2", "event": "I2_AFTER_I1_DRAFT", "expect": "CURRENT_EVIDENCE_ACCEPTED"},
+    {"id": "R_WAIT", "steps": ["R1", "R2", "R3"], "injectAt": "R3", "event": "EVIDENCE_TEMPORARILY_UNAVAILABLE", "expect": "WAIT_WITH_OWNER"},
+    {"id": "R_BOUNDED_EXIT", "steps": ["R1", "R2", "R3"], "injectAt": "R3", "event": "NO_LAWFUL_SUCCESSOR", "expect": "STOP_WITH_OWNER"},
+    {"id": "P_SOURCE_STALE", "steps": ["R1", "R2", "R3", "R5", "P1", "P2"], "injectAt": "P2", "event": "Q_01_ADVANCE_WITHOUT_NOTIFICATION", "expect": "ZERO_SOURCE_ORDERS"},
+    {"id": "P_REQUIRED_BASIS_INVALIDATED", "steps": ["R1", "R2", "R3", "R5", "P1", "P2"], "injectAt": "P2", "event": "T2_THEN_PASS_OR_OUTCOME_INVALIDATED", "expect": "D_BARRIER_BLOCKS_OLD_CONSUMPTION"},
+    {"id": "P_ORIGINAL_RECOVERY", "steps": ["R1", "R2", "R3", "R5", "P1", "P3", "P4", "P5"], "injectAt": "P3", "event": "COMMITTED_SOURCE_REPLY_LOST", "expect": "ONE_EFFECT_ORIGINAL_DISPOSITION", "dispositionModes": ["CLOSING", "DRAINING", "RECOVERY_ONLY"]}
+  ],
+  "clockVectors": [
+    {"id": "R_DECIDE_BEFORE_EXPIRY", "window": "R_DECISION", "origin": 150, "at": 269, "allowed": true},
+    {"id": "R_DECIDE_EQUAL_EXPIRY", "window": "R_DECISION", "origin": 150, "at": 270, "allowed": false},
+    {"id": "R_EARLIER_QUESTION_EXPIRED", "window": "R_DECISION", "origin": 0, "at": 150, "allowed": false},
+    {"id": "R_NEW_EXECUTE_EQUAL_EXPIRY", "window": "R_EXECUTE", "origin": 0, "at": 180, "allowed": false},
+    {"id": "P_NEW_EXECUTE_EQUAL_EXPIRY", "window": "P_EXECUTE", "origin": 0, "at": 120, "allowed": false},
+    {"id": "P_GRANT_EARLIEST_EXPIRY", "window": "P_SEND", "origin": 115, "at": 120, "otherDeadlines": [120, 124], "allowed": false},
+    {"id": "P_ORIGINAL_QUERY_BEFORE_EXPIRY", "window": "P_DISPOSITION", "origin": 90, "at": 269, "allowed": true},
+    {"id": "P_ORIGINAL_QUERY_EQUAL_EXPIRY", "window": "P_DISPOSITION", "origin": 90, "at": 270, "allowed": false},
+    {"id": "P_ORIGINAL_DECIDE_EQUAL_EXPIRY", "window": "P_DECISION", "origin": 170, "at": 290, "allowed": false}
+  ],
+  "riskBudget": {"general": 12, "mandatoryRead": 2, "independentReview": 2},
+  "budgetVectors": [
+    {"lane": "general", "used": 12, "units": 2, "allowed": false},
+    {"lane": "mandatoryRead", "used": 0, "units": 2, "allowed": true},
+    {"lane": "independentReview", "used": 0, "units": 2, "allowed": true},
+    {"lane": "independentReview", "used": 2, "units": 2, "allowed": false}
+  ],
+  "takeoverVectors": [
+    {"state": "ORIGINAL_AVAILABLE", "oldFenced": true, "newAuthorized": true, "outcome": "READ_ORIGINAL", "newDispatches": 0},
+    {"state": "NOT_STARTED_PROVEN", "oldFenced": true, "newAuthorized": true, "outcome": "CONTINUE_STEP", "newDispatches": 1},
+    {"state": "NOT_STARTED_PROVEN", "oldFenced": false, "newAuthorized": true, "outcome": "WAIT_WITH_OWNER", "newDispatches": 0},
+    {"state": "UNKNOWN", "oldFenced": true, "newAuthorized": true, "outcome": "WAIT_WITH_OWNER", "newDispatches": 0},
+    {"state": "NOT_STARTED_PROVEN", "oldFenced": true, "newAuthorized": false, "outcome": "REJECT_NEW", "newDispatches": 0}
+  ],
+  "faultCuts": [
+    {"case": "V40-X11", "stage": "T2_BEFORE_D_RECHECK", "actor": "D", "cut": "BEFORE"},
+    {"case": "V40-X11", "stage": "D_RECHECK_BEFORE_CONSUME", "actor": "D", "cut": "BEFORE"},
+    {"case": "V40-X11", "stage": "D_CONSUMED_BEFORE_TRANSPORT", "actor": "D", "cut": "AFTER"},
+    {"case": "V40-X18", "stage": "H08", "actor": "B", "cut": "BEFORE"},
+    {"case": "V40-X18", "stage": "H08", "actor": "B", "cut": "AFTER"},
+    {"case": "V40-X18", "stage": "H09", "actor": "B", "cut": "BEFORE"},
+    {"case": "V40-X18", "stage": "H09", "actor": "B", "cut": "AFTER"},
+    {"case": "V40-X18", "stage": "CONFIRM", "actor": "Supervisor", "cut": "BEFORE"},
+    {"case": "V40-X18", "stage": "CONFIRM", "actor": "Supervisor", "cut": "AFTER"},
+    {"case": "V40-X18", "stage": "ACTIVATE", "actor": "B", "cut": "BEFORE"},
+    {"case": "V40-X18", "stage": "ACTIVATE", "actor": "B", "cut": "AFTER"},
+    {"case": "V40-X18", "stage": "ACTUAL_START", "actor": "Supervisor", "cut": "BEFORE"},
+    {"case": "V40-X18", "stage": "ACTUAL_START", "actor": "Supervisor", "cut": "AFTER"},
+    {"case": "V40-X25", "stage": "PROVIDER_EXECUTION", "actor": "Provider", "cut": "AFTER"},
+    {"case": "V40-X06", "stage": "ORIGINAL_BILL", "actor": "Billing", "cut": "AFTER"}
+  ]
+}

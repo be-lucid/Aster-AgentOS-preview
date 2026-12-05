@@ -1,0 +1,10 @@
+CREATE TABLE federation_lifecycle_schema(version TEXT PRIMARY KEY CHECK(version='federation-1/003'),ddl_digest TEXT NOT NULL);
+CREATE TABLE federation_artifact_bodies(tenant_id TEXT NOT NULL,domain_id TEXT NOT NULL,direction TEXT NOT NULL CHECK(direction IN('IN','OUT')),message_id TEXT NOT NULL,foreign_artifact TEXT NOT NULL,local_artifact TEXT NOT NULL,digest TEXT NOT NULL,body BLOB NOT NULL CHECK(length(body)<=1048576),PRIMARY KEY(tenant_id,domain_id,direction,message_id,foreign_artifact),FOREIGN KEY(tenant_id,domain_id,local_artifact) REFERENCES artifacts);
+CREATE TRIGGER federation_body_no_update BEFORE UPDATE ON federation_artifact_bodies BEGIN SELECT RAISE(ABORT,'immutable federation body'); END;
+CREATE TRIGGER federation_body_no_delete BEFORE DELETE ON federation_artifact_bodies BEGIN SELECT RAISE(ABORT,'retain federation body'); END;
+CREATE TABLE federation_query_replies(tenant_id TEXT NOT NULL,domain_id TEXT NOT NULL,query_id TEXT NOT NULL,message_id TEXT NOT NULL,digest TEXT NOT NULL,body BLOB NOT NULL,PRIMARY KEY(tenant_id,domain_id,query_id),UNIQUE(tenant_id,domain_id,message_id),FOREIGN KEY(tenant_id,domain_id,query_id) REFERENCES federation_query_intents);
+CREATE TRIGGER federation_query_reply_no_update BEFORE UPDATE ON federation_query_replies BEGIN SELECT RAISE(ABORT,'immutable original query reply'); END;
+CREATE TRIGGER federation_query_reply_no_delete BEFORE DELETE ON federation_query_replies BEGIN SELECT RAISE(ABORT,'retain original query reply'); END;
+CREATE TABLE federation_disposition_closures(tenant_id TEXT NOT NULL,domain_id TEXT NOT NULL,delegation_key TEXT NOT NULL,payload_digest TEXT NOT NULL,result BLOB NOT NULL,PRIMARY KEY(tenant_id,domain_id,delegation_key),FOREIGN KEY(tenant_id,domain_id,delegation_key) REFERENCES delegations);
+CREATE TRIGGER federation_disposition_close_no_update BEFORE UPDATE ON federation_disposition_closures BEGIN SELECT RAISE(ABORT,'immutable disposition closure'); END;
+CREATE TRIGGER federation_disposition_close_no_delete BEFORE DELETE ON federation_disposition_closures BEGIN SELECT RAISE(ABORT,'retain disposition closure'); END;

@@ -1,0 +1,2286 @@
+{
+  "scope": "UNMODIFIED_OFFICIAL_BASELINE_NOT_HISTORICAL_C67_RUNTIME_RECONSTRUCTION",
+  "repository": "https://gitcode.com/openJiuwen/agent-solution",
+  "commit": "6ebb17e8f58ea8da98faa81f8c039aa57c67f972",
+  "files": {
+    "__init__.py": {
+      "beforeLfSha256": "f4d52aae16580af8ad10a6dd93425018fd7327e32903849e1a0878bb32eec03c",
+      "afterLfSha256": "f4d52aae16580af8ad10a6dd93425018fd7327e32903849e1a0878bb32eec03c"
+    },
+    "adapters/__init__.py": {
+      "beforeLfSha256": "8d3752fad56d5214f41b8cf8792c085fcf20c63d9b7b2b2f83519fb7213452ae",
+      "afterLfSha256": "8d3752fad56d5214f41b8cf8792c085fcf20c63d9b7b2b2f83519fb7213452ae"
+    },
+    "adapters/a2a_wire.py": {
+      "beforeLfSha256": "09e676d0305254dc48cea66e110b847253290ce686d313a7d125452973869a8e",
+      "afterLfSha256": "09e676d0305254dc48cea66e110b847253290ce686d313a7d125452973869a8e"
+    },
+    "adapters/bus_wire.py": {
+      "beforeLfSha256": "0710c8a5f02e44c179b662e8057fa8f09ed40af79717ce6b4addf2e23edf1cd6",
+      "afterLfSha256": "0710c8a5f02e44c179b662e8057fa8f09ed40af79717ce6b4addf2e23edf1cd6"
+    },
+    "adapters/call_context.py": {
+      "beforeLfSha256": "84e3a433cd31488f8b257df7a252a166d1e0df20814046f0011145ad78881036",
+      "afterLfSha256": "84e3a433cd31488f8b257df7a252a166d1e0df20814046f0011145ad78881036"
+    },
+    "adapters/inbound/__init__.py": {
+      "beforeLfSha256": "9eae47c1ff9cf09c713531058826c9803568f8ba84cc315bb48e93f7e98c0eb7",
+      "afterLfSha256": "9eae47c1ff9cf09c713531058826c9803568f8ba84cc315bb48e93f7e98c0eb7"
+    },
+    "adapters/inbound/a2a/__init__.py": {
+      "beforeLfSha256": "9365dbc3e1e192ca069b9c8609e5b4f7e0375913433615796f011c1e5576ffa1",
+      "afterLfSha256": "9365dbc3e1e192ca069b9c8609e5b4f7e0375913433615796f011c1e5576ffa1"
+    },
+    "adapters/inbound/a2a/cancel_propagation.py": {
+      "beforeLfSha256": "af736dac0715cd1a356e9628965dd6fa9bd59e9a00c5d32c31d5d90fe908bce7",
+      "afterLfSha256": "af736dac0715cd1a356e9628965dd6fa9bd59e9a00c5d32c31d5d90fe908bce7"
+    },
+    "adapters/inbound/a2a/card.py": {
+      "beforeLfSha256": "d3ad1d361ea87e5e091a50beee00b3853c4bb436448de2f2b7959db7c62a7f3d",
+      "afterLfSha256": "d3ad1d361ea87e5e091a50beee00b3853c4bb436448de2f2b7959db7c62a7f3d"
+    },
+    "adapters/inbound/a2a/chunk_mapper.py": {
+      "beforeLfSha256": "4c7e606da7e73d501fcc5994944586955363abb0a7ec7bfece89804d348163d5",
+      "afterLfSha256": "4c7e606da7e73d501fcc5994944586955363abb0a7ec7bfece89804d348163d5"
+    },
+    "adapters/inbound/a2a/executor.py": {
+      "beforeLfSha256": "c2a3bb543a635b7bf4f349d7710e8b8036e9dde4a593d9be894de66efb6a8ac1",
+      "afterLfSha256": "c2a3bb543a635b7bf4f349d7710e8b8036e9dde4a593d9be894de66efb6a8ac1"
+    },
+    "adapters/inbound/a2a/message_size.py": {
+      "beforeLfSha256": "6a453c2fbfaa16c992d7492c3959b97f3eac6bc40476b5b895c51e85f769fff4",
+      "afterLfSha256": "6a453c2fbfaa16c992d7492c3959b97f3eac6bc40476b5b895c51e85f769fff4"
+    },
+    "adapters/inbound/a2a/part_rules.py": {
+      "beforeLfSha256": "e4874cda0ba4f8f795b4e139b51667c125339ecc71dca9ce6e3c51446d24b60b",
+      "afterLfSha256": "e4874cda0ba4f8f795b4e139b51667c125339ecc71dca9ce6e3c51446d24b60b"
+    },
+    "adapters/inbound/a2a/protocol_adapter.py": {
+      "beforeLfSha256": "36f4ced360764e01e93eea307088763408d2d6ec4917191300aec268dd7c8ed4",
+      "afterLfSha256": "36f4ced360764e01e93eea307088763408d2d6ec4917191300aec268dd7c8ed4"
+    },
+    "adapters/inbound/a2a/push_receiver.py": {
+      "beforeLfSha256": "cb4fad50bb6dd19920c3fca02983ec466a8885cc80e2916cf27b86b623aa9c85",
+      "afterLfSha256": "cb4fad50bb6dd19920c3fca02983ec466a8885cc80e2916cf27b86b623aa9c85"
+    },
+    "adapters/inbound/a2a/rest_message.py": {
+      "beforeLfSha256": "8d15ebc34a94f9dfda686dbc4811f98d42dd58e6c6801efaad943c5c2a6d42b2",
+      "afterLfSha256": "8d15ebc34a94f9dfda686dbc4811f98d42dd58e6c6801efaad943c5c2a6d42b2"
+    },
+    "adapters/inbound/a2a/shadow_filter.py": {
+      "beforeLfSha256": "8204fcff282ba4ef89b8bf36b08fe5a1127360eec6a88ccbc9642bddb2ec8f8c",
+      "afterLfSha256": "8204fcff282ba4ef89b8bf36b08fe5a1127360eec6a88ccbc9642bddb2ec8f8c"
+    },
+    "adapters/inbound/a2a/state_bridge.py": {
+      "beforeLfSha256": "cd2b1404f3da1d5a25002084f46703ccab6d67d6e149025ec010ab69aa612e14",
+      "afterLfSha256": "cd2b1404f3da1d5a25002084f46703ccab6d67d6e149025ec010ab69aa612e14"
+    },
+    "adapters/inbound/a2a/stream_reference_gate.py": {
+      "beforeLfSha256": "cf623086b4ca0fdc100822f652773b1e6f3deb6f72cdbc7ded2aac9f287c3b98",
+      "afterLfSha256": "cf623086b4ca0fdc100822f652773b1e6f3deb6f72cdbc7ded2aac9f287c3b98"
+    },
+    "adapters/inbound/a2a/task_codec.py": {
+      "beforeLfSha256": "afe7cb2e54d2b0a07ace11398c6fed06608ccb1bb1c4f23535b014fd90a2d4b0",
+      "afterLfSha256": "afe7cb2e54d2b0a07ace11398c6fed06608ccb1bb1c4f23535b014fd90a2d4b0"
+    },
+    "adapters/inbound/a2a/task_store.py": {
+      "beforeLfSha256": "e7055ceb72223939ab9cce49ca759202b09161e56cc346d1924336e3fb53ce94",
+      "afterLfSha256": "e7055ceb72223939ab9cce49ca759202b09161e56cc346d1924336e3fb53ce94"
+    },
+    "adapters/inbound/a2a/task_store_db.py": {
+      "beforeLfSha256": "09b7693271591454410a9230cc7f70aa566782cffcfbec76733eadc77a123216",
+      "afterLfSha256": "09b7693271591454410a9230cc7f70aa566782cffcfbec76733eadc77a123216"
+    },
+    "adapters/inbound/a2a/unexposed_methods.py": {
+      "beforeLfSha256": "f88288d366986b479e7dc3185105c712e08d2c89ac983b78870ed5cb1c277656",
+      "afterLfSha256": "f88288d366986b479e7dc3185105c712e08d2c89ac983b78870ed5cb1c277656"
+    },
+    "adapters/inbound/a2a/wait_windows.py": {
+      "beforeLfSha256": "dd737e251e544caf0988e4e567aa68278c196a702f3acc3e2df004c5a15e97b5",
+      "afterLfSha256": "dd737e251e544caf0988e4e567aa68278c196a702f3acc3e2df004c5a15e97b5"
+    },
+    "adapters/inbound/a2a/webhook.py": {
+      "beforeLfSha256": "03c580546c25af93848447c751af4b7f1432857fe9927874b6016a44acde0470",
+      "afterLfSha256": "03c580546c25af93848447c751af4b7f1432857fe9927874b6016a44acde0470"
+    },
+    "adapters/inbound/bus/__init__.py": {
+      "beforeLfSha256": "01fa55cfe720bcb2293ad5f5f8bd0141305364a1cc48d8be402f4aef32a152f8",
+      "afterLfSha256": "01fa55cfe720bcb2293ad5f5f8bd0141305364a1cc48d8be402f4aef32a152f8"
+    },
+    "adapters/inbound/bus/a2a_bridge.py": {
+      "beforeLfSha256": "18223953df506d2a90cdbe1970998c0b00b55db82874dbe1b70ed8e05231caf0",
+      "afterLfSha256": "18223953df506d2a90cdbe1970998c0b00b55db82874dbe1b70ed8e05231caf0"
+    },
+    "adapters/inbound/bus/consumer.py": {
+      "beforeLfSha256": "28f5497e3fd91e36b5a6ecf0c4ee9e90aa5366dc7a64efa826b65423a96e4d0f",
+      "afterLfSha256": "28f5497e3fd91e36b5a6ecf0c4ee9e90aa5366dc7a64efa826b65423a96e4d0f"
+    },
+    "adapters/inbound/bus/stream_reference.py": {
+      "beforeLfSha256": "1309bff48ed2e70d0fd01e9f4b210cb6f3362d41b2dd995e7fa047c440bcccd4",
+      "afterLfSha256": "1309bff48ed2e70d0fd01e9f4b210cb6f3362d41b2dd995e7fa047c440bcccd4"
+    },
+    "adapters/inbound/cooperative_cancel.py": {
+      "beforeLfSha256": "77bdb8655418eb212ee0f6a6a620c6dc0480e1318eea7b828b99b0f68e567c16",
+      "afterLfSha256": "77bdb8655418eb212ee0f6a6a620c6dc0480e1318eea7b828b99b0f68e567c16"
+    },
+    "adapters/inbound/rest/__init__.py": {
+      "beforeLfSha256": "5f1e53dd7daa6b1048c144e082d503ba5305a0cb7079ad8d441cf9ac75e5954a",
+      "afterLfSha256": "5f1e53dd7daa6b1048c144e082d503ba5305a0cb7079ad8d441cf9ac75e5954a"
+    },
+    "adapters/inbound/rest/channel.py": {
+      "beforeLfSha256": "152b28520d30c631e2e7b24800da1e47bdaeeed33d67a14703cd7a869d660f05",
+      "afterLfSha256": "152b28520d30c631e2e7b24800da1e47bdaeeed33d67a14703cd7a869d660f05"
+    },
+    "adapters/inbound/rest/form_values.py": {
+      "beforeLfSha256": "86442208c368c4901d07ecb29f0ff0bf6ebdf86f36de5bf107fd51321bc73a71",
+      "afterLfSha256": "86442208c368c4901d07ecb29f0ff0bf6ebdf86f36de5bf107fd51321bc73a71"
+    },
+    "adapters/inbound/rest/mobile_bank.py": {
+      "beforeLfSha256": "db690068a890ce91f8f796e61ad96cf863470572a760fbb4d7d1b6e30766b233",
+      "afterLfSha256": "db690068a890ce91f8f796e61ad96cf863470572a760fbb4d7d1b6e30766b233"
+    },
+    "adapters/inbound/rest/parsed.py": {
+      "beforeLfSha256": "c652bb31c3a26466aa562abd8fd7c9c04fe2f18e3d8cc2f0cea005ecde3e39aa",
+      "afterLfSha256": "c652bb31c3a26466aa562abd8fd7c9c04fe2f18e3d8cc2f0cea005ecde3e39aa"
+    },
+    "adapters/inbound/rest/projection.py": {
+      "beforeLfSha256": "a8f25d62ae462b5d9409db6bdaef8b51f0cf4b469bed2fb7761159b85263d86f",
+      "afterLfSha256": "a8f25d62ae462b5d9409db6bdaef8b51f0cf4b469bed2fb7761159b85263d86f"
+    },
+    "adapters/inbound/rest/router.py": {
+      "beforeLfSha256": "978e56c122ed62c10c11469f0a4b97435520594daa7cc610c4fc551c3b832f06",
+      "afterLfSha256": "978e56c122ed62c10c11469f0a4b97435520594daa7cc610c4fc551c3b832f06"
+    },
+    "adapters/inbound/rest/sync_envelope.py": {
+      "beforeLfSha256": "38369b8d318964ad7374fc3231995faf73cd0a55225ff788f15fcc837752bf9d",
+      "afterLfSha256": "38369b8d318964ad7374fc3231995faf73cd0a55225ff788f15fcc837752bf9d"
+    },
+    "adapters/inbound/rest/task_binding.py": {
+      "beforeLfSha256": "01a06633e3894963c4236e35d7a64a957afeba5544359a61779c03b704e378f6",
+      "afterLfSha256": "01a06633e3894963c4236e35d7a64a957afeba5544359a61779c03b704e378f6"
+    },
+    "adapters/inbound/rest/waiting_registry.py": {
+      "beforeLfSha256": "d10a6d4955f61ce23230838dd9d67aa06323bf1701b55e5c748eac65eba6769e",
+      "afterLfSha256": "d10a6d4955f61ce23230838dd9d67aa06323bf1701b55e5c748eac65eba6769e"
+    },
+    "adapters/inbound/session_context.py": {
+      "beforeLfSha256": "56c3d8db1c8406307772c02ae633b6b230b48c07aaf83c2a9ec0709becf4b193",
+      "afterLfSha256": "56c3d8db1c8406307772c02ae633b6b230b48c07aaf83c2a9ec0709becf4b193"
+    },
+    "adapters/inbound/trajectory/__init__.py": {
+      "beforeLfSha256": "5fcb8ed1242c8f26d3d7a4ffbabf60735af3610e30185fe17ec8819794034b8b",
+      "afterLfSha256": "5fcb8ed1242c8f26d3d7a4ffbabf60735af3610e30185fe17ec8819794034b8b"
+    },
+    "adapters/inbound/trajectory/identity.py": {
+      "beforeLfSha256": "c7e9e62963aa7a83a04ab821d2fac1e18f2af61b3cc8df3ef0aaa960e9a9036a",
+      "afterLfSha256": "c7e9e62963aa7a83a04ab821d2fac1e18f2af61b3cc8df3ef0aaa960e9a9036a"
+    },
+    "adapters/inbound/trajectory/manage_routes.py": {
+      "beforeLfSha256": "cccd9d90e548be782e853842cf3c9fad9177a4b02a0aed42cbc79ae3707da127",
+      "afterLfSha256": "cccd9d90e548be782e853842cf3c9fad9177a4b02a0aed42cbc79ae3707da127"
+    },
+    "adapters/inbound/trajectory/middleware.py": {
+      "beforeLfSha256": "a6cd6d75f7e12cf78acce498a41e0164678f5986c3db27cd40bfb9bb336dfa17",
+      "afterLfSha256": "a6cd6d75f7e12cf78acce498a41e0164678f5986c3db27cd40bfb9bb336dfa17"
+    },
+    "adapters/inbound/wire_values.py": {
+      "beforeLfSha256": "401d84016e8a28b415c03adccc3cf4afba6e8d51aadde97a5458fe53f2511ac5",
+      "afterLfSha256": "401d84016e8a28b415c03adccc3cf4afba6e8d51aadde97a5458fe53f2511ac5"
+    },
+    "adapters/log_call_identity.py": {
+      "beforeLfSha256": "9260377574af474d64a05d3adc66008d54a2461cee61ee27c60de24081a24d9e",
+      "afterLfSha256": "9260377574af474d64a05d3adc66008d54a2461cee61ee27c60de24081a24d9e"
+    },
+    "adapters/outbound/__init__.py": {
+      "beforeLfSha256": "4be5327d22f2cb9408a286a47be2079c10f8f279b43435d7782760168fa48403",
+      "afterLfSha256": "4be5327d22f2cb9408a286a47be2079c10f8f279b43435d7782760168fa48403"
+    },
+    "adapters/outbound/agentcore/__init__.py": {
+      "beforeLfSha256": "7762ee0c7c437fce93a6219f03bd918c943338194400f763484b4e931e855143",
+      "afterLfSha256": "7762ee0c7c437fce93a6219f03bd918c943338194400f763484b4e931e855143"
+    },
+    "adapters/outbound/agentcore/client_tool.py": {
+      "beforeLfSha256": "d04dc78de9b287d95da2d60507a5451588745f912f2c39518dc34d5ed8e35d3a",
+      "afterLfSha256": "d04dc78de9b287d95da2d60507a5451588745f912f2c39518dc34d5ed8e35d3a"
+    },
+    "adapters/outbound/agentcore/client_tool_rail.py": {
+      "beforeLfSha256": "f47183a34d740fb2e876b70417c184a409a3265c6bb4c1cbcbccbb4cc5fe01cc",
+      "afterLfSha256": "f47183a34d740fb2e876b70417c184a409a3265c6bb4c1cbcbccbb4cc5fe01cc"
+    },
+    "adapters/outbound/agentcore/handler.py": {
+      "beforeLfSha256": "fb7fcd89e3b431fbf35fd44ffde956329eab7628980f2dc618ff53c20aa0e47a",
+      "afterLfSha256": "fb7fcd89e3b431fbf35fd44ffde956329eab7628980f2dc618ff53c20aa0e47a"
+    },
+    "adapters/outbound/agentcore/skill_install.py": {
+      "beforeLfSha256": "25c07aed8591c096897be8ccd2923ac6ddc32424356bcf0df576ed78c7cd5dc0",
+      "afterLfSha256": "25c07aed8591c096897be8ccd2923ac6ddc32424356bcf0df576ed78c7cd5dc0"
+    },
+    "adapters/outbound/agentcore/stream_adapter.py": {
+      "beforeLfSha256": "72b2eaec7b9a05de2c8f1d50849e50ca466d1bd9ff8703ba82cc491245e63f27",
+      "afterLfSha256": "72b2eaec7b9a05de2c8f1d50849e50ca466d1bd9ff8703ba82cc491245e63f27"
+    },
+    "adapters/outbound/bus/__init__.py": {
+      "beforeLfSha256": "bc3b01a05ce2121730a3538508181f058da2f634323f164a708721e104dc781a",
+      "afterLfSha256": "bc3b01a05ce2121730a3538508181f058da2f634323f164a708721e104dc781a"
+    },
+    "adapters/outbound/bus/in_process.py": {
+      "beforeLfSha256": "2b6ebaf9582ce30f54c6fcbd2f4c94018ac9548d1261ed01769d9a15526a2da8",
+      "afterLfSha256": "2b6ebaf9582ce30f54c6fcbd2f4c94018ac9548d1261ed01769d9a15526a2da8"
+    },
+    "adapters/outbound/bus/memory_store.py": {
+      "beforeLfSha256": "d777619c87b787c1fbcce22e4cae31f1753468eb5a1f397fc9a23a738bd7b2e1",
+      "afterLfSha256": "d777619c87b787c1fbcce22e4cae31f1753468eb5a1f397fc9a23a738bd7b2e1"
+    },
+    "adapters/outbound/bus/redis_admission.py": {
+      "beforeLfSha256": "1d0582fd288901b9d3071b53c583fda08f7ceb4e50d727698200f517e952b81a",
+      "afterLfSha256": "1d0582fd288901b9d3071b53c583fda08f7ceb4e50d727698200f517e952b81a"
+    },
+    "adapters/outbound/bus/task_projector.py": {
+      "beforeLfSha256": "a7d1f39540e3a7f67e015ea517ff799fff6eeba70b87ece04020a6f4b50ca585",
+      "afterLfSha256": "a7d1f39540e3a7f67e015ea517ff799fff6eeba70b87ece04020a6f4b50ca585"
+    },
+    "adapters/outbound/cache_redis/__init__.py": {
+      "beforeLfSha256": "19b7708364f3721f8ac1f987d15f849ceb8ed3fb9b0f799e88983c0770d44de7",
+      "afterLfSha256": "19b7708364f3721f8ac1f987d15f849ceb8ed3fb9b0f799e88983c0770d44de7"
+    },
+    "adapters/outbound/cache_redis/cluster.py": {
+      "beforeLfSha256": "8b476a31ffb2c6005b20d1a483b27fc26ac97c6570c6902b0dcd9c35a567c19d",
+      "afterLfSha256": "8b476a31ffb2c6005b20d1a483b27fc26ac97c6570c6902b0dcd9c35a567c19d"
+    },
+    "adapters/outbound/cache_redis/customer.py": {
+      "beforeLfSha256": "bd656d8a5bb6616288602e6f4c810c682afce80bc3b5acdb2dc0b37fa7b15431",
+      "afterLfSha256": "bd656d8a5bb6616288602e6f4c810c682afce80bc3b5acdb2dc0b37fa7b15431"
+    },
+    "adapters/outbound/cache_redis/factory.py": {
+      "beforeLfSha256": "5ac674c1d4144bd857888ef69f0d26946b5714aa334b88b4673e62267af7c144",
+      "afterLfSha256": "5ac674c1d4144bd857888ef69f0d26946b5714aa334b88b4673e62267af7c144"
+    },
+    "adapters/outbound/cache_redis/resilient.py": {
+      "beforeLfSha256": "2c0a82d55db4e4eae15ac563822bda6a5437a0e1fd5994c07973fc40381ff9c1",
+      "afterLfSha256": "2c0a82d55db4e4eae15ac563822bda6a5437a0e1fd5994c07973fc40381ff9c1"
+    },
+    "adapters/outbound/cache_redis/standalone.py": {
+      "beforeLfSha256": "4d2a0dde05718bdd80c91ed7f201fc9d51c17bcac1a7b89ceab8ff0f777ad51a",
+      "afterLfSha256": "4d2a0dde05718bdd80c91ed7f201fc9d51c17bcac1a7b89ceab8ff0f777ad51a"
+    },
+    "adapters/outbound/concurrency/__init__.py": {
+      "beforeLfSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "afterLfSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "adapters/outbound/concurrency/task_admission.py": {
+      "beforeLfSha256": "5b8800ffd5321793fb55f0c71c2bf34974b5139b3cd53acf4c1706df68963322",
+      "afterLfSha256": "5b8800ffd5321793fb55f0c71c2bf34974b5139b3cd53acf4c1706df68963322"
+    },
+    "adapters/outbound/concurrency/task_quota.py": {
+      "beforeLfSha256": "e76a271740f8e3d6c238926ac34bf16fe909b9940dd0cc1e1c2492ed0ea32d26",
+      "afterLfSha256": "e76a271740f8e3d6c238926ac34bf16fe909b9940dd0cc1e1c2492ed0ea32d26"
+    },
+    "adapters/outbound/delegation_codec.py": {
+      "beforeLfSha256": "6948f0f298f2494e79b92d5f18e3cc8c683730cba7ebb126399631ab91f62861",
+      "afterLfSha256": "6948f0f298f2494e79b92d5f18e3cc8c683730cba7ebb126399631ab91f62861"
+    },
+    "adapters/outbound/framework/__init__.py": {
+      "beforeLfSha256": "2a66d79b7956068c258768cc003acd24a5a8044b887b895c0b60ce84b154a4ae",
+      "afterLfSha256": "2a66d79b7956068c258768cc003acd24a5a8044b887b895c0b60ce84b154a4ae"
+    },
+    "adapters/outbound/framework/agentscope.py": {
+      "beforeLfSha256": "843d69a5e02fb36260625a72c66cc98e4d6a35ecd8730fc4be3d5a6fa1659b27",
+      "afterLfSha256": "843d69a5e02fb36260625a72c66cc98e4d6a35ecd8730fc4be3d5a6fa1659b27"
+    },
+    "adapters/outbound/hostagent/__init__.py": {
+      "beforeLfSha256": "ab34b57912cc9a1269395ffa8a72e3d1dc513d3e4bc770b9d34313789be8c0c0",
+      "afterLfSha256": "ab34b57912cc9a1269395ffa8a72e3d1dc513d3e4bc770b9d34313789be8c0c0"
+    },
+    "adapters/outbound/hostagent/dict_event_handler.py": {
+      "beforeLfSha256": "a8803b021f287b37f4252b85d99fcb7ba5e30858d77448f93ec460083edd28d7",
+      "afterLfSha256": "a8803b021f287b37f4252b85d99fcb7ba5e30858d77448f93ec460083edd28d7"
+    },
+    "adapters/outbound/interruptible.py": {
+      "beforeLfSha256": "c85d39a080027d28795e0454d96d723317a85315303495e9709ae250d9582157",
+      "afterLfSha256": "c85d39a080027d28795e0454d96d723317a85315303495e9709ae250d9582157"
+    },
+    "adapters/outbound/remote/__init__.py": {
+      "beforeLfSha256": "981508a3e52cb44f615acd5e442844f37687f97ce6b25f2b1b7d5fc3c54a0068",
+      "afterLfSha256": "981508a3e52cb44f615acd5e442844f37687f97ce6b25f2b1b7d5fc3c54a0068"
+    },
+    "adapters/outbound/remote/agent_event_rail.py": {
+      "beforeLfSha256": "d2d119db65afb534ed38fd5b79024f7b44e0be46372cf8cc56bdcb2e7caa00e6",
+      "afterLfSha256": "d2d119db65afb534ed38fd5b79024f7b44e0be46372cf8cc56bdcb2e7caa00e6"
+    },
+    "adapters/outbound/remote/batch_context.py": {
+      "beforeLfSha256": "9e511e2b0a3f0eb363badd93f757cd545c26983fc7d368ac7fdb52d0fb37f8aa",
+      "afterLfSha256": "9e511e2b0a3f0eb363badd93f757cd545c26983fc7d368ac7fdb52d0fb37f8aa"
+    },
+    "adapters/outbound/remote/batch_runner.py": {
+      "beforeLfSha256": "88b5f66ba361b1fe38fe94a5dcbc6f3bc027d7d2c2e3d5020d03274b7b506a6d",
+      "afterLfSha256": "88b5f66ba361b1fe38fe94a5dcbc6f3bc027d7d2c2e3d5020d03274b7b506a6d"
+    },
+    "adapters/outbound/remote/card_resolver.py": {
+      "beforeLfSha256": "2e0a3a68a1cf30b22ebb504dbf30f640ae54116ea92cb553fa13531c68625d57",
+      "afterLfSha256": "2e0a3a68a1cf30b22ebb504dbf30f640ae54116ea92cb553fa13531c68625d57"
+    },
+    "adapters/outbound/remote/client.py": {
+      "beforeLfSha256": "789f80de4ad532289f4a6f57767237ab11136b5d86334dd52cba100118f41b3d",
+      "afterLfSha256": "789f80de4ad532289f4a6f57767237ab11136b5d86334dd52cba100118f41b3d"
+    },
+    "adapters/outbound/remote/config.py": {
+      "beforeLfSha256": "49c67970300fb1c9ffcc46ee804756319c3be7e25f4e4f81b27c9e013f266104",
+      "afterLfSha256": "49c67970300fb1c9ffcc46ee804756319c3be7e25f4e4f81b27c9e013f266104"
+    },
+    "adapters/outbound/remote/coordinator.py": {
+      "beforeLfSha256": "faae97d3c196fdf1577179915ebcfada500efcf4f350f1d169728a0aa2e20bb7",
+      "afterLfSha256": "faae97d3c196fdf1577179915ebcfada500efcf4f350f1d169728a0aa2e20bb7"
+    },
+    "adapters/outbound/remote/delegation_rail.py": {
+      "beforeLfSha256": "9e1e43f935467b3e953efff290af8f9b7023122885b2df5a8c821288f6eb0c37",
+      "afterLfSha256": "9e1e43f935467b3e953efff290af8f9b7023122885b2df5a8c821288f6eb0c37"
+    },
+    "adapters/outbound/remote/directory.py": {
+      "beforeLfSha256": "b9b955780e8b1cb9a13082383ec6ce3f7ee6596682e1ca6f716add22c85a132a",
+      "afterLfSha256": "b9b955780e8b1cb9a13082383ec6ce3f7ee6596682e1ca6f716add22c85a132a"
+    },
+    "adapters/outbound/remote/jsonrpc_transport.py": {
+      "beforeLfSha256": "fd7dc7dc5cb752a57367933a9dd98c1b5ef07ca49e3f47c7ea3e8ca9a932d0b8",
+      "afterLfSha256": "fd7dc7dc5cb752a57367933a9dd98c1b5ef07ca49e3f47c7ea3e8ca9a932d0b8"
+    },
+    "adapters/outbound/remote/member_caller.py": {
+      "beforeLfSha256": "78524428135d7cfd2559174cb477478b55cd7868479dcda33440bfd1b34871a1",
+      "afterLfSha256": "78524428135d7cfd2559174cb477478b55cd7868479dcda33440bfd1b34871a1"
+    },
+    "adapters/outbound/remote/part_content.py": {
+      "beforeLfSha256": "cccf31bd06792f71349625bbcaab678a16aa74df7d6d62a172cf1195258d2076",
+      "afterLfSha256": "cccf31bd06792f71349625bbcaab678a16aa74df7d6d62a172cf1195258d2076"
+    },
+    "adapters/outbound/remote/remote_tool.py": {
+      "beforeLfSha256": "31e369fba78ab204921052cbb09c2803a1b6c32c082dd92938a1e5a6c5008d3e",
+      "afterLfSha256": "31e369fba78ab204921052cbb09c2803a1b6c32c082dd92938a1e5a6c5008d3e"
+    },
+    "adapters/outbound/remote/resilient_stream.py": {
+      "beforeLfSha256": "3e58f23851f8e36ae21eaa75c63ddff68287a58676b119b3f9e45f5a9338bd2c",
+      "afterLfSha256": "3e58f23851f8e36ae21eaa75c63ddff68287a58676b119b3f9e45f5a9338bd2c"
+    },
+    "adapters/outbound/remote/result_projection.py": {
+      "beforeLfSha256": "6db31d16483c8e2166f9564d3dbf1d3f82eeade572dc126a7e105e23c4a09a50",
+      "afterLfSha256": "6db31d16483c8e2166f9564d3dbf1d3f82eeade572dc126a7e105e23c4a09a50"
+    },
+    "adapters/outbound/remote/tools.py": {
+      "beforeLfSha256": "9baa0c9c58bcae7408b397089efa740d8e95b3a78fbc4e7a91bba5f6ba6758cd",
+      "afterLfSha256": "9baa0c9c58bcae7408b397089efa740d8e95b3a78fbc4e7a91bba5f6ba6758cd"
+    },
+    "adapters/outbound/remote/trace_headers.py": {
+      "beforeLfSha256": "4ab46f9c64162358b9bf5f98346a5a994ba68ee8eef8b9540107d9b97367d611",
+      "afterLfSha256": "4ab46f9c64162358b9bf5f98346a5a994ba68ee8eef8b9540107d9b97367d611"
+    },
+    "adapters/outbound/session/__init__.py": {
+      "beforeLfSha256": "ec64d24ff945997887728f4658ea45db02501bb07afa7164103f88b4585e27b7",
+      "afterLfSha256": "ec64d24ff945997887728f4658ea45db02501bb07afa7164103f88b4585e27b7"
+    },
+    "adapters/outbound/session/shared_keys.py": {
+      "beforeLfSha256": "3e05539c9734971017b31ce1f5bdfeedccf50a317aafa2ab635501dc709d897e",
+      "afterLfSha256": "3e05539c9734971017b31ce1f5bdfeedccf50a317aafa2ab635501dc709d897e"
+    },
+    "adapters/outbound/skillhub/__init__.py": {
+      "beforeLfSha256": "44ad8cb22fb16194aba4ff1b7a6610b93ab072ce9f41e9dd1eeab2b317ade8e4",
+      "afterLfSha256": "44ad8cb22fb16194aba4ff1b7a6610b93ab072ce9f41e9dd1eeab2b317ade8e4"
+    },
+    "adapters/outbound/skillhub/coordinator.py": {
+      "beforeLfSha256": "951194b19e7243488d7e0a1de951d3f996c16fd3309dbb9780b75c4fd8826690",
+      "afterLfSha256": "951194b19e7243488d7e0a1de951d3f996c16fd3309dbb9780b75c4fd8826690"
+    },
+    "adapters/outbound/skillhub/factory.py": {
+      "beforeLfSha256": "681428f980f0fb300868f1a042ef866ce74c9f5a58ab9d9d0fc92d1df364fd1c",
+      "afterLfSha256": "681428f980f0fb300868f1a042ef866ce74c9f5a58ab9d9d0fc92d1df364fd1c"
+    },
+    "adapters/outbound/skillhub/handler.py": {
+      "beforeLfSha256": "c92d281a45690eb26cbc6fa4d9de0ffa57b552c14a64d11a3115fb980f5a2d38",
+      "afterLfSha256": "c92d281a45690eb26cbc6fa4d9de0ffa57b552c14a64d11a3115fb980f5a2d38"
+    },
+    "adapters/outbound/skillhub/openjiuwen.py": {
+      "beforeLfSha256": "5842a58e2830875a79fb06ba2d8e05a73dbcab5aa78f18a3720cb62483efc0b4",
+      "afterLfSha256": "5842a58e2830875a79fb06ba2d8e05a73dbcab5aa78f18a3720cb62483efc0b4"
+    },
+    "adapters/outbound/skillhub/package.py": {
+      "beforeLfSha256": "7dff8e53cd636830b1e293073a75828bfc8c65c672a8aba5d9f775129859db54",
+      "afterLfSha256": "7dff8e53cd636830b1e293073a75828bfc8c65c672a8aba5d9f775129859db54"
+    },
+    "adapters/outbound/state_cached/__init__.py": {
+      "beforeLfSha256": "0e7f16edfc634e565c3625852a05cab09379d5bc0ff1b17f8206d80e3fd64cdb",
+      "afterLfSha256": "0e7f16edfc634e565c3625852a05cab09379d5bc0ff1b17f8206d80e3fd64cdb"
+    },
+    "adapters/outbound/state_cached/fallback.py": {
+      "beforeLfSha256": "695c41f710f9e1a70cae607e7366b2e757e70499486bf229f6a8c344397a7806",
+      "afterLfSha256": "695c41f710f9e1a70cae607e7366b2e757e70499486bf229f6a8c344397a7806"
+    },
+    "adapters/outbound/state_cached/json_on_bytes.py": {
+      "beforeLfSha256": "6c274c26db3d2a819269677e8c475286edc7ed87d6ae23a327d8dc4ba745344d",
+      "afterLfSha256": "6c274c26db3d2a819269677e8c475286edc7ed87d6ae23a327d8dc4ba745344d"
+    },
+    "adapters/outbound/state_cached/store.py": {
+      "beforeLfSha256": "41d67c4a6c9dc9bc1748c188755b96ba5da0de763714b4bcbbe87e48ce896cce",
+      "afterLfSha256": "41d67c4a6c9dc9bc1748c188755b96ba5da0de763714b4bcbbe87e48ce896cce"
+    },
+    "adapters/outbound/state_db/__init__.py": {
+      "beforeLfSha256": "bd453f981614aaee088d9c895a51b1058664ce7f3ab4fa66e06aed9ac9270b7b",
+      "afterLfSha256": "bd453f981614aaee088d9c895a51b1058664ce7f3ab4fa66e06aed9ac9270b7b"
+    },
+    "adapters/outbound/state_db/payload.py": {
+      "beforeLfSha256": "fb80a627b0cc956db0490a28c3bddd8dcaebeb570da3119a326d4a04cbf178a2",
+      "afterLfSha256": "fb80a627b0cc956db0490a28c3bddd8dcaebeb570da3119a326d4a04cbf178a2"
+    },
+    "adapters/outbound/state_db/store.py": {
+      "beforeLfSha256": "6aebb01ce241dc2d896368e478bf89cebf4aca505cc21c478c623f305f240845",
+      "afterLfSha256": "6aebb01ce241dc2d896368e478bf89cebf4aca505cc21c478c623f305f240845"
+    },
+    "adapters/outbound/trajectory/__init__.py": {
+      "beforeLfSha256": "a7491ae89cb1e1be9a27363d9bd65c086c58b5170c31a5c5ef12b70a91b8ab4e",
+      "afterLfSha256": "a7491ae89cb1e1be9a27363d9bd65c086c58b5170c31a5c5ef12b70a91b8ab4e"
+    },
+    "adapters/outbound/trajectory/assembly.py": {
+      "beforeLfSha256": "bf2fd69fd1a232c5e6c343166f52fcc039daa866cf4ec9eda1a162f1e80ee20b",
+      "afterLfSha256": "bf2fd69fd1a232c5e6c343166f52fcc039daa866cf4ec9eda1a162f1e80ee20b"
+    },
+    "adapters/outbound/trajectory/audit.py": {
+      "beforeLfSha256": "92771f51a3887e4f197cd7e0972ca12af04a77b83ed68c5b30e36475e34419ed",
+      "afterLfSha256": "92771f51a3887e4f197cd7e0972ca12af04a77b83ed68c5b30e36475e34419ed"
+    },
+    "adapters/outbound/trajectory/compat_exporter.py": {
+      "beforeLfSha256": "6e1cb633e7e0d9e3c381b0452bef6fe60bd42df1260a80415b11761452b1342e",
+      "afterLfSha256": "6e1cb633e7e0d9e3c381b0452bef6fe60bd42df1260a80415b11761452b1342e"
+    },
+    "adapters/outbound/trajectory/egress.py": {
+      "beforeLfSha256": "dea820e9ae008ad4523eccfa076d7bd2703177b28f7b98a846abfebf53f6f242",
+      "afterLfSha256": "dea820e9ae008ad4523eccfa076d7bd2703177b28f7b98a846abfebf53f6f242"
+    },
+    "adapters/outbound/trajectory/json_handler.py": {
+      "beforeLfSha256": "ed2e0cb27a8428ed78348cb9fa4b269454d2e7f343e89c108fef1eece6ad7f5b",
+      "afterLfSha256": "ed2e0cb27a8428ed78348cb9fa4b269454d2e7f343e89c108fef1eece6ad7f5b"
+    },
+    "adapters/outbound/trajectory/processors.py": {
+      "beforeLfSha256": "de0d21d9fdc67477d204b04a204e5a0ec46e67e4242a542732ab31578147de47",
+      "afterLfSha256": "de0d21d9fdc67477d204b04a204e5a0ec46e67e4242a542732ab31578147de47"
+    },
+    "adapters/outbound/trajectory/propagation.py": {
+      "beforeLfSha256": "234e655a1af3745161c9f322fe6b9ca9513178b0bd7253367eb5a0f90d557ecf",
+      "afterLfSha256": "234e655a1af3745161c9f322fe6b9ca9513178b0bd7253367eb5a0f90d557ecf"
+    },
+    "adapters/outbound/trajectory/provider.py": {
+      "beforeLfSha256": "dfc4d68cde2f2433b71d942b8293c5c3f386ba92fcc9d46d8ca775fe04bec008",
+      "afterLfSha256": "dfc4d68cde2f2433b71d942b8293c5c3f386ba92fcc9d46d8ca775fe04bec008"
+    },
+    "adapters/outbound/trajectory/rail_binding.py": {
+      "beforeLfSha256": "6c8d625345477579a2a69cec0dfb36e5459e90fe98d4ac8d93a080deda9e3ca7",
+      "afterLfSha256": "6c8d625345477579a2a69cec0dfb36e5459e90fe98d4ac8d93a080deda9e3ca7"
+    },
+    "adapters/outbound/trajectory/runtree.py": {
+      "beforeLfSha256": "1d0745e3db1d780d3d96a7dd1aaebe47d9bfc257f016669c9e365aaee2e38a16",
+      "afterLfSha256": "1d0745e3db1d780d3d96a7dd1aaebe47d9bfc257f016669c9e365aaee2e38a16"
+    },
+    "adapters/outbound/trajectory/session_filter_rail.py": {
+      "beforeLfSha256": "5ce63d28e9b7eb5129c8e843a0fa2217afacf800bea34b7367bea858b8a1660f",
+      "afterLfSha256": "5ce63d28e9b7eb5129c8e843a0fa2217afacf800bea34b7367bea858b8a1660f"
+    },
+    "adapters/outbound/trajectory/store.py": {
+      "beforeLfSha256": "2fb286d431f7b8ac0690410bdac77dab135b6f9d957a15957585a70f3b20a56e",
+      "afterLfSha256": "2fb286d431f7b8ac0690410bdac77dab135b6f9d957a15957585a70f3b20a56e"
+    },
+    "adapters/outbound/trajectory/writer.py": {
+      "beforeLfSha256": "3ac2137f362f6d72a6400e336fee379ef772a0a69db6c1be911055c81b5f63cf",
+      "afterLfSha256": "3ac2137f362f6d72a6400e336fee379ef772a0a69db6c1be911055c81b5f63cf"
+    },
+    "adapters/outbound/versatile/__init__.py": {
+      "beforeLfSha256": "6977e2f6c8d8427c414895d97288df800abc6268146008efbe8ceda1d77dd5b3",
+      "afterLfSha256": "6977e2f6c8d8427c414895d97288df800abc6268146008efbe8ceda1d77dd5b3"
+    },
+    "adapters/outbound/versatile/client.py": {
+      "beforeLfSha256": "1634e01ba7321afc84f553df27d528b5ed09215204a13fc9f878e2792c738ba0",
+      "afterLfSha256": "1634e01ba7321afc84f553df27d528b5ed09215204a13fc9f878e2792c738ba0"
+    },
+    "adapters/outbound/versatile/config.py": {
+      "beforeLfSha256": "0934dea3f585f7c6aa5084735e19f0c9a19d0563bccfb6179127b5d12cd99312",
+      "afterLfSha256": "0934dea3f585f7c6aa5084735e19f0c9a19d0563bccfb6179127b5d12cd99312"
+    },
+    "adapters/outbound/versatile/handler.py": {
+      "beforeLfSha256": "86b2f1f27834864c5114fdf1dacd30c82d81a1f6e120c1d782382a03802d494c",
+      "afterLfSha256": "86b2f1f27834864c5114fdf1dacd30c82d81a1f6e120c1d782382a03802d494c"
+    },
+    "adapters/outbound/versatile/stream_adapter.py": {
+      "beforeLfSha256": "bba15540c8d4f41533396d5c96fa860628637268ed1a50ef7b99cf5e2970a79b",
+      "afterLfSha256": "bba15540c8d4f41533396d5c96fa860628637268ed1a50ef7b99cf5e2970a79b"
+    },
+    "adapters/shadow.py": {
+      "beforeLfSha256": "1286ff09a3499aec4bd9acf864cf696bac92e76b183869ccf46af129e6d3f1ac",
+      "afterLfSha256": "1286ff09a3499aec4bd9acf864cf696bac92e76b183869ccf46af129e6d3f1ac"
+    },
+    "adapters/task_state_mapping.py": {
+      "beforeLfSha256": "f95ff3a6415e8f39879f81e48535c772c5a2c9ef2e3b668e5edb80a88e79f4c2",
+      "afterLfSha256": "f95ff3a6415e8f39879f81e48535c772c5a2c9ef2e3b668e5edb80a88e79f4c2"
+    },
+    "adapters/trajectory_context.py": {
+      "beforeLfSha256": "6fe7ea62fd24a4d676504b7d40c1a278bc04ec5af331a877eb85922151d0e52c",
+      "afterLfSha256": "6fe7ea62fd24a4d676504b7d40c1a278bc04ec5af331a877eb85922151d0e52c"
+    },
+    "application/__init__.py": {
+      "beforeLfSha256": "cf20a7c54a576dee8db223c0febfc33da5d016ad8023beef69cf22ffbf9f9674",
+      "afterLfSha256": "cf20a7c54a576dee8db223c0febfc33da5d016ad8023beef69cf22ffbf9f9674"
+    },
+    "application/active_streams.py": {
+      "beforeLfSha256": "4087d8e8c9c62f8cd814e66acf5ebc1277252d05722964405cf2026e810dbb30",
+      "afterLfSha256": "4087d8e8c9c62f8cd814e66acf5ebc1277252d05722964405cf2026e810dbb30"
+    },
+    "application/bus_consume.py": {
+      "beforeLfSha256": "8798d279d8ccea2b27557381a7a75ab0cf897003b02bf943ad556cb4b59c9ecb",
+      "afterLfSha256": "8798d279d8ccea2b27557381a7a75ab0cf897003b02bf943ad556cb4b59c9ecb"
+    },
+    "application/bus_projection_relay.py": {
+      "beforeLfSha256": "ae4c1b10c68b35edc6cc10baef146dd0b96aee9bd869fb674d3743d9e046fbde",
+      "afterLfSha256": "ae4c1b10c68b35edc6cc10baef146dd0b96aee9bd869fb674d3743d9e046fbde"
+    },
+    "application/kv_namespace.py": {
+      "beforeLfSha256": "db4c39dbcbbf35ea0ccd2db02bc9c4bd3a8986a4588e6d2c04af23642c142d7b",
+      "afterLfSha256": "db4c39dbcbbf35ea0ccd2db02bc9c4bd3a8986a4588e6d2c04af23642c142d7b"
+    },
+    "application/legacy_routing/__init__.py": {
+      "beforeLfSha256": "aac84b56758b9e3d95ca2186c2ba3c3fc611a1cfff878647e299cbb9ce6274cf",
+      "afterLfSha256": "aac84b56758b9e3d95ca2186c2ba3c3fc611a1cfff878647e299cbb9ce6274cf"
+    },
+    "application/legacy_routing/channel_registry.py": {
+      "beforeLfSha256": "c23b327ce1b04d70e59dcc32cdc516180e88038a9953d9ffb592c2fe1703d7ba",
+      "afterLfSha256": "c23b327ce1b04d70e59dcc32cdc516180e88038a9953d9ffb592c2fe1703d7ba"
+    },
+    "application/legacy_routing/dispatcher.py": {
+      "beforeLfSha256": "9d958827d9d78484932295ee0bf543fa5a6767e9850471f1b922221abaaa4a9e",
+      "afterLfSha256": "9d958827d9d78484932295ee0bf543fa5a6767e9850471f1b922221abaaa4a9e"
+    },
+    "application/legacy_routing/events.py": {
+      "beforeLfSha256": "445e77391bbeefd85f1f4122e0066aa3b8c47799f8008b1717d16784085ab00b",
+      "afterLfSha256": "445e77391bbeefd85f1f4122e0066aa3b8c47799f8008b1717d16784085ab00b"
+    },
+    "application/legacy_routing/handler_registry.py": {
+      "beforeLfSha256": "444e93a7cd0269207ffa516d5068628387aae9d7e19f60a7a03e065d5ad3fd4a",
+      "afterLfSha256": "444e93a7cd0269207ffa516d5068628387aae9d7e19f60a7a03e065d5ad3fd4a"
+    },
+    "application/legacy_routing/profiles.py": {
+      "beforeLfSha256": "73f810a7571160641dae61dcca6249288ede4858a57cebce72bdc9c2847bf811",
+      "afterLfSha256": "73f810a7571160641dae61dcca6249288ede4858a57cebce72bdc9c2847bf811"
+    },
+    "application/legacy_routing/redaction.py": {
+      "beforeLfSha256": "8d65697abccefaffb56b50816464b472adb4cd77bf500772d9dadde3ab2e8753",
+      "afterLfSha256": "8d65697abccefaffb56b50816464b472adb4cd77bf500772d9dadde3ab2e8753"
+    },
+    "application/legacy_routing/strategies.py": {
+      "beforeLfSha256": "42d3ecfc57d904e5dae118a0418494f0752c85d18b38a5121bfe965305d7380f",
+      "afterLfSha256": "42d3ecfc57d904e5dae118a0418494f0752c85d18b38a5121bfe965305d7380f"
+    },
+    "application/legacy_routing/task_state.py": {
+      "beforeLfSha256": "393e88cd5a7678a002e0d6529dd4734513ae7cd2b3fa59470c03b8e65db66600",
+      "afterLfSha256": "393e88cd5a7678a002e0d6529dd4734513ae7cd2b3fa59470c03b8e65db66600"
+    },
+    "application/remote_batch.py": {
+      "beforeLfSha256": "db432cef9361c783d7ce0fdb588ec29cf14675f57f81edd65bac7c9407508e6f",
+      "afterLfSha256": "db432cef9361c783d7ce0fdb588ec29cf14675f57f81edd65bac7c9407508e6f"
+    },
+    "application/serve.py": {
+      "beforeLfSha256": "a609c139be4677d983d9b5a36bd2cc0051adedcd390bcac0f30c84e2b0be7c3e",
+      "afterLfSha256": "a609c139be4677d983d9b5a36bd2cc0051adedcd390bcac0f30c84e2b0be7c3e"
+    },
+    "application/task_admission.py": {
+      "beforeLfSha256": "6de287e15250240a18344506e223997b1fe2a5db459f57ba8d445bf697133562",
+      "afterLfSha256": "6de287e15250240a18344506e223997b1fe2a5db459f57ba8d445bf697133562"
+    },
+    "application/todolist_seam.py": {
+      "beforeLfSha256": "df5d9247666d316ebf40c11780747740be6295532cda150400b6748d36c2ec34",
+      "afterLfSha256": "df5d9247666d316ebf40c11780747740be6295532cda150400b6748d36c2ec34"
+    },
+    "bootstrap/__init__.py": {
+      "beforeLfSha256": "57f2e2e785171f4049b5e3e1b69d66b668d7a78834c3b597f88bdad3b0887c8a",
+      "afterLfSha256": "57f2e2e785171f4049b5e3e1b69d66b668d7a78834c3b597f88bdad3b0887c8a"
+    },
+    "bootstrap/a2a_app.py": {
+      "beforeLfSha256": "2cf68f58002704bd857813ea8ffc5f96f94f3d9bceb66209690ea25889244d29",
+      "afterLfSha256": "2cf68f58002704bd857813ea8ffc5f96f94f3d9bceb66209690ea25889244d29"
+    },
+    "bootstrap/bus_wiring.py": {
+      "beforeLfSha256": "52cb47b0e85ef83db7dd3a751dec6945d485735a2a76b1f37c8e09073973ee4c",
+      "afterLfSha256": "52cb47b0e85ef83db7dd3a751dec6945d485735a2a76b1f37c8e09073973ee4c"
+    },
+    "bootstrap/cache_wiring.py": {
+      "beforeLfSha256": "72ca8258630781b2bffe2de743c844749a4edc2fe6ab4fd4ecf4f42f5c227a2f",
+      "afterLfSha256": "72ca8258630781b2bffe2de743c844749a4edc2fe6ab4fd4ecf4f42f5c227a2f"
+    },
+    "bootstrap/concurrency_wiring.py": {
+      "beforeLfSha256": "29c9fe4d6608877a2ec63af6d30afab35f13789b5b787caf764449e5a6e2f368",
+      "afterLfSha256": "29c9fe4d6608877a2ec63af6d30afab35f13789b5b787caf764449e5a6e2f368"
+    },
+    "bootstrap/config/__init__.py": {
+      "beforeLfSha256": "003265630e268fe06a8d0615566bff6242b33ff7cb74b6f959dd2c7d0fee46c7",
+      "afterLfSha256": "003265630e268fe06a8d0615566bff6242b33ff7cb74b6f959dd2c7d0fee46c7"
+    },
+    "bootstrap/config/loader.py": {
+      "beforeLfSha256": "bcd25398d581786050f80b890c5f5882b09c0928a88030883ddc6b6e3ec28b5a",
+      "afterLfSha256": "bcd25398d581786050f80b890c5f5882b09c0928a88030883ddc6b6e3ec28b5a"
+    },
+    "bootstrap/config/runtime_config.py": {
+      "beforeLfSha256": "dd74c9ddf4918cc65a449c956b77ed70e0be929bb7ba17235a3a9c0aadd169d6",
+      "afterLfSha256": "dd74c9ddf4918cc65a449c956b77ed70e0be929bb7ba17235a3a9c0aadd169d6"
+    },
+    "bootstrap/contract_check.py": {
+      "beforeLfSha256": "58178d0dab97bec9185ec6c01f0dc793520b3396e466d49bddc44e20d20e282f",
+      "afterLfSha256": "58178d0dab97bec9185ec6c01f0dc793520b3396e466d49bddc44e20d20e282f"
+    },
+    "bootstrap/discovery.py": {
+      "beforeLfSha256": "b797320bc9409765c42464e7200c0c59d37de2a025c8acd89f081a4aae55a66c",
+      "afterLfSha256": "b797320bc9409765c42464e7200c0c59d37de2a025c8acd89f081a4aae55a66c"
+    },
+    "bootstrap/errors.py": {
+      "beforeLfSha256": "ab268e7a9866ba926cc20742ff18baea1fef565e10106177f8e606771b8550ec",
+      "afterLfSha256": "ab268e7a9866ba926cc20742ff18baea1fef565e10106177f8e606771b8550ec"
+    },
+    "bootstrap/extension_wiring.py": {
+      "beforeLfSha256": "41c413d80c118442f70c6be266e14c69de3763babb3511695832f9370c1c7553",
+      "afterLfSha256": "41c413d80c118442f70c6be266e14c69de3763babb3511695832f9370c1c7553"
+    },
+    "bootstrap/legacy_compat/__init__.py": {
+      "beforeLfSha256": "6371f9f4e0a186e70b29c2b6dffbee720ef105e2f92a58057f7e7171ad256b15",
+      "afterLfSha256": "6371f9f4e0a186e70b29c2b6dffbee720ef105e2f92a58057f7e7171ad256b15"
+    },
+    "bootstrap/legacy_compat/__main__.py": {
+      "beforeLfSha256": "574f9cc64697a99b39c7baba5acfb6f1369a433732b299d3e643a4283c23df9d",
+      "afterLfSha256": "574f9cc64697a99b39c7baba5acfb6f1369a433732b299d3e643a4283c23df9d"
+    },
+    "bootstrap/legacy_compat/channels/__init__.py": {
+      "beforeLfSha256": "3db6393143e47c1c2ae850a5ad689dc0cb2e296b811bd00cc748ad00d2ba52c0",
+      "afterLfSha256": "3db6393143e47c1c2ae850a5ad689dc0cb2e296b811bd00cc748ad00d2ba52c0"
+    },
+    "bootstrap/legacy_compat/channels/base.py": {
+      "beforeLfSha256": "9de591f58ba412c5b875ba381bede0bd1ea820eb7dc15aeff2f3670a14d222c9",
+      "afterLfSha256": "9de591f58ba412c5b875ba381bede0bd1ea820eb7dc15aeff2f3670a14d222c9"
+    },
+    "bootstrap/legacy_compat/channels/mobile_bank_channel.py": {
+      "beforeLfSha256": "81dbe0a7336f3e6a1972680ad4251470bfdaddcd4f15a2d5207f2949b5702a62",
+      "afterLfSha256": "81dbe0a7336f3e6a1972680ad4251470bfdaddcd4f15a2d5207f2949b5702a62"
+    },
+    "bootstrap/legacy_compat/channels/registry.py": {
+      "beforeLfSha256": "776b827154f8e039213d0fd84ffc190453f27f41b937b92954c5b9e1165ec679",
+      "afterLfSha256": "776b827154f8e039213d0fd84ffc190453f27f41b937b92954c5b9e1165ec679"
+    },
+    "bootstrap/legacy_compat/channels_config.py": {
+      "beforeLfSha256": "a998ffa3d2deb9436568f1768bce96f807a6d4034a319d50de8a239b9861de13",
+      "afterLfSha256": "a998ffa3d2deb9436568f1768bce96f807a6d4034a319d50de8a239b9861de13"
+    },
+    "bootstrap/legacy_compat/common/__init__.py": {
+      "beforeLfSha256": "8e63a02e085da378ff4dd6e29a8463861913d1cc84e1711c2f1ea3d3d0d618d7",
+      "afterLfSha256": "8e63a02e085da378ff4dd6e29a8463861913d1cc84e1711c2f1ea3d3d0d618d7"
+    },
+    "bootstrap/legacy_compat/common/cache_backed_data_store.py": {
+      "beforeLfSha256": "fe87c0035a24d31143db30bc17ceea8aed8c807566511e32955449573f18ac65",
+      "afterLfSha256": "fe87c0035a24d31143db30bc17ceea8aed8c807566511e32955449573f18ac65"
+    },
+    "bootstrap/legacy_compat/common/data_store.py": {
+      "beforeLfSha256": "9cf011ec8aa96b3258db2825a86b44d0528412a30adfc5647153835ff258d285",
+      "afterLfSha256": "9cf011ec8aa96b3258db2825a86b44d0528412a30adfc5647153835ff258d285"
+    },
+    "bootstrap/legacy_compat/common/data_store_factory.py": {
+      "beforeLfSha256": "594ef83315b0e1069b4027cdba7b2744e5d8ce18e19dc0f7815d44218248da79",
+      "afterLfSha256": "594ef83315b0e1069b4027cdba7b2744e5d8ce18e19dc0f7815d44218248da79"
+    },
+    "bootstrap/legacy_compat/common/db_data_store.py": {
+      "beforeLfSha256": "57477ea9b13e2823f9e25b59aba077336810a585917ec458929f19bdd675983b",
+      "afterLfSha256": "57477ea9b13e2823f9e25b59aba077336810a585917ec458929f19bdd675983b"
+    },
+    "bootstrap/legacy_compat/common/kv_adapter.py": {
+      "beforeLfSha256": "26cf22adf1491909dedc3acbc046bbb1736c39a5f5602b73304edeb16deaa254",
+      "afterLfSha256": "26cf22adf1491909dedc3acbc046bbb1736c39a5f5602b73304edeb16deaa254"
+    },
+    "bootstrap/legacy_compat/common/logger.py": {
+      "beforeLfSha256": "94d0ff70c8948635df5edb810015314cd6fd86bfab3c95e4734a8841f443cf00",
+      "afterLfSha256": "94d0ff70c8948635df5edb810015314cd6fd86bfab3c95e4734a8841f443cf00"
+    },
+    "bootstrap/legacy_compat/entrypoint.py": {
+      "beforeLfSha256": "996a5bc25d7276a736d6b08d4cf149e431422fdd9a0b940dffd200e48cb917af",
+      "afterLfSha256": "996a5bc25d7276a736d6b08d4cf149e431422fdd9a0b940dffd200e48cb917af"
+    },
+    "bootstrap/legacy_compat/env_bridge.py": {
+      "beforeLfSha256": "817b861255c7864bdf142b31fa7cad0b5db1c22439c64d096ae053fb2c29c1ea",
+      "afterLfSha256": "817b861255c7864bdf142b31fa7cad0b5db1c22439c64d096ae053fb2c29c1ea"
+    },
+    "bootstrap/legacy_compat/host.py": {
+      "beforeLfSha256": "d1c529d402caaaacf561b310ee3bd387d74118d1e820416f4196efd42ca0ecab",
+      "afterLfSha256": "d1c529d402caaaacf561b310ee3bd387d74118d1e820416f4196efd42ca0ecab"
+    },
+    "bootstrap/legacy_compat/host_agent.py": {
+      "beforeLfSha256": "a36d74109f0a1edba548664da0c084a20e665b5a5b4191d497b62dda87d2fa9d",
+      "afterLfSha256": "a36d74109f0a1edba548664da0c084a20e665b5a5b4191d497b62dda87d2fa9d"
+    },
+    "bootstrap/legacy_compat/orchestrator/__init__.py": {
+      "beforeLfSha256": "9a9248d3db485e344e1f5caf0538bc04d979dd9c29f42b715e7267e56a77b077",
+      "afterLfSha256": "9a9248d3db485e344e1f5caf0538bc04d979dd9c29f42b715e7267e56a77b077"
+    },
+    "bootstrap/legacy_compat/orchestrator/executor.py": {
+      "beforeLfSha256": "c018b25349ee22a57496f3df9018f10997591f9bfc3841db75e3f4f2f3e80ea2",
+      "afterLfSha256": "c018b25349ee22a57496f3df9018f10997591f9bfc3841db75e3f4f2f3e80ea2"
+    },
+    "bootstrap/legacy_compat/orchestrator/route/__init__.py": {
+      "beforeLfSha256": "a949b5b5a37060ecbeeec6255e1d6e3fff001dbdfcc0be360f42e695de923b9a",
+      "afterLfSha256": "a949b5b5a37060ecbeeec6255e1d6e3fff001dbdfcc0be360f42e695de923b9a"
+    },
+    "bootstrap/legacy_compat/orchestrator/route/handler_registry.py": {
+      "beforeLfSha256": "d280ed84633a18cc5528a1d945b6accc3210f56a828da4631986b3c01eeaf761",
+      "afterLfSha256": "d280ed84633a18cc5528a1d945b6accc3210f56a828da4631986b3c01eeaf761"
+    },
+    "bootstrap/legacy_compat/orchestrator/route/normalized_event.py": {
+      "beforeLfSha256": "feb49b1009e4893b169b9cbdabe3e20acab793171b359f247b8a5c26730d21b5",
+      "afterLfSha256": "feb49b1009e4893b169b9cbdabe3e20acab793171b359f247b8a5c26730d21b5"
+    },
+    "bootstrap/legacy_compat/orchestrator/route/route_dispatcher.py": {
+      "beforeLfSha256": "2ead0e60fdb7b7c86ed7720da1d38148dbed4a4de9a50d69a9ca4b0fe3caee01",
+      "afterLfSha256": "2ead0e60fdb7b7c86ed7720da1d38148dbed4a4de9a50d69a9ca4b0fe3caee01"
+    },
+    "bootstrap/legacy_compat/orchestrator/route/route_profiles.py": {
+      "beforeLfSha256": "1208b0b98635ece7eeb278219e0318c03913d5cdd28e3852ba05626bc140478b",
+      "afterLfSha256": "1208b0b98635ece7eeb278219e0318c03913d5cdd28e3852ba05626bc140478b"
+    },
+    "bootstrap/legacy_compat/orchestrator/route/route_strategies.py": {
+      "beforeLfSha256": "25b8cf906b9c5ed8eab73a5d376c3f88015152aa7cdd8b9f43b0f9a3ac5890ba",
+      "afterLfSha256": "25b8cf906b9c5ed8eab73a5d376c3f88015152aa7cdd8b9f43b0f9a3ac5890ba"
+    },
+    "bootstrap/legacy_compat/orchestrator/state/__init__.py": {
+      "beforeLfSha256": "ba6abb3cb96958a0e0d28376db58062b05c2ea7424069e630ed123fc20b40bcc",
+      "afterLfSha256": "ba6abb3cb96958a0e0d28376db58062b05c2ea7424069e630ed123fc20b40bcc"
+    },
+    "bootstrap/legacy_compat/orchestrator/state/task_state_manager.py": {
+      "beforeLfSha256": "4d44085145902ef809e19272dfac47329382d8941c89318b8a1c244668352e0a",
+      "afterLfSha256": "4d44085145902ef809e19272dfac47329382d8941c89318b8a1c244668352e0a"
+    },
+    "bootstrap/legacy_compat/route_config_loader.py": {
+      "beforeLfSha256": "666bf9b3c74afcaa7febe36ea637779d2e71d3ce52992c1c68a5b8ec6f3a300f",
+      "afterLfSha256": "666bf9b3c74afcaa7febe36ea637779d2e71d3ce52992c1c68a5b8ec6f3a300f"
+    },
+    "bootstrap/legacy_compat/sitecustomize.py": {
+      "beforeLfSha256": "8212d17a9a23762db9ec1c8e347982a10ef56c8f313575a8ffdbfde0a5e794f0",
+      "afterLfSha256": "8212d17a9a23762db9ec1c8e347982a10ef56c8f313575a8ffdbfde0a5e794f0"
+    },
+    "bootstrap/lifespan.py": {
+      "beforeLfSha256": "17d1022107c563149e9123639c26f25292a8f30f4ae5d3f43c1ff1b65a77f061",
+      "afterLfSha256": "17d1022107c563149e9123639c26f25292a8f30f4ae5d3f43c1ff1b65a77f061"
+    },
+    "bootstrap/loading.py": {
+      "beforeLfSha256": "819a37ced3b6ad5c8e01c88b2531737807aaa78b8148c9f1285ec8c9c16cf218",
+      "afterLfSha256": "819a37ced3b6ad5c8e01c88b2531737807aaa78b8148c9f1285ec8c9c16cf218"
+    },
+    "bootstrap/log_correlation.py": {
+      "beforeLfSha256": "aa647c4865339536b243f123c974404fc0299b10ed80f86027997b631fc3601d",
+      "afterLfSha256": "aa647c4865339536b243f123c974404fc0299b10ed80f86027997b631fc3601d"
+    },
+    "bootstrap/log_wiring.py": {
+      "beforeLfSha256": "c1856af85253a298c4d9f9fcb359b32b8d80a457830e8038d38f9608d4ec8960",
+      "afterLfSha256": "c1856af85253a298c4d9f9fcb359b32b8d80a457830e8038d38f9608d4ec8960"
+    },
+    "bootstrap/readiness.py": {
+      "beforeLfSha256": "223071adfa3a18a129fc98bdd4546875630eac653be8cf647f3d892a1aaa20db",
+      "afterLfSha256": "223071adfa3a18a129fc98bdd4546875630eac653be8cf647f3d892a1aaa20db"
+    },
+    "bootstrap/registry.py": {
+      "beforeLfSha256": "84a6da46355ca387f195cdcb7beec40ed6cf7bffab7bb029bba1a5979d7614d1",
+      "afterLfSha256": "84a6da46355ca387f195cdcb7beec40ed6cf7bffab7bb029bba1a5979d7614d1"
+    },
+    "bootstrap/remote_wiring.py": {
+      "beforeLfSha256": "2e9683e419cc24e53a12de6049002ef9273e10fe7de34eac5bee2b25968a9153",
+      "afterLfSha256": "2e9683e419cc24e53a12de6049002ef9273e10fe7de34eac5bee2b25968a9153"
+    },
+    "bootstrap/rest_app.py": {
+      "beforeLfSha256": "d1b2983c2c3328129e81577a12027e448382ce8d97816ee9e321d8475e6f8a4a",
+      "afterLfSha256": "d1b2983c2c3328129e81577a12027e448382ce8d97816ee9e321d8475e6f8a4a"
+    },
+    "bootstrap/state_store_wiring.py": {
+      "beforeLfSha256": "22a3f5e126218e2cd093a0fff400f7ff8b4f265a5e3f9be0e516ae4a7212ddc0",
+      "afterLfSha256": "22a3f5e126218e2cd093a0fff400f7ff8b4f265a5e3f9be0e516ae4a7212ddc0"
+    },
+    "bootstrap/task_store_wiring.py": {
+      "beforeLfSha256": "2b0c50c43ae3c794111ec0ae2472d933f568febc77734fc30c646ff9579c7d1f",
+      "afterLfSha256": "2b0c50c43ae3c794111ec0ae2472d933f568febc77734fc30c646ff9579c7d1f"
+    },
+    "bootstrap/trajectory.py": {
+      "beforeLfSha256": "14f1abcd001a1d110b8e90a02a8a45147404ee2e9f58a00baf4919ff12dd5512",
+      "afterLfSha256": "14f1abcd001a1d110b8e90a02a8a45147404ee2e9f58a00baf4919ff12dd5512"
+    },
+    "domain/__init__.py": {
+      "beforeLfSha256": "853d58448010751920e5a9fb675f50c909143c0cba9456dced44182f60cb2c51",
+      "afterLfSha256": "853d58448010751920e5a9fb675f50c909143c0cba9456dced44182f60cb2c51"
+    },
+    "domain/agent_event.py": {
+      "beforeLfSha256": "3e0cf80ba0a48478118975e0f3156fc8baae763f151e3f2689253a0884695608",
+      "afterLfSha256": "3e0cf80ba0a48478118975e0f3156fc8baae763f151e3f2689253a0884695608"
+    },
+    "domain/aggregate.py": {
+      "beforeLfSha256": "9b6d1ca173fc9b1e5a02cd9fd6ad777a60749fe282d6db9b908a731dc2e34302",
+      "afterLfSha256": "9b6d1ca173fc9b1e5a02cd9fd6ad777a60749fe282d6db9b908a731dc2e34302"
+    },
+    "domain/bus/__init__.py": {
+      "beforeLfSha256": "ef7b0bf37198b914dd543f7cb0cfbb58b65d471f2c77efda496d5898dbff85dd",
+      "afterLfSha256": "ef7b0bf37198b914dd543f7cb0cfbb58b65d471f2c77efda496d5898dbff85dd"
+    },
+    "domain/bus/admission.py": {
+      "beforeLfSha256": "c9c5ad9a57452162c35e52ffda1d704aa54c1b7733b4654234b57600ad2a8e83",
+      "afterLfSha256": "c9c5ad9a57452162c35e52ffda1d704aa54c1b7733b4654234b57600ad2a8e83"
+    },
+    "domain/bus/envelope.py": {
+      "beforeLfSha256": "bf5bb1d5cd169cdece25b37d8bcb33692af47b8c6462b56edb72b061a7744989",
+      "afterLfSha256": "bf5bb1d5cd169cdece25b37d8bcb33692af47b8c6462b56edb72b061a7744989"
+    },
+    "domain/bus/event_types.py": {
+      "beforeLfSha256": "c1eb0e5f877e5b91e7ac6b355bb90274a4788cd8ad9bb987c0eaa60613e0b508",
+      "afterLfSha256": "c1eb0e5f877e5b91e7ac6b355bb90274a4788cd8ad9bb987c0eaa60613e0b508"
+    },
+    "domain/bus/projection.py": {
+      "beforeLfSha256": "1309fccf4979e89724b8d347f4bd4695d1d1a762aba7e651e0a6541ec7c915ee",
+      "afterLfSha256": "1309fccf4979e89724b8d347f4bd4695d1d1a762aba7e651e0a6541ec7c915ee"
+    },
+    "domain/client_tool.py": {
+      "beforeLfSha256": "52c24a8c6c73d376bf7e8e63613be663dc8644396adc913a7c4f304431e39886",
+      "afterLfSha256": "52c24a8c6c73d376bf7e8e63613be663dc8644396adc913a7c4f304431e39886"
+    },
+    "domain/client_tool_view.py": {
+      "beforeLfSha256": "ce72dac058f8d926e51a070edb779110a68744779b6551a974bfa3cc7647b68d",
+      "afterLfSha256": "ce72dac058f8d926e51a070edb779110a68744779b6551a974bfa3cc7647b68d"
+    },
+    "domain/context.py": {
+      "beforeLfSha256": "9f30017c19c795d7757645b590d81e6559f79002245540260559245caeac7653",
+      "afterLfSha256": "9f30017c19c795d7757645b590d81e6559f79002245540260559245caeac7653"
+    },
+    "domain/interrupt_anchor.py": {
+      "beforeLfSha256": "6889b58868434af8374ef47d89281082ae647b9d1d298faea45f0bd983eaaf5d",
+      "afterLfSha256": "6889b58868434af8374ef47d89281082ae647b9d1d298faea45f0bd983eaaf5d"
+    },
+    "domain/message_part.py": {
+      "beforeLfSha256": "68f0214f40687da99c11b04fdb3e665af186a884ad4d102a88458d52ce8181df",
+      "afterLfSha256": "68f0214f40687da99c11b04fdb3e665af186a884ad4d102a88458d52ce8181df"
+    },
+    "domain/part_limits.py": {
+      "beforeLfSha256": "a3327f57a636fee483f03f24eabba8660dba5bb27e494a10007360ab64c66bc0",
+      "afterLfSha256": "a3327f57a636fee483f03f24eabba8660dba5bb27e494a10007360ab64c66bc0"
+    },
+    "domain/remote/__init__.py": {
+      "beforeLfSha256": "0efc162bae3572d6a4d9f2b089522b76aa4b5c06d12a660cd486581f919e464b",
+      "afterLfSha256": "0efc162bae3572d6a4d9f2b089522b76aa4b5c06d12a660cd486581f919e464b"
+    },
+    "domain/remote/delegation.py": {
+      "beforeLfSha256": "249519f9646e03707cd3621f74be1917c8b4479f494043f6f77380bf64a1f5b3",
+      "afterLfSha256": "249519f9646e03707cd3621f74be1917c8b4479f494043f6f77380bf64a1f5b3"
+    },
+    "domain/result.py": {
+      "beforeLfSha256": "9cfda58e025fcb08e3e1f60f61938b8d9905d652e6a15016e29c8c89866a96b1",
+      "afterLfSha256": "9cfda58e025fcb08e3e1f60f61938b8d9905d652e6a15016e29c8c89866a96b1"
+    },
+    "domain/task/__init__.py": {
+      "beforeLfSha256": "62de936c9e9818141cbf0015312ba2923163966cf6c5fc11abd29b639bc54c7a",
+      "afterLfSha256": "62de936c9e9818141cbf0015312ba2923163966cf6c5fc11abd29b639bc54c7a"
+    },
+    "domain/task/state_machine.py": {
+      "beforeLfSha256": "37634dac6b1a34fe06e35f83a58981e68ddae3eed92c81023013d49fded1f0a1",
+      "afterLfSha256": "37634dac6b1a34fe06e35f83a58981e68ddae3eed92c81023013d49fded1f0a1"
+    },
+    "domain/waiting/__init__.py": {
+      "beforeLfSha256": "7830baa6fa6121a0e55ee4e9409dc6c981a9971f103b5a17a8921ab8ec4eb720",
+      "afterLfSha256": "7830baa6fa6121a0e55ee4e9409dc6c981a9971f103b5a17a8921ab8ec4eb720"
+    },
+    "domain/waiting/continuation.py": {
+      "beforeLfSha256": "e212aee585f40d34c86135096d9a72fc915f2ad6aca1d774509e7b147ba9f898",
+      "afterLfSha256": "e212aee585f40d34c86135096d9a72fc915f2ad6aca1d774509e7b147ba9f898"
+    },
+    "ports/__init__.py": {
+      "beforeLfSha256": "afb5dbb9a1fef7eac300c87a3ab17c0b0e18da0aace4d287859912f2e34d5ff0",
+      "afterLfSha256": "afb5dbb9a1fef7eac300c87a3ab17c0b0e18da0aace4d287859912f2e34d5ff0"
+    },
+    "ports/bus.py": {
+      "beforeLfSha256": "3931040e783e1470f44152e66c6dc8934d130cc95ca944e7fb060d42d34a8bd1",
+      "afterLfSha256": "3931040e783e1470f44152e66c6dc8934d130cc95ca944e7fb060d42d34a8bd1"
+    },
+    "ports/cache.py": {
+      "beforeLfSha256": "54393bdbeb36075a4ed61d53a9ac72c97dc0cda66416e63f1796914e54728e17",
+      "afterLfSha256": "54393bdbeb36075a4ed61d53a9ac72c97dc0cda66416e63f1796914e54728e17"
+    },
+    "ports/callback.py": {
+      "beforeLfSha256": "214b64fbe5ac5bf2dd7935806174e7145b9f05f0a425dcda1742c2b8e9e4b1c4",
+      "afterLfSha256": "214b64fbe5ac5bf2dd7935806174e7145b9f05f0a425dcda1742c2b8e9e4b1c4"
+    },
+    "ports/contract.py": {
+      "beforeLfSha256": "8b55918dba092948a9e577d566893d441890a13c825cb2b4c147c3b2ff8c7ea7",
+      "afterLfSha256": "8b55918dba092948a9e577d566893d441890a13c825cb2b4c147c3b2ff8c7ea7"
+    },
+    "ports/db_handler.py": {
+      "beforeLfSha256": "0cf5c4db3a1f97ce612302af023f952dc36ee0bee4bde9904109e5468d6a4bab",
+      "afterLfSha256": "0cf5c4db3a1f97ce612302af023f952dc36ee0bee4bde9904109e5468d6a4bab"
+    },
+    "ports/handler.py": {
+      "beforeLfSha256": "b8c51c40ad33761b5cdf9e7b2135554444b2e6a98dab46e41e150efe4810da48",
+      "afterLfSha256": "b8c51c40ad33761b5cdf9e7b2135554444b2e6a98dab46e41e150efe4810da48"
+    },
+    "ports/interrupt.py": {
+      "beforeLfSha256": "9a53212f3de447f8ab208c05d7951079005f806f157b15dc7313cd5b6d4d38e7",
+      "afterLfSha256": "9a53212f3de447f8ab208c05d7951079005f806f157b15dc7313cd5b6d4d38e7"
+    },
+    "ports/json_cache.py": {
+      "beforeLfSha256": "5f2b48c30010aec68fd64315c6723c6d588f0cdaf8f82982ddd8e18191d18a41",
+      "afterLfSha256": "5f2b48c30010aec68fd64315c6723c6d588f0cdaf8f82982ddd8e18191d18a41"
+    },
+    "ports/remote.py": {
+      "beforeLfSha256": "c7b39439e609d39674d2e6662a8b9cde36f25295e5c6df8fbfb84233b917df87",
+      "afterLfSha256": "c7b39439e609d39674d2e6662a8b9cde36f25295e5c6df8fbfb84233b917df87"
+    },
+    "ports/remote_batch.py": {
+      "beforeLfSha256": "00b7ca7ab565da219bfc94d284108dffa59d922d2a070e388b996e641680a803",
+      "afterLfSha256": "00b7ca7ab565da219bfc94d284108dffa59d922d2a070e388b996e641680a803"
+    },
+    "ports/secret.py": {
+      "beforeLfSha256": "53fb7f05f359fd4c3e66491793443414820f68b813edbb224ff689d59c35d8e5",
+      "afterLfSha256": "53fb7f05f359fd4c3e66491793443414820f68b813edbb224ff689d59c35d8e5"
+    },
+    "ports/session.py": {
+      "beforeLfSha256": "a558062280062fab62e1e1827a6f7d75532dec63b4795bc76c7ebcb09117bdf9",
+      "afterLfSha256": "a558062280062fab62e1e1827a6f7d75532dec63b4795bc76c7ebcb09117bdf9"
+    },
+    "ports/skill_hub.py": {
+      "beforeLfSha256": "b9339dc5882f9341b2114bdac38c21e3f70b760a33e724ee967a2d385f17b51a",
+      "afterLfSha256": "b9339dc5882f9341b2114bdac38c21e3f70b760a33e724ee967a2d385f17b51a"
+    },
+    "ports/state_store.py": {
+      "beforeLfSha256": "ab2d731de8b5b3e1bb504fece25ab7d6613f2a122629f7f7a27b9a62b3ab4ae3",
+      "afterLfSha256": "ab2d731de8b5b3e1bb504fece25ab7d6613f2a122629f7f7a27b9a62b3ab4ae3"
+    },
+    "ports/task_admission.py": {
+      "beforeLfSha256": "9d1e5fae43b63ebed55e805180bf74b618be1b6db435541cfc6c0d98bf1525fe",
+      "afterLfSha256": "9d1e5fae43b63ebed55e805180bf74b618be1b6db435541cfc6c0d98bf1525fe"
+    },
+    "ports/trajectory.py": {
+      "beforeLfSha256": "9f8441fc9e05017f4a4056a41973d44538741eaabaf1aa2e9bddf0985fa6a2bf",
+      "afterLfSha256": "9f8441fc9e05017f4a4056a41973d44538741eaabaf1aa2e9bddf0985fa6a2bf"
+    },
+    "tests/__init__.py": {
+      "beforeLfSha256": "94b0c97bfa2c240e000813fee475b3456a749aa0d843f003ba027598572f6dd3",
+      "afterLfSha256": "94b0c97bfa2c240e000813fee475b3456a749aa0d843f003ba027598572f6dd3"
+    },
+    "tests/_dev_local_marker.py": {
+      "beforeLfSha256": "6898468cca55b113963f7fe46af274aee52ee7a32b3fcea1e5af999d310a67c4",
+      "afterLfSha256": "6898468cca55b113963f7fe46af274aee52ee7a32b3fcea1e5af999d310a67c4"
+    },
+    "tests/_non_https_fixtures.py": {
+      "beforeLfSha256": "909476d29ca508920a20fef75b4979fec3f60bba2046b04fcd00c506dd0ddb43",
+      "afterLfSha256": "909476d29ca508920a20fef75b4979fec3f60bba2046b04fcd00c506dd0ddb43"
+    },
+    "tests/_test_net_fixtures.py": {
+      "beforeLfSha256": "79145bcfb9742ffa7a78225093d10d5943a6752e45107fdae3baa7ec9ceaaa69",
+      "afterLfSha256": "79145bcfb9742ffa7a78225093d10d5943a6752e45107fdae3baa7ec9ceaaa69"
+    },
+    "tests/doubles.py": {
+      "beforeLfSha256": "23719533ee78d75432cbfba391c6c063aa963597b1abb67287748a63678c94d8",
+      "afterLfSha256": "23719533ee78d75432cbfba391c6c063aa963597b1abb67287748a63678c94d8"
+    },
+    "tests/fault_injection.py": {
+      "beforeLfSha256": "4f33cbe97a768b55e09d246ca2c695c30a4c6fe09dfc95ddcf8d24d5aac223c5",
+      "afterLfSha256": "4f33cbe97a768b55e09d246ca2c695c30a4c6fe09dfc95ddcf8d24d5aac223c5"
+    },
+    "tests/frozen_contract_facts.py": {
+      "beforeLfSha256": "643d2fb0a1013cf6e083d2193a71b311ef99578050b5f685e1b19232cb3493de",
+      "afterLfSha256": "643d2fb0a1013cf6e083d2193a71b311ef99578050b5f685e1b19232cb3493de"
+    },
+    "tests/legacy_v011.py": {
+      "beforeLfSha256": "a6cb4721b168ee7c73511226624809234719fb6118ae8923d43ec4309e549630",
+      "afterLfSha256": "a6cb4721b168ee7c73511226624809234719fb6118ae8923d43ec4309e549630"
+    },
+    "tests/test_a2a_access_config.py": {
+      "beforeLfSha256": "fcdfd79dd8e7229ad4dbb891027ad493f70b0eb8a53618b41986e65e84720fc1",
+      "afterLfSha256": "fcdfd79dd8e7229ad4dbb891027ad493f70b0eb8a53618b41986e65e84720fc1"
+    },
+    "tests/test_a2a_admission.py": {
+      "beforeLfSha256": "9d882478f23feeb0b3d8966780f02194d0bb57f77c44e1388dc9dbd8da3987cd",
+      "afterLfSha256": "9d882478f23feeb0b3d8966780f02194d0bb57f77c44e1388dc9dbd8da3987cd"
+    },
+    "tests/test_a2a_app.py": {
+      "beforeLfSha256": "fb6540e2d7921172ee428932610bb59bf6e0aeb07a1f79246b2ca95bbc0fd7ac",
+      "afterLfSha256": "fb6540e2d7921172ee428932610bb59bf6e0aeb07a1f79246b2ca95bbc0fd7ac"
+    },
+    "tests/test_a2a_callback_continuation_lifecycle.py": {
+      "beforeLfSha256": "e40f0c2cde1db1eee767c62f2483cf02d8edd7b463e424076a333b846f828209",
+      "afterLfSha256": "e40f0c2cde1db1eee767c62f2483cf02d8edd7b463e424076a333b846f828209"
+    },
+    "tests/test_a2a_card.py": {
+      "beforeLfSha256": "1a89b218e2585921fc6a431db87f33268a1e7a5d45bd5165c64ee4f180d1fbe0",
+      "afterLfSha256": "1a89b218e2585921fc6a431db87f33268a1e7a5d45bd5165c64ee4f180d1fbe0"
+    },
+    "tests/test_a2a_executor.py": {
+      "beforeLfSha256": "6c66b0a1ba90ab54760a1cb1aeaad889d11242aa7cbccf800f418bd5b1c1061d",
+      "afterLfSha256": "6c66b0a1ba90ab54760a1cb1aeaad889d11242aa7cbccf800f418bd5b1c1061d"
+    },
+    "tests/test_a2a_identity_passthrough.py": {
+      "beforeLfSha256": "432c4998b7e0a56fcc5d8a9ac60af34016a808166ba4f4244296847bd30ddae4",
+      "afterLfSha256": "432c4998b7e0a56fcc5d8a9ac60af34016a808166ba4f4244296847bd30ddae4"
+    },
+    "tests/test_a2a_interrupt_batch_e2e.py": {
+      "beforeLfSha256": "728024fb412776f2435c0196d90595407e8d9a4dc2bfdda2af2c000b45db6f8f",
+      "afterLfSha256": "728024fb412776f2435c0196d90595407e8d9a4dc2bfdda2af2c000b45db6f8f"
+    },
+    "tests/test_a2a_message_size_precheck.py": {
+      "beforeLfSha256": "01d61726183bab2322e8877b8517767b0d5e893c00aede24db69f583b8fa9606",
+      "afterLfSha256": "01d61726183bab2322e8877b8517767b0d5e893c00aede24db69f583b8fa9606"
+    },
+    "tests/test_a2a_northbound_wire_contract.py": {
+      "beforeLfSha256": "247d1701c17bc3c885e63526093fdb2bd7a32c742603c30dc4ffa8a3c9f19595",
+      "afterLfSha256": "247d1701c17bc3c885e63526093fdb2bd7a32c742603c30dc4ffa8a3c9f19595"
+    },
+    "tests/test_a2a_outbound_roundtrip.py": {
+      "beforeLfSha256": "e18ef1e70f9a6a7acc6722f3b7666cda3fd40496de1873944d56cc8b0c749cda",
+      "afterLfSha256": "e18ef1e70f9a6a7acc6722f3b7666cda3fd40496de1873944d56cc8b0c749cda"
+    },
+    "tests/test_a2a_part_inbound.py": {
+      "beforeLfSha256": "98913567548554010019f2d3233e018b45a0fbfc67b3087db49dd90cccb50815",
+      "afterLfSha256": "98913567548554010019f2d3233e018b45a0fbfc67b3087db49dd90cccb50815"
+    },
+    "tests/test_a2a_part_passthrough.py": {
+      "beforeLfSha256": "042b171b506a450d120a9a813987e266c89122e52951dde93b6bcccb334d7e1f",
+      "afterLfSha256": "042b171b506a450d120a9a813987e266c89122e52951dde93b6bcccb334d7e1f"
+    },
+    "tests/test_a2a_part_rules.py": {
+      "beforeLfSha256": "302679ede4e0e5388c6cb85af286bb1fce08959bd124c51ddce6eb4c6957ca20",
+      "afterLfSha256": "302679ede4e0e5388c6cb85af286bb1fce08959bd124c51ddce6eb4c6957ca20"
+    },
+    "tests/test_a2a_part_text_compat.py": {
+      "beforeLfSha256": "49b02765e516acc1c344872a64aed7d8698893ce8baf23868fcc585e09b58bc3",
+      "afterLfSha256": "49b02765e516acc1c344872a64aed7d8698893ce8baf23868fcc585e09b58bc3"
+    },
+    "tests/test_a2a_protocol_adapter.py": {
+      "beforeLfSha256": "c6aa44eaea08609fc88decb0181d46e188aecb8fad7794e04d87e6f83abaefb5",
+      "afterLfSha256": "c6aa44eaea08609fc88decb0181d46e188aecb8fad7794e04d87e6f83abaefb5"
+    },
+    "tests/test_a2a_resume_real_link.py": {
+      "beforeLfSha256": "bbc18ff7a7af5057f8e9e92ac8b81b401b3bf3835cfdf3565521dcb9265cb638",
+      "afterLfSha256": "bbc18ff7a7af5057f8e9e92ac8b81b401b3bf3835cfdf3565521dcb9265cb638"
+    },
+    "tests/test_a2a_single_interaction_wait.py": {
+      "beforeLfSha256": "ba44d6ab9ff178e01607e2761f7e8db4dcd4cc02b0075975b22818540bc3e9ec",
+      "afterLfSha256": "ba44d6ab9ff178e01607e2761f7e8db4dcd4cc02b0075975b22818540bc3e9ec"
+    },
+    "tests/test_a2a_status_message_required_fields.py": {
+      "beforeLfSha256": "d872e880daa67c457032637d2c8533dc91fe59e9181472553bd6fe31a1b7bffa",
+      "afterLfSha256": "d872e880daa67c457032637d2c8533dc91fe59e9181472553bd6fe31a1b7bffa"
+    },
+    "tests/test_a2a_task_store.py": {
+      "beforeLfSha256": "02c77b6fd5ffa53c8b65e630db59583e70beead96abb15ba014af09761b355c6",
+      "afterLfSha256": "02c77b6fd5ffa53c8b65e630db59583e70beead96abb15ba014af09761b355c6"
+    },
+    "tests/test_a2a_webhook.py": {
+      "beforeLfSha256": "1527675292b7243f1c930eb40bad921c415232b79e18c228d9833e593e6232e4",
+      "afterLfSha256": "1527675292b7243f1c930eb40bad921c415232b79e18c228d9833e593e6232e4"
+    },
+    "tests/test_a2a_wire_facts.py": {
+      "beforeLfSha256": "b9f106ffe5b075059318fbeeeeea3a758f58057ef7fe50cad5fbba8071364885",
+      "afterLfSha256": "b9f106ffe5b075059318fbeeeeea3a758f58057ef7fe50cad5fbba8071364885"
+    },
+    "tests/test_active_stream_registry.py": {
+      "beforeLfSha256": "d9a05440b883a84230ef3cda405c7e883a0d18f3268f99265fb1cca46e8c672b",
+      "afterLfSha256": "d9a05440b883a84230ef3cda405c7e883a0d18f3268f99265fb1cca46e8c672b"
+    },
+    "tests/test_active_task_query.py": {
+      "beforeLfSha256": "29d9eefa3d033b6bb9e6262a1e230200d58c7251fc5ae267e8aa672feb6f261b",
+      "afterLfSha256": "29d9eefa3d033b6bb9e6262a1e230200d58c7251fc5ae267e8aa672feb6f261b"
+    },
+    "tests/test_adapter_application_edge_typing.py": {
+      "beforeLfSha256": "50561f3214065e158b370c79b62f54904c36f177c50bfec8ecfb514fdf93018e",
+      "afterLfSha256": "50561f3214065e158b370c79b62f54904c36f177c50bfec8ecfb514fdf93018e"
+    },
+    "tests/test_admission_x_part_guard.py": {
+      "beforeLfSha256": "70196b1782fcb7f8cb8ece219d50ad7e3c658e80e64f2952eb7fca63f245a1de",
+      "afterLfSha256": "70196b1782fcb7f8cb8ece219d50ad7e3c658e80e64f2952eb7fca63f245a1de"
+    },
+    "tests/test_agent_card_endpoint_url.py": {
+      "beforeLfSha256": "ea45c0a11fce3b77532aa552824eb2d5e0cc6c6870b69e711a979d18aef151c5",
+      "afterLfSha256": "ea45c0a11fce3b77532aa552824eb2d5e0cc6c6870b69e711a979d18aef151c5"
+    },
+    "tests/test_agent_event.py": {
+      "beforeLfSha256": "13490de7c45378d8109c135323e1e4b21923687d997209e3f04ed6fa745e57c4",
+      "afterLfSha256": "13490de7c45378d8109c135323e1e4b21923687d997209e3f04ed6fa745e57c4"
+    },
+    "tests/test_agent_event_private_rest_exit.py": {
+      "beforeLfSha256": "ba6a108d989dcd855a2e1d064eb72c25657f29e5cacbdb1e882f36f9f65fc0ef",
+      "afterLfSha256": "ba6a108d989dcd855a2e1d064eb72c25657f29e5cacbdb1e882f36f9f65fc0ef"
+    },
+    "tests/test_agent_event_rail.py": {
+      "beforeLfSha256": "b0a3263bd6867acdda9e2b16c091e8d59b6cd131bee6c45ed559f435525378b1",
+      "afterLfSha256": "b0a3263bd6867acdda9e2b16c091e8d59b6cd131bee6c45ed559f435525378b1"
+    },
+    "tests/test_agent_event_wire.py": {
+      "beforeLfSha256": "338bc858a7e9e24c40a09ffe104cc06f60ca8ad53a59aef80c52372a73352fed",
+      "afterLfSha256": "338bc858a7e9e24c40a09ffe104cc06f60ca8ad53a59aef80c52372a73352fed"
+    },
+    "tests/test_agent_event_wiring.py": {
+      "beforeLfSha256": "154c416dcba85bfe7602288d27494ceea1f28f6074da8d273b046933b94fce90",
+      "afterLfSha256": "154c416dcba85bfe7602288d27494ceea1f28f6074da8d273b046933b94fce90"
+    },
+    "tests/test_agent_handler_spi.py": {
+      "beforeLfSha256": "45aa494a2380bd5b07043919741359b343ad9cb281bbeffb2f537e8029c98021",
+      "afterLfSha256": "45aa494a2380bd5b07043919741359b343ad9cb281bbeffb2f537e8029c98021"
+    },
+    "tests/test_agentcore_cancel_not_failure.py": {
+      "beforeLfSha256": "d80894cf47fcab3e3d4cab044243b57484936fd015b32c161992e59d5d7a2471",
+      "afterLfSha256": "d80894cf47fcab3e3d4cab044243b57484936fd015b32c161992e59d5d7a2471"
+    },
+    "tests/test_agentcore_context_cleanup.py": {
+      "beforeLfSha256": "5bfa54580390cdd85397be07209efb0542ab4ed0090b2fa19366c2e13a143e8b",
+      "afterLfSha256": "5bfa54580390cdd85397be07209efb0542ab4ed0090b2fa19366c2e13a143e8b"
+    },
+    "tests/test_agentcore_handler.py": {
+      "beforeLfSha256": "e8d4f99a328317a6a15cf0f0ec8777fb8c62bde7456f1b198c458cd0e8316ffe",
+      "afterLfSha256": "e8d4f99a328317a6a15cf0f0ec8777fb8c62bde7456f1b198c458cd0e8316ffe"
+    },
+    "tests/test_agentcore_resume.py": {
+      "beforeLfSha256": "db1a96528d85128ee4e118b6720786261eec00688944ebd145174412f26c1a5a",
+      "afterLfSha256": "db1a96528d85128ee4e118b6720786261eec00688944ebd145174412f26c1a5a"
+    },
+    "tests/test_agentcore_skill_install.py": {
+      "beforeLfSha256": "885009c38cab2227c8a590d099998c641b1a9e884feed08e0645bf906ca0cc96",
+      "afterLfSha256": "885009c38cab2227c8a590d099998c641b1a9e884feed08e0645bf906ca0cc96"
+    },
+    "tests/test_agentscope_adapter.py": {
+      "beforeLfSha256": "cfa0e9c1aa55495d79b02397db64b6d68b84269dc206e16e8d19a3f3b91563c7",
+      "afterLfSha256": "cfa0e9c1aa55495d79b02397db64b6d68b84269dc206e16e8d19a3f3b91563c7"
+    },
+    "tests/test_async_accept_mode.py": {
+      "beforeLfSha256": "9c2eb7eb250f3c891938ae92427945665812a38523955fcf1381ada33468a7b9",
+      "afterLfSha256": "9c2eb7eb250f3c891938ae92427945665812a38523955fcf1381ada33468a7b9"
+    },
+    "tests/test_audit_fixes.py": {
+      "beforeLfSha256": "845311e990769f215902efce839463d59c7ee557c6a8e7c25f439409f1c7a59e",
+      "afterLfSha256": "845311e990769f215902efce839463d59c7ee557c6a8e7c25f439409f1c7a59e"
+    },
+    "tests/test_batch_context_reset.py": {
+      "beforeLfSha256": "428b63cfff42453fef8f1162dc658584f2cb6a9ca2f5fc52e87fe9c5333d7547",
+      "afterLfSha256": "428b63cfff42453fef8f1162dc658584f2cb6a9ca2f5fc52e87fe9c5333d7547"
+    },
+    "tests/test_batch_cross_round_snapshot.py": {
+      "beforeLfSha256": "2b22860d6896890af5731a9847b1317a3f49f8f91d4b3495d461a5ec730f3edc",
+      "afterLfSha256": "2b22860d6896890af5731a9847b1317a3f49f8f91d4b3495d461a5ec730f3edc"
+    },
+    "tests/test_batch_member_entry.py": {
+      "beforeLfSha256": "840a816cd7903898a5b6de46b995892f1d1ab42fb1607c22e69942b1cbfc77f2",
+      "afterLfSha256": "840a816cd7903898a5b6de46b995892f1d1ab42fb1607c22e69942b1cbfc77f2"
+    },
+    "tests/test_batch_request_snapshot_unstorable_part_values.py": {
+      "beforeLfSha256": "2b8287088dd810901fe67223130325ea55ebadac42c5f4c739bc65bded9b8e23",
+      "afterLfSha256": "2b8287088dd810901fe67223130325ea55ebadac42c5f4c739bc65bded9b8e23"
+    },
+    "tests/test_batch_snapshot_concurrency.py": {
+      "beforeLfSha256": "cdf07037e71f90f0eac079d0159e42d3a234e3b1b2eb13bc4664817edcefba55",
+      "afterLfSha256": "cdf07037e71f90f0eac079d0159e42d3a234e3b1b2eb13bc4664817edcefba55"
+    },
+    "tests/test_batch_snapshot_write_failure.py": {
+      "beforeLfSha256": "108a34cc2dcf3071bb690e946467a9f2c68b7526c777598a28d019d06784ebd9",
+      "afterLfSha256": "108a34cc2dcf3071bb690e946467a9f2c68b7526c777598a28d019d06784ebd9"
+    },
+    "tests/test_blank_text_follows_java_isblank.py": {
+      "beforeLfSha256": "dc47b41f9588e7e871d24218c55be7dd913752b336c66cb5e842c5661d4b43c3",
+      "afterLfSha256": "dc47b41f9588e7e871d24218c55be7dd913752b336c66cb5e842c5661d4b43c3"
+    },
+    "tests/test_blocking_aggregation_unified.py": {
+      "beforeLfSha256": "45cde33e113d8c3e8a707ef5f59d9781a31e82383b77f78a9d60f0b057841edd",
+      "afterLfSha256": "45cde33e113d8c3e8a707ef5f59d9781a31e82383b77f78a9d60f0b057841edd"
+    },
+    "tests/test_bootstrap_real_workflow_e2e.py": {
+      "beforeLfSha256": "18723faad2d626b1c6b0b09cbfb02b8801c4660a4a3374df4f0e3ff6673cf4f4",
+      "afterLfSha256": "18723faad2d626b1c6b0b09cbfb02b8801c4660a4a3374df4f0e3ff6673cf4f4"
+    },
+    "tests/test_bus_a2a_bridge.py": {
+      "beforeLfSha256": "87ee2cadc59ae03b2151f873d16df973edc3ddfd501a3a4784968d92b9b71d9d",
+      "afterLfSha256": "87ee2cadc59ae03b2151f873d16df973edc3ddfd501a3a4784968d92b9b71d9d"
+    },
+    "tests/test_bus_ack_boundary.py": {
+      "beforeLfSha256": "05dbc7e4889e7fa5f6f1b6bf127d55e25bc64a548a0ecacc921b92f8d3925ed6",
+      "afterLfSha256": "05dbc7e4889e7fa5f6f1b6bf127d55e25bc64a548a0ecacc921b92f8d3925ed6"
+    },
+    "tests/test_bus_adapters.py": {
+      "beforeLfSha256": "0efe6d0e064e065e7bf62b84d51faba0b805449d8d455d6acb5e02c1d524117d",
+      "afterLfSha256": "0efe6d0e064e065e7bf62b84d51faba0b805449d8d455d6acb5e02c1d524117d"
+    },
+    "tests/test_bus_answers_after_terminal.py": {
+      "beforeLfSha256": "714bf8ff4503f2600ffc93a7a032327abbc11014dbb42a95b7b249705ed4181c",
+      "afterLfSha256": "714bf8ff4503f2600ffc93a7a032327abbc11014dbb42a95b7b249705ed4181c"
+    },
+    "tests/test_bus_bridge_request_fidelity.py": {
+      "beforeLfSha256": "dab4783e427af41ea1754c36fabf6e8707cd12642b6de42f2b9360ced4152634",
+      "afterLfSha256": "dab4783e427af41ea1754c36fabf6e8707cd12642b6de42f2b9360ced4152634"
+    },
+    "tests/test_bus_consume_robustness.py": {
+      "beforeLfSha256": "3dffd06b52c16216661b1469c1453c3a9d337f6f05005dc58e8df8c1b203e6a7",
+      "afterLfSha256": "3dffd06b52c16216661b1469c1453c3a9d337f6f05005dc58e8df8c1b203e6a7"
+    },
+    "tests/test_bus_consume_use_case.py": {
+      "beforeLfSha256": "982d2c120f3f0ffb59867dfdc434e54aab21963f4b55376487c6d1f07c194bed",
+      "afterLfSha256": "982d2c120f3f0ffb59867dfdc434e54aab21963f4b55376487c6d1f07c194bed"
+    },
+    "tests/test_bus_domain.py": {
+      "beforeLfSha256": "24073da29aac829823fbda229cd3bf4435b3697c495c3641ed2cf40f528f4de8",
+      "afterLfSha256": "24073da29aac829823fbda229cd3bf4435b3697c495c3641ed2cf40f528f4de8"
+    },
+    "tests/test_bus_java17_numbers.py": {
+      "beforeLfSha256": "8d99bee4576278c0f7c16ac58707ae4682329978987939903a83c8b07e854691",
+      "afterLfSha256": "8d99bee4576278c0f7c16ac58707ae4682329978987939903a83c8b07e854691"
+    },
+    "tests/test_bus_key_segment_safety.py": {
+      "beforeLfSha256": "965554bb663129ae2d9c6c8c8cdbd9f0cccea6720f24bfdac43987b66143e6e2",
+      "afterLfSha256": "965554bb663129ae2d9c6c8c8cdbd9f0cccea6720f24bfdac43987b66143e6e2"
+    },
+    "tests/test_bus_mirror_recovery.py": {
+      "beforeLfSha256": "c9909eb35cc006582277032679a135a571ae3d0cf5072f7011f83533934aedd3",
+      "afterLfSha256": "c9909eb35cc006582277032679a135a571ae3d0cf5072f7011f83533934aedd3"
+    },
+    "tests/test_bus_redis_admission.py": {
+      "beforeLfSha256": "b26e78b48453112787bdcb69389e6de36094529d68e2417b31e0ea926fbeae27",
+      "afterLfSha256": "b26e78b48453112787bdcb69389e6de36094529d68e2417b31e0ea926fbeae27"
+    },
+    "tests/test_bus_relay_java_mark_retry.py": {
+      "beforeLfSha256": "fe857db25d7e4833bec8e382dee0a0b050d6e3ad7c69a8f7dcdfde1fd436888a",
+      "afterLfSha256": "fe857db25d7e4833bec8e382dee0a0b050d6e3ad7c69a8f7dcdfde1fd436888a"
+    },
+    "tests/test_bus_sovereignty_boundary.py": {
+      "beforeLfSha256": "744335caa0612510757cab814a06812fdeb1c90aab2fe5c9b00d0cc53e22c1c5",
+      "afterLfSha256": "744335caa0612510757cab814a06812fdeb1c90aab2fe5c9b00d0cc53e22c1c5"
+    },
+    "tests/test_bus_stream_reference_gate.py": {
+      "beforeLfSha256": "cbcc835c47470b4c0cde95ca5ca85631bc0097a86534674c4c0f68f3a0936e8c",
+      "afterLfSha256": "cbcc835c47470b4c0cde95ca5ca85631bc0097a86534674c4c0f68f3a0936e8c"
+    },
+    "tests/test_bus_task_projector.py": {
+      "beforeLfSha256": "01bdca38a4a26bb978c7f5c5e325c8689a988afc3a4db6e37964f411a8261fe6",
+      "afterLfSha256": "01bdca38a4a26bb978c7f5c5e325c8689a988afc3a4db6e37964f411a8261fe6"
+    },
+    "tests/test_bus_terminal_facts_serialization.py": {
+      "beforeLfSha256": "8d2f63bbfdecca4db74fa3353a027b49979f1bff842da3fbc35aa2c647c0ae2c",
+      "afterLfSha256": "8d2f63bbfdecca4db74fa3353a027b49979f1bff842da3fbc35aa2c647c0ae2c"
+    },
+    "tests/test_bus_wiring.py": {
+      "beforeLfSha256": "e8a7c0e359f86e126dbf1aedf071d6355468058b565ea1c4d9012398951c8b04",
+      "afterLfSha256": "e8a7c0e359f86e126dbf1aedf071d6355468058b565ea1c4d9012398951c8b04"
+    },
+    "tests/test_cache_cluster.py": {
+      "beforeLfSha256": "c442d4a6c59ebbee317691aa08b77a90927ab4ce365c82cf36cc781dea5ceaea",
+      "afterLfSha256": "c442d4a6c59ebbee317691aa08b77a90927ab4ce365c82cf36cc781dea5ceaea"
+    },
+    "tests/test_cache_customer.py": {
+      "beforeLfSha256": "8c20dc2fdaa4d3a7fd01f88c0ce22fbff8c385ce157da2f0022f3c1f5758f811",
+      "afterLfSha256": "8c20dc2fdaa4d3a7fd01f88c0ce22fbff8c385ce157da2f0022f3c1f5758f811"
+    },
+    "tests/test_cache_store.py": {
+      "beforeLfSha256": "8ee6d236dd3bb8f3348a26eb9751eb36266ac8ec2fdafb5e8aec9677a3816645",
+      "afterLfSha256": "8ee6d236dd3bb8f3348a26eb9751eb36266ac8ec2fdafb5e8aec9677a3816645"
+    },
+    "tests/test_cache_wiring.py": {
+      "beforeLfSha256": "1d56a194e77a03da7041e645a080852f19831d340aeafac4ee8dcfcab479fe22",
+      "afterLfSha256": "1d56a194e77a03da7041e645a080852f19831d340aeafac4ee8dcfcab479fe22"
+    },
+    "tests/test_call_depth_limit_reaches_the_executor.py": {
+      "beforeLfSha256": "1c3ee019bbf1dba44eb219b444a48cabbecc74d5b18adcbfafac07a0b1453b14",
+      "afterLfSha256": "1c3ee019bbf1dba44eb219b444a48cabbecc74d5b18adcbfafac07a0b1453b14"
+    },
+    "tests/test_call_depth_propagation.py": {
+      "beforeLfSha256": "a69d9898053087f5e6e80086f4b66fa1c850ed14edcaff2ffc77b51c4e3caeb8",
+      "afterLfSha256": "a69d9898053087f5e6e80086f4b66fa1c850ed14edcaff2ffc77b51c4e3caeb8"
+    },
+    "tests/test_callback_claim.py": {
+      "beforeLfSha256": "690dadf97a19402a35b690e907e56bec288e40ba127941d8f55e9f35c808a023",
+      "afterLfSha256": "690dadf97a19402a35b690e907e56bec288e40ba127941d8f55e9f35c808a023"
+    },
+    "tests/test_callback_outcome_reaches_backfill.py": {
+      "beforeLfSha256": "7397cd5fe5d707fd39abec18b773bb6a2cee9c1b27b563457c901c9134b84d43",
+      "afterLfSha256": "7397cd5fe5d707fd39abec18b773bb6a2cee9c1b27b563457c901c9134b84d43"
+    },
+    "tests/test_cancel_races_with_interrupt_anchor.py": {
+      "beforeLfSha256": "131a0053a4bd258ee17ace0d9ed3876b753d61e55febe58cc8a96c617c193eb3",
+      "afterLfSha256": "131a0053a4bd258ee17ace0d9ed3876b753d61e55febe58cc8a96c617c193eb3"
+    },
+    "tests/test_cancellation_contract_scope.py": {
+      "beforeLfSha256": "d9a64f4c37c6098680e2552a9ef706dcad3411dbd01173c03a2df552433b1232",
+      "afterLfSha256": "d9a64f4c37c6098680e2552a9ef706dcad3411dbd01173c03a2df552433b1232"
+    },
+    "tests/test_capability_by_contract.py": {
+      "beforeLfSha256": "9496af863259b3c9db4163252d7b751741f9ab82031f7face94e19caaec6bd8e",
+      "afterLfSha256": "9496af863259b3c9db4163252d7b751741f9ab82031f7face94e19caaec6bd8e"
+    },
+    "tests/test_card_resolver_port_binding.py": {
+      "beforeLfSha256": "8a7a8389640eb2870618f9a3421a26c4062741a6794532da5a318288492914cc",
+      "afterLfSha256": "8a7a8389640eb2870618f9a3421a26c4062741a6794532da5a318288492914cc"
+    },
+    "tests/test_clear_session.py": {
+      "beforeLfSha256": "0780baeb27edb2384f9a5837dce8112794328f34a6927b354eda51b0d8b495c0",
+      "afterLfSha256": "0780baeb27edb2384f9a5837dce8112794328f34a6927b354eda51b0d8b495c0"
+    },
+    "tests/test_client_disconnect_settlement.py": {
+      "beforeLfSha256": "bddece764dfe0c4e1ec7b38c03e677e7f03a5bc24b2c009b85bac840753a8f43",
+      "afterLfSha256": "bddece764dfe0c4e1ec7b38c03e677e7f03a5bc24b2c009b85bac840753a8f43"
+    },
+    "tests/test_client_tool.py": {
+      "beforeLfSha256": "a0819389d5eb7fa9361283abe6561c566e20ce061f4f5a58a5980d04f15cdeac",
+      "afterLfSha256": "a0819389d5eb7fa9361283abe6561c566e20ce061f4f5a58a5980d04f15cdeac"
+    },
+    "tests/test_client_tool_binding.py": {
+      "beforeLfSha256": "2f0240c9ce7da536edde2be7fde79cb1c5ab42b901224051235a8b9d4472a5b5",
+      "afterLfSha256": "2f0240c9ce7da536edde2be7fde79cb1c5ab42b901224051235a8b9d4472a5b5"
+    },
+    "tests/test_client_tool_concurrency.py": {
+      "beforeLfSha256": "1e3d59fcdacfeea3ca0eb68e04aac6474119201a42b3241e4d851065f31f3ac6",
+      "afterLfSha256": "1e3d59fcdacfeea3ca0eb68e04aac6474119201a42b3241e4d851065f31f3ac6"
+    },
+    "tests/test_client_tool_interception.py": {
+      "beforeLfSha256": "1c016cfbf9260d278ae6373799601c7eec0acc8c01839f5c4c835653e4e65b3d",
+      "afterLfSha256": "1c016cfbf9260d278ae6373799601c7eec0acc8c01839f5c4c835653e4e65b3d"
+    },
+    "tests/test_client_tool_layering.py": {
+      "beforeLfSha256": "b410ad01c0a34dfab6f22ba8749bcbf7db5fe18bc6d0446745314bc723608834",
+      "afterLfSha256": "b410ad01c0a34dfab6f22ba8749bcbf7db5fe18bc6d0446745314bc723608834"
+    },
+    "tests/test_client_tool_multi_pending_e2e.py": {
+      "beforeLfSha256": "17f84aa9167fa6ad7d8dc6daebbbecd8f8699a4c7b9ae40606ce3cad389e8d47",
+      "afterLfSha256": "17f84aa9167fa6ad7d8dc6daebbbecd8f8699a4c7b9ae40606ce3cad389e8d47"
+    },
+    "tests/test_client_tool_pending_guards.py": {
+      "beforeLfSha256": "2b5fb7e41876420637c274f76f54b14fbcdea82f7f39e570268164ba57c0853b",
+      "afterLfSha256": "2b5fb7e41876420637c274f76f54b14fbcdea82f7f39e570268164ba57c0853b"
+    },
+    "tests/test_client_tool_rail.py": {
+      "beforeLfSha256": "43148f9011994d5903235c0ee1629682233d29e2e836a5c4b55806ea4185853a",
+      "afterLfSha256": "43148f9011994d5903235c0ee1629682233d29e2e836a5c4b55806ea4185853a"
+    },
+    "tests/test_client_tool_rail_end_to_end.py": {
+      "beforeLfSha256": "002fe62e04a6477d0ee97239b1bd16cd5ba0b738bfc6097d9dc8d8288748f2ff",
+      "afterLfSha256": "002fe62e04a6477d0ee97239b1bd16cd5ba0b738bfc6097d9dc8d8288748f2ff"
+    },
+    "tests/test_client_tool_resume_skips_remote_batch.py": {
+      "beforeLfSha256": "fc7bcd4204c05891bb0a3dcdaa536c8aa49ab3b9856221543bb1bc2105871c24",
+      "afterLfSha256": "fc7bcd4204c05891bb0a3dcdaa536c8aa49ab3b9856221543bb1bc2105871c24"
+    },
+    "tests/test_client_tool_server_conflict.py": {
+      "beforeLfSha256": "bd189b0bbb39435d1c7907b284bf870a00f443da28f460329d4c95fa147ff675",
+      "afterLfSha256": "bd189b0bbb39435d1c7907b284bf870a00f443da28f460329d4c95fa147ff675"
+    },
+    "tests/test_client_tool_suspend_resume.py": {
+      "beforeLfSha256": "4c1cc04c16414ba845b8e929c51fc19c80d3e011a68c162d73df47c30c2bb504",
+      "afterLfSha256": "4c1cc04c16414ba845b8e929c51fc19c80d3e011a68c162d73df47c30c2bb504"
+    },
+    "tests/test_client_tool_view.py": {
+      "beforeLfSha256": "3e713e7bf84fb3538c77a40a37a79ccd0864cb87b39b08c82e46f27a783e4224",
+      "afterLfSha256": "3e713e7bf84fb3538c77a40a37a79ccd0864cb87b39b08c82e46f27a783e4224"
+    },
+    "tests/test_client_tool_view_error_mapping.py": {
+      "beforeLfSha256": "5b61239c2b16f57856a18cf7d205d6c6ce72449b3b56b8575e66f15a469f4572",
+      "afterLfSha256": "5b61239c2b16f57856a18cf7d205d6c6ce72449b3b56b8575e66f15a469f4572"
+    },
+    "tests/test_client_tool_view_wiring.py": {
+      "beforeLfSha256": "336b63899b007d4efdd666e9aa5d1d4cc4085d18ce75a9ac486802d34dac5dd5",
+      "afterLfSha256": "336b63899b007d4efdd666e9aa5d1d4cc4085d18ce75a9ac486802d34dac5dd5"
+    },
+    "tests/test_client_tool_wire_contract.py": {
+      "beforeLfSha256": "f13f963072221b922993e3a758b38fa117f6aff0c15233b85416318ce7f1ea75",
+      "afterLfSha256": "f13f963072221b922993e3a758b38fa117f6aff0c15233b85416318ce7f1ea75"
+    },
+    "tests/test_config_env_prefix.py": {
+      "beforeLfSha256": "10cb0f30af9409f75f0da864e91d2ba4ab63473b7f15c2106c3daedc483b889b",
+      "afterLfSha256": "10cb0f30af9409f75f0da864e91d2ba4ab63473b7f15c2106c3daedc483b889b"
+    },
+    "tests/test_config_loader.py": {
+      "beforeLfSha256": "f8564942f02780d6d1ecd6affb2d9815ab33f6b8b140a2ccc4a1c2acca825dca",
+      "afterLfSha256": "f8564942f02780d6d1ecd6affb2d9815ab33f6b8b140a2ccc4a1c2acca825dca"
+    },
+    "tests/test_config_mapping_binding.py": {
+      "beforeLfSha256": "6fa405487f1902173c7287d913fb0ddd64ab5e881d409ed3499b574926e23487",
+      "afterLfSha256": "6fa405487f1902173c7287d913fb0ddd64ab5e881d409ed3499b574926e23487"
+    },
+    "tests/test_config_reaches_the_wiring.py": {
+      "beforeLfSha256": "07ee09899112154ea658e78e824408a168bdeb8132b78d347b3194a595122622",
+      "afterLfSha256": "07ee09899112154ea658e78e824408a168bdeb8132b78d347b3194a595122622"
+    },
+    "tests/test_config_secret_null_binding.py": {
+      "beforeLfSha256": "a3bd6a955f180e9ab9989ecfcf8ff3361c788698e17fe756fcbea30c3555899b",
+      "afterLfSha256": "a3bd6a955f180e9ab9989ecfcf8ff3361c788698e17fe756fcbea30c3555899b"
+    },
+    "tests/test_config_yaml_support.py": {
+      "beforeLfSha256": "25dbd6780487813ad52c8bd1a7b32ed0f3a4cb7f413a55cb0c36b5205884303f",
+      "afterLfSha256": "25dbd6780487813ad52c8bd1a7b32ed0f3a4cb7f413a55cb0c36b5205884303f"
+    },
+    "tests/test_connection_pool_behavior.py": {
+      "beforeLfSha256": "0d998afec09a1d07f3b1510efdfd16395fe7f47168c5b497e44df3f9a1f381f4",
+      "afterLfSha256": "0d998afec09a1d07f3b1510efdfd16395fe7f47168c5b497e44df3f9a1f381f4"
+    },
+    "tests/test_connection_release.py": {
+      "beforeLfSha256": "3f905ee89312c46cbc998a21d62f2cc840fe960f839eb248f22d7420cb506842",
+      "afterLfSha256": "3f905ee89312c46cbc998a21d62f2cc840fe960f839eb248f22d7420cb506842"
+    },
+    "tests/test_consume_window_on_silent_stream.py": {
+      "beforeLfSha256": "8be5fe803d83787b813c4ae46662f8f31cdf03407a99bc5f4cc5ab8d2f5fe779",
+      "afterLfSha256": "8be5fe803d83787b813c4ae46662f8f31cdf03407a99bc5f4cc5ab8d2f5fe779"
+    },
+    "tests/test_context_index.py": {
+      "beforeLfSha256": "35358b8ac8ccadf165d8ad78a5fe8bf72f95f784012eefc0cbb43b690be7862f",
+      "afterLfSha256": "35358b8ac8ccadf165d8ad78a5fe8bf72f95f784012eefc0cbb43b690be7862f"
+    },
+    "tests/test_contract_check_strength.py": {
+      "beforeLfSha256": "97adb0e9d3617a2775d9faa65299d9b9bc2da78d06c0cf745163dfcfa08bc4d3",
+      "afterLfSha256": "97adb0e9d3617a2775d9faa65299d9b9bc2da78d06c0cf745163dfcfa08bc4d3"
+    },
+    "tests/test_contract_shape_locked.py": {
+      "beforeLfSha256": "c30270ee6301c0f99e4098153a0357e51bcbc3b826bb011b7549acc53c548d3d",
+      "afterLfSha256": "c30270ee6301c0f99e4098153a0357e51bcbc3b826bb011b7549acc53c548d3d"
+    },
+    "tests/test_cooperative_cancel_reaches_the_wire.py": {
+      "beforeLfSha256": "fcd89ce6dd505e1e8ccc01c6fceb2d822334f321d46579d395361e4808c1168f",
+      "afterLfSha256": "fcd89ce6dd505e1e8ccc01c6fceb2d822334f321d46579d395361e4808c1168f"
+    },
+    "tests/test_coverage_gaps.py": {
+      "beforeLfSha256": "375b5fcb89f769177cf7d60a27abec4d0996523f218f4ca7f9ce7da125c25c17",
+      "afterLfSha256": "375b5fcb89f769177cf7d60a27abec4d0996523f218f4ca7f9ce7da125c25c17"
+    },
+    "tests/test_degraded_start_readiness.py": {
+      "beforeLfSha256": "85080faa572c759313d54c3da5e5c1a7d22d75327f598d20185d9169bb18f17e",
+      "afterLfSha256": "85080faa572c759313d54c3da5e5c1a7d22d75327f598d20185d9169bb18f17e"
+    },
+    "tests/test_delegation_payload_raw_byte_size.py": {
+      "beforeLfSha256": "e188ae789340e150780abda0908a5c265dd4c507ca541d2a19b865765ee6e29f",
+      "afterLfSha256": "e188ae789340e150780abda0908a5c265dd4c507ca541d2a19b865765ee6e29f"
+    },
+    "tests/test_delete_if_equals_against_real_store.py": {
+      "beforeLfSha256": "1fec7da83a29c98dfc29ae48eb487576083879faca2882e0e0c131aacb4fbefa",
+      "afterLfSha256": "1fec7da83a29c98dfc29ae48eb487576083879faca2882e0e0c131aacb4fbefa"
+    },
+    "tests/test_deploy_env_example.py": {
+      "beforeLfSha256": "d65f14c6d6f479668f87364f131f390e2fe9dac4342df5f6e6404f336c861c84",
+      "afterLfSha256": "d65f14c6d6f479668f87364f131f390e2fe9dac4342df5f6e6404f336c861c84"
+    },
+    "tests/test_deploy_env_example_vs_legacy.py": {
+      "beforeLfSha256": "2f55cca978c722e30fd2d6766c04ed2948b1019c6bbfb2e63f9efbf66fb043c6",
+      "afterLfSha256": "2f55cca978c722e30fd2d6766c04ed2948b1019c6bbfb2e63f9efbf66fb043c6"
+    },
+    "tests/test_differential_concurrency_limit.py": {
+      "beforeLfSha256": "d8d3efb4b904389aae5f21796708e0697fed88b0bb0126827519a1e5dc26d31a",
+      "afterLfSha256": "d8d3efb4b904389aae5f21796708e0697fed88b0bb0126827519a1e5dc26d31a"
+    },
+    "tests/test_differential_entrypoints.py": {
+      "beforeLfSha256": "25068532677c3477c8cf1249eba84e03bdb117ef9798868e35f7f6f714d1fc7d",
+      "afterLfSha256": "25068532677c3477c8cf1249eba84e03bdb117ef9798868e35f7f6f714d1fc7d"
+    },
+    "tests/test_differential_envelopes.py": {
+      "beforeLfSha256": "d441182b264a0af86aea19d291dc72199b2dd7a64750b9904e24b6c66aa9aed4",
+      "afterLfSha256": "d441182b264a0af86aea19d291dc72199b2dd7a64750b9904e24b6c66aa9aed4"
+    },
+    "tests/test_differential_event_types.py": {
+      "beforeLfSha256": "077408965e9b9109dcd4f1c5bc1fc38641f8d40bb8da4bfbef1eba26555b8110",
+      "afterLfSha256": "077408965e9b9109dcd4f1c5bc1fc38641f8d40bb8da4bfbef1eba26555b8110"
+    },
+    "tests/test_differential_frame_sequence.py": {
+      "beforeLfSha256": "962fd958e1efe67a5aebbbc565186eae7b43e5067dc5fc2a187c3958c1c91b7d",
+      "afterLfSha256": "962fd958e1efe67a5aebbbc565186eae7b43e5067dc5fc2a187c3958c1c91b7d"
+    },
+    "tests/test_differential_http_errors.py": {
+      "beforeLfSha256": "4bff290ae5eaa68e4fe1e6247d27e073535c21db53cb3ab379c345eab90dbcdb",
+      "afterLfSha256": "4bff290ae5eaa68e4fe1e6247d27e073535c21db53cb3ab379c345eab90dbcdb"
+    },
+    "tests/test_differential_http_roundtrip.py": {
+      "beforeLfSha256": "06c9befba72dea74ee1bb66491d3215ea416398753433bad916d601e95b31248",
+      "afterLfSha256": "06c9befba72dea74ee1bb66491d3215ea416398753433bad916d601e95b31248"
+    },
+    "tests/test_differential_member_results.py": {
+      "beforeLfSha256": "400316e7215fc5ffb862f591362b44fa4fc74d585ab508ee17615767c02b49f9",
+      "afterLfSha256": "400316e7215fc5ffb862f591362b44fa4fc74d585ab508ee17615767c02b49f9"
+    },
+    "tests/test_differential_southbound.py": {
+      "beforeLfSha256": "32e173cd0b962aab0509985881f5868257215b7f6532e4ace3b2a9661ffb5ebf",
+      "afterLfSha256": "32e173cd0b962aab0509985881f5868257215b7f6532e4ace3b2a9661ffb5ebf"
+    },
+    "tests/test_differential_sse_stream.py": {
+      "beforeLfSha256": "44acca6733cf587aa1eee22d8a9fab5ed32dc472359f36f058a841427257ade2",
+      "afterLfSha256": "44acca6733cf587aa1eee22d8a9fab5ed32dc472359f36f058a841427257ade2"
+    },
+    "tests/test_differential_stream_fallback.py": {
+      "beforeLfSha256": "c0155eea4c051367d3684edcee1bd123bfbace5e329679d7b6f8e85d4397bb6a",
+      "afterLfSha256": "c0155eea4c051367d3684edcee1bd123bfbace5e329679d7b6f8e85d4397bb6a"
+    },
+    "tests/test_differential_vs_oracle.py": {
+      "beforeLfSha256": "de027fdfae2a038f93506c2350f91594a815b0793a50de23e2a51a50e761a882",
+      "afterLfSha256": "de027fdfae2a038f93506c2350f91594a815b0793a50de23e2a51a50e761a882"
+    },
+    "tests/test_differential_workflow_stream.py": {
+      "beforeLfSha256": "475bb3ea4798cbebaac751da077e41d6883163619088bce8f895b9e56b7b53ec",
+      "afterLfSha256": "475bb3ea4798cbebaac751da077e41d6883163619088bce8f895b9e56b7b53ec"
+    },
+    "tests/test_domain_rules_are_wired.py": {
+      "beforeLfSha256": "fc133736cba929acb1862da6eb9c78537f47529026d1bfbdc72e4a15372808e1",
+      "afterLfSha256": "fc133736cba929acb1862da6eb9c78537f47529026d1bfbdc72e4a15372808e1"
+    },
+    "tests/test_entrypoint_execution_unification.py": {
+      "beforeLfSha256": "3b9010e0de75e9b1ed9dc3b60ef960c665a72a7744dbb3afc9f5c95c5ccbc168",
+      "afterLfSha256": "3b9010e0de75e9b1ed9dc3b60ef960c665a72a7744dbb3afc9f5c95c5ccbc168"
+    },
+    "tests/test_execution_context_identity.py": {
+      "beforeLfSha256": "41e172a3071e6405ad467262cf5ad745fc07aed7ac8addbc7f59ef164b029798",
+      "afterLfSha256": "41e172a3071e6405ad467262cf5ad745fc07aed7ac8addbc7f59ef164b029798"
+    },
+    "tests/test_expiry_is_mandatory_in_port.py": {
+      "beforeLfSha256": "1d22b55bb57804bbf71b20e3ba0dbd4efe9d1244f1b113bb2a64ad8aa6021eff",
+      "afterLfSha256": "1d22b55bb57804bbf71b20e3ba0dbd4efe9d1244f1b113bb2a64ad8aa6021eff"
+    },
+    "tests/test_extension_registry.py": {
+      "beforeLfSha256": "b179dc179a6e381de35bda6a2ad6632ce97afb9153f5f649e89bb64ac9fd6f81",
+      "afterLfSha256": "b179dc179a6e381de35bda6a2ad6632ce97afb9153f5f649e89bb64ac9fd6f81"
+    },
+    "tests/test_extension_wiring.py": {
+      "beforeLfSha256": "26a74331401ccfe1db10ec05265ad0bd96dc5ab80e5d70fc105bcad756efcba8",
+      "afterLfSha256": "26a74331401ccfe1db10ec05265ad0bd96dc5ab80e5d70fc105bcad756efcba8"
+    },
+    "tests/test_failure_cancels_the_remote.py": {
+      "beforeLfSha256": "3b127b99d96a1747fc6cb0db5b83fad42fede59024ddcb0fa7389b8fecc153f3",
+      "afterLfSha256": "3b127b99d96a1747fc6cb0db5b83fad42fede59024ddcb0fa7389b8fecc153f3"
+    },
+    "tests/test_first_delivery_transport_resend.py": {
+      "beforeLfSha256": "179665ae8157d572e14a6353d044678782e12700dcc0ff4ad72287abb14951bc",
+      "afterLfSha256": "179665ae8157d572e14a6353d044678782e12700dcc0ff4ad72287abb14951bc"
+    },
+    "tests/test_first_frame_interrupt_wire.py": {
+      "beforeLfSha256": "4b6d6bd6fe75e33302ae6d77984f81f80d250a2d3e0d338c72c7c3682b3b405b",
+      "afterLfSha256": "4b6d6bd6fe75e33302ae6d77984f81f80d250a2d3e0d338c72c7c3682b3b405b"
+    },
+    "tests/test_framework_structured_failure.py": {
+      "beforeLfSha256": "7114872ae43276f1325552dcc048a0a5ab0a065e43d4ebfc9c955b07df39d259",
+      "afterLfSha256": "7114872ae43276f1325552dcc048a0a5ab0a065e43d4ebfc9c955b07df39d259"
+    },
+    "tests/test_frozen_facts_conformance.py": {
+      "beforeLfSha256": "80001226322ac07a808290567ee66fbc8629fb7ec2356c92d4f16f049a54de03",
+      "afterLfSha256": "80001226322ac07a808290567ee66fbc8629fb7ec2356c92d4f16f049a54de03"
+    },
+    "tests/test_full_stack_http_e2e.py": {
+      "beforeLfSha256": "ba9ded2540f3137cb5f2b5d668f5b8e875fc9f3c1d0c52cc5a2a93b1a20a2b58",
+      "afterLfSha256": "ba9ded2540f3137cb5f2b5d668f5b8e875fc9f3c1d0c52cc5a2a93b1a20a2b58"
+    },
+    "tests/test_handler_protocol_conformance.py": {
+      "beforeLfSha256": "ee72a206a6d96a3873ffca699a99b0aea7858e06602baafd74089922a6bbd01d",
+      "afterLfSha256": "ee72a206a6d96a3873ffca699a99b0aea7858e06602baafd74089922a6bbd01d"
+    },
+    "tests/test_host_concurrency_wiring.py": {
+      "beforeLfSha256": "a46391ab4bf445c633fadc8db034412af9545851d042586c40f4f9814f04879e",
+      "afterLfSha256": "a46391ab4bf445c633fadc8db034412af9545851d042586c40f4f9814f04879e"
+    },
+    "tests/test_host_probe_endpoints.py": {
+      "beforeLfSha256": "0f371720b282824e9041a77c209e70b67e117b6e4a6d2ee430f75183fdc1c4ab",
+      "afterLfSha256": "0f371720b282824e9041a77c209e70b67e117b6e4a6d2ee430f75183fdc1c4ab"
+    },
+    "tests/test_host_readiness_exposure.py": {
+      "beforeLfSha256": "9ea4bb6d5f32bb31a23bb550f5379baa5d7fca1eee82a6dcda759fc52f4af4df",
+      "afterLfSha256": "9ea4bb6d5f32bb31a23bb550f5379baa5d7fca1eee82a6dcda759fc52f4af4df"
+    },
+    "tests/test_host_reads_runtime_config.py": {
+      "beforeLfSha256": "d0760a09bddb2da32a73511b82b66d5e91860519622ee6f6648e0a84f982734e",
+      "afterLfSha256": "d0760a09bddb2da32a73511b82b66d5e91860519622ee6f6648e0a84f982734e"
+    },
+    "tests/test_host_skill_hub_wiring.py": {
+      "beforeLfSha256": "32880f2a0b2c94a72b0265b5a473dc719f955f4c081db4b4b7619ab12512c4d7",
+      "afterLfSha256": "32880f2a0b2c94a72b0265b5a473dc719f955f4c081db4b4b7619ab12512c4d7"
+    },
+    "tests/test_hostagent_terminal_semantics.py": {
+      "beforeLfSha256": "56b581f96af568c54591e1f6082c84e47c06c6fc7848085c55dd4f9ee150fa39",
+      "afterLfSha256": "56b581f96af568c54591e1f6082c84e47c06c6fc7848085c55dd4f9ee150fa39"
+    },
+    "tests/test_idle_cancel_does_not_swallow_next_message.py": {
+      "beforeLfSha256": "49dbe4958cf90869ae6e9f65288a545a5c39dbbc1393130921867bd24a3e4715",
+      "afterLfSha256": "49dbe4958cf90869ae6e9f65288a545a5c39dbbc1393130921867bd24a3e4715"
+    },
+    "tests/test_inbound_metadata_boundary.py": {
+      "beforeLfSha256": "6b22dfc9ab1bca91b96f12771212f8ca7cee5027cfa78d1f72cab8a90c6e9ed5",
+      "afterLfSha256": "6b22dfc9ab1bca91b96f12771212f8ca7cee5027cfa78d1f72cab8a90c6e9ed5"
+    },
+    "tests/test_inbound_session_context_write.py": {
+      "beforeLfSha256": "099cfc692531245f55d56a48cceeca3511e721017e2499b70e89cabf4b4d58a1",
+      "afterLfSha256": "099cfc692531245f55d56a48cceeca3511e721017e2499b70e89cabf4b4d58a1"
+    },
+    "tests/test_internal_error_log_locatable.py": {
+      "beforeLfSha256": "1624db59f8d8e3700612f019129609911add3dc37cb07287ae90e3802dd27fc5",
+      "afterLfSha256": "1624db59f8d8e3700612f019129609911add3dc37cb07287ae90e3802dd27fc5"
+    },
+    "tests/test_interrupt_notification.py": {
+      "beforeLfSha256": "54461cf651d1feb3e65b10e2619ee89ce10e7ef77055f5f65baa12caa6068736",
+      "afterLfSha256": "54461cf651d1feb3e65b10e2619ee89ce10e7ef77055f5f65baa12caa6068736"
+    },
+    "tests/test_late_callback_java_guard.py": {
+      "beforeLfSha256": "0c0beba31aa9f7bc7181b5ac7135cc4311406d30079cc3b50293585c816b0061",
+      "afterLfSha256": "0c0beba31aa9f7bc7181b5ac7135cc4311406d30079cc3b50293585c816b0061"
+    },
+    "tests/test_legacy_data_store_factory_seam.py": {
+      "beforeLfSha256": "dc3d2590d4f118761a7c67ed0dccd9741b35a3b635a057146fb9eaaaabca97d7",
+      "afterLfSha256": "dc3d2590d4f118761a7c67ed0dccd9741b35a3b635a057146fb9eaaaabca97d7"
+    },
+    "tests/test_legacy_delegation_env_reaches_the_host.py": {
+      "beforeLfSha256": "823911232816c996707510a313475bf35c2a0486a86a485d94c49634a6b401d7",
+      "afterLfSha256": "823911232816c996707510a313475bf35c2a0486a86a485d94c49634a6b401d7"
+    },
+    "tests/test_legacy_entrypoint_and_channels.py": {
+      "beforeLfSha256": "5a9208d2f1141fbd592bde7c566ca3eb4dcbfcbf62a617e69f44bdf235900107",
+      "afterLfSha256": "5a9208d2f1141fbd592bde7c566ca3eb4dcbfcbf62a617e69f44bdf235900107"
+    },
+    "tests/test_legacy_env_bridge.py": {
+      "beforeLfSha256": "81ef69f30aae32a6103196a43d408db4fa47b0889c205c66578f35b90fccebb4",
+      "afterLfSha256": "81ef69f30aae32a6103196a43d408db4fa47b0889c205c66578f35b90fccebb4"
+    },
+    "tests/test_legacy_env_bridge_vs_legacy.py": {
+      "beforeLfSha256": "15198158e572d98347fef0e91ff1900c19451fc2f80537267d49d8fe38367293",
+      "afterLfSha256": "15198158e572d98347fef0e91ff1900c19451fc2f80537267d49d8fe38367293"
+    },
+    "tests/test_legacy_host_agent.py": {
+      "beforeLfSha256": "54e645d0b910211b523fac21734f62905e2c51bafbbbeceb1a569c4ff2ac6f39",
+      "afterLfSha256": "54e645d0b910211b523fac21734f62905e2c51bafbbbeceb1a569c4ff2ac6f39"
+    },
+    "tests/test_legacy_oracle_export.py": {
+      "beforeLfSha256": "694f9e57164612882b3caeef424decd6a42621f97bf6f35640cdcfecdb079b7a",
+      "afterLfSha256": "694f9e57164612882b3caeef424decd6a42621f97bf6f35640cdcfecdb079b7a"
+    },
+    "tests/test_lifecycle_config_consumers.py": {
+      "beforeLfSha256": "bc3efbbb18d267c62e389fed405fbf857db25f9636a67e21b12c290545b70ab5",
+      "afterLfSha256": "bc3efbbb18d267c62e389fed405fbf857db25f9636a67e21b12c290545b70ab5"
+    },
+    "tests/test_lifecycle_shutdown.py": {
+      "beforeLfSha256": "21ddbd2aef33a7147059ca7454d9d672df3f910139421bfc6ce5dc5b894f3e1f",
+      "afterLfSha256": "21ddbd2aef33a7147059ca7454d9d672df3f910139421bfc6ce5dc5b894f3e1f"
+    },
+    "tests/test_lifecycle_wiring.py": {
+      "beforeLfSha256": "131bd4fe0b505cd0a314227b137ffb7713da6b16d8b0b1ae0594979dfc028b51",
+      "afterLfSha256": "131bd4fe0b505cd0a314227b137ffb7713da6b16d8b0b1ae0594979dfc028b51"
+    },
+    "tests/test_llm_questioner_e2e.py": {
+      "beforeLfSha256": "92eee4ae8b828ea7e06da11bfd54624e25dcddcfda419d3485c60233051781a7",
+      "afterLfSha256": "92eee4ae8b828ea7e06da11bfd54624e25dcddcfda419d3485c60233051781a7"
+    },
+    "tests/test_local_adapter_contract.py": {
+      "beforeLfSha256": "e346873b4ef51900ae1ca0bf7d9bf8d8a90353a7e884116b681f5d0cc4cff9de",
+      "afterLfSha256": "e346873b4ef51900ae1ca0bf7d9bf8d8a90353a7e884116b681f5d0cc4cff9de"
+    },
+    "tests/test_log_correlation_fields.py": {
+      "beforeLfSha256": "7d1e1eea115e9acda8690bbef2bb86157fcb8af31a55f4de08d46dc8ee5cb796",
+      "afterLfSha256": "7d1e1eea115e9acda8690bbef2bb86157fcb8af31a55f4de08d46dc8ee5cb796"
+    },
+    "tests/test_log_wiring.py": {
+      "beforeLfSha256": "b1047fb65ee7132ebfee9ecda83d201843a5b6d6ff9f988570f60d6b90a045d1",
+      "afterLfSha256": "b1047fb65ee7132ebfee9ecda83d201843a5b6d6ff9f988570f60d6b90a045d1"
+    },
+    "tests/test_logging_discipline.py": {
+      "beforeLfSha256": "9fd94df9cbdc53fa642b0ed192d225e71a3e86432efa18c9439f901459bc2c95",
+      "afterLfSha256": "9fd94df9cbdc53fa642b0ed192d225e71a3e86432efa18c9439f901459bc2c95"
+    },
+    "tests/test_member_context_derivation.py": {
+      "beforeLfSha256": "f721a203a23d833a20fc883cf75dc82e306e5604955dbec26084d71c3c47e51f",
+      "afterLfSha256": "f721a203a23d833a20fc883cf75dc82e306e5604955dbec26084d71c3c47e51f"
+    },
+    "tests/test_member_diagnostic_state.py": {
+      "beforeLfSha256": "a6d7fedcbf25fe06f3196c9602373126b2b6a35dfdf58ae06bb1279b1655a0b5",
+      "afterLfSha256": "a6d7fedcbf25fe06f3196c9602373126b2b6a35dfdf58ae06bb1279b1655a0b5"
+    },
+    "tests/test_member_entry_rewrites_keep_their_fields.py": {
+      "beforeLfSha256": "40ee9c566a01527564fe8b672cc910480f90ac855139f63979156d1f9fc23a3c",
+      "afterLfSha256": "40ee9c566a01527564fe8b672cc910480f90ac855139f63979156d1f9fc23a3c"
+    },
+    "tests/test_member_timeout_reaches_the_wire.py": {
+      "beforeLfSha256": "49d2b87cedb5ab364cee261d44748cb77e925d12188374d93fc305234f74308b",
+      "afterLfSha256": "49d2b87cedb5ab364cee261d44748cb77e925d12188374d93fc305234f74308b"
+    },
+    "tests/test_mirror_review_fixes_ce5aef249.py": {
+      "beforeLfSha256": "895e357c07f458cab0cf0e5c09507bb9e0877d9249330e30edbc709fa6b7a22b",
+      "afterLfSha256": "895e357c07f458cab0cf0e5c09507bb9e0877d9249330e30edbc709fa6b7a22b"
+    },
+    "tests/test_mobile_bank_inbound.py": {
+      "beforeLfSha256": "f0ba41b85dd9e4bc060eb287a59316b63e8623d0f7c0782cff08c207d3549258",
+      "afterLfSha256": "f0ba41b85dd9e4bc060eb287a59316b63e8623d0f7c0782cff08c207d3549258"
+    },
+    "tests/test_mobile_bank_projection.py": {
+      "beforeLfSha256": "f3f7bce20a261d26a2859c26eb1e6fd9dfb4ada6377bbdd46714904c03569c73",
+      "afterLfSha256": "f3f7bce20a261d26a2859c26eb1e6fd9dfb4ada6377bbdd46714904c03569c73"
+    },
+    "tests/test_no_waiting_point_storage.py": {
+      "beforeLfSha256": "c565188f02dd7f0bee6da7c417ffb790365ce157d6c7bdeef7caaa9fe31e49d2",
+      "afterLfSha256": "c565188f02dd7f0bee6da7c417ffb790365ce157d6c7bdeef7caaa9fe31e49d2"
+    },
+    "tests/test_outbound_part_metadata_reaches_the_wire.py": {
+      "beforeLfSha256": "a8332a8f30a3f22f17c135db56ee10d1b5df009c844009a2a16879e69d5f4fee",
+      "afterLfSha256": "a8332a8f30a3f22f17c135db56ee10d1b5df009c844009a2a16879e69d5f4fee"
+    },
+    "tests/test_outbound_parts_reach_the_transport.py": {
+      "beforeLfSha256": "d9e8c2cf85b6d774b11111e4f6adde6c715f2cb27c8cd1be673ecd98fef669bb",
+      "afterLfSha256": "d9e8c2cf85b6d774b11111e4f6adde6c715f2cb27c8cd1be673ecd98fef669bb"
+    },
+    "tests/test_output_schema_stream_adapter.py": {
+      "beforeLfSha256": "fbdb8f97907cb635af09fc5342d5691dc480abb87b7ea00540d28e313495024e",
+      "afterLfSha256": "fbdb8f97907cb635af09fc5342d5691dc480abb87b7ea00540d28e313495024e"
+    },
+    "tests/test_own_runtime_delegation_backfill.py": {
+      "beforeLfSha256": "3dd492c77d8cf5bea9113f7903c57162dd906bc5dc01e3ec2b689ee14816fcb8",
+      "afterLfSha256": "3dd492c77d8cf5bea9113f7903c57162dd906bc5dc01e3ec2b689ee14816fcb8"
+    },
+    "tests/test_port_impl_signature_compat.py": {
+      "beforeLfSha256": "54968f933c0484ba11e91dd0ac08c03be889243d657aeaff58d1172be2edc7a0",
+      "afterLfSha256": "54968f933c0484ba11e91dd0ac08c03be889243d657aeaff58d1172be2edc7a0"
+    },
+    "tests/test_producer_terminal_semantics.py": {
+      "beforeLfSha256": "c2dbb89a4707ba40d1a75bca3e9b560a7ec58ba617c281c2434b8b84ba17af1b",
+      "afterLfSha256": "c2dbb89a4707ba40d1a75bca3e9b560a7ec58ba617c281c2434b8b84ba17af1b"
+    },
+    "tests/test_projector_self_held_bounded.py": {
+      "beforeLfSha256": "32bb569469fb9f6124c8d1dca83445a54c903259a4c501cf5f642a5bbe16f1a8",
+      "afterLfSha256": "32bb569469fb9f6124c8d1dca83445a54c903259a4c501cf5f642a5bbe16f1a8"
+    },
+    "tests/test_push_callback_receiver.py": {
+      "beforeLfSha256": "50a881d181befc50a86dff4583b1d819d84e8cc4456efd6ac3201a0dbabf708f",
+      "afterLfSha256": "50a881d181befc50a86dff4583b1d819d84e8cc4456efd6ac3201a0dbabf708f"
+    },
+    "tests/test_push_config_outlives_task.py": {
+      "beforeLfSha256": "3859038f747857a08447d71e6419600310d8b66adb8b569bad84434e702051e5",
+      "afterLfSha256": "3859038f747857a08447d71e6419600310d8b66adb8b569bad84434e702051e5"
+    },
+    "tests/test_push_config_wire_dispatch.py": {
+      "beforeLfSha256": "3636ac732c31c2ab021cc078ebdc92ffcf15b36608db406a7b1223744449ca3b",
+      "afterLfSha256": "3636ac732c31c2ab021cc078ebdc92ffcf15b36608db406a7b1223744449ca3b"
+    },
+    "tests/test_push_key_surface.py": {
+      "beforeLfSha256": "7fd483184013b942a516f4154c5aa7296ce4aa1bbdd07f994a2b015067ef6e4e",
+      "afterLfSha256": "7fd483184013b942a516f4154c5aa7296ce4aa1bbdd07f994a2b015067ef6e4e"
+    },
+    "tests/test_push_key_surface_vs_legacy.py": {
+      "beforeLfSha256": "d95cee01f9bba2d4ee7ffec3b5807752183ffc1fdf802d11d5a22d929d512c2d",
+      "afterLfSha256": "d95cee01f9bba2d4ee7ffec3b5807752183ffc1fdf802d11d5a22d929d512c2d"
+    },
+    "tests/test_push_notification_wiring.py": {
+      "beforeLfSha256": "66ff9aedec407b919b5ebe7d2b1f627d676de69257ec34f722aea5a1272bdb5f",
+      "afterLfSha256": "66ff9aedec407b919b5ebe7d2b1f627d676de69257ec34f722aea5a1272bdb5f"
+    },
+    "tests/test_query_chunk_domain.py": {
+      "beforeLfSha256": "3a87c375fe6f1bd6608b8ab6592288e22aa266f25771dbf40088c6cdd62a021a",
+      "afterLfSha256": "3a87c375fe6f1bd6608b8ab6592288e22aa266f25771dbf40088c6cdd62a021a"
+    },
+    "tests/test_react_agent_real_framework_e2e.py": {
+      "beforeLfSha256": "bdad02e1a6b44506eb158fee359e12737a817617620c4b29568ac9c50e2c6af1",
+      "afterLfSha256": "bdad02e1a6b44506eb158fee359e12737a817617620c4b29568ac9c50e2c6af1"
+    },
+    "tests/test_real_store_contract.py": {
+      "beforeLfSha256": "8a28bc3653f6a6f9dcd108493c4fb91e07d733b60b80ea21d3fc2a7edd316b3c",
+      "afterLfSha256": "8a28bc3653f6a6f9dcd108493c4fb91e07d733b60b80ea21d3fc2a7edd316b3c"
+    },
+    "tests/test_recovery_point_roundtrip.py": {
+      "beforeLfSha256": "c9781a6259a567c102a4c740f329bc61f7195d8e359c4f6b2498edfc059e65ff",
+      "afterLfSha256": "c9781a6259a567c102a4c740f329bc61f7195d8e359c4f6b2498edfc059e65ff"
+    },
+    "tests/test_redis_dfx_resilience.py": {
+      "beforeLfSha256": "a55468503052f78ef7c8cf705d2d4769678c48413632cc35169c92344817c998",
+      "afterLfSha256": "a55468503052f78ef7c8cf705d2d4769678c48413632cc35169c92344817c998"
+    },
+    "tests/test_remote_admission_rules_layer.py": {
+      "beforeLfSha256": "1be3cc1494f6d8226f9fc1458200a3de1246b89c610b2b5f4707cf5315d8cc00",
+      "afterLfSha256": "1be3cc1494f6d8226f9fc1458200a3de1246b89c610b2b5f4707cf5315d8cc00"
+    },
+    "tests/test_remote_batch_coordinator.py": {
+      "beforeLfSha256": "84d17d600519137ca9df427a554d61d9b6e8cd7840558bd8ce805e0214f8a95d",
+      "afterLfSha256": "84d17d600519137ca9df427a554d61d9b6e8cd7840558bd8ce805e0214f8a95d"
+    },
+    "tests/test_remote_batch_settled_snapshot_fidelity.py": {
+      "beforeLfSha256": "7c99eed11243b9c5c9fc8dab3ae476be4519e0aae22a7ec2e7fb2a0a0f944ca8",
+      "afterLfSha256": "7c99eed11243b9c5c9fc8dab3ae476be4519e0aae22a7ec2e7fb2a0a0f944ca8"
+    },
+    "tests/test_remote_batch_three_tier_admission.py": {
+      "beforeLfSha256": "ad69f1cee31f4c6fc7a3bbe0decfba5c36184d3cabce0931ffd4fbd9a131426b",
+      "afterLfSha256": "ad69f1cee31f4c6fc7a3bbe0decfba5c36184d3cabce0931ffd4fbd9a131426b"
+    },
+    "tests/test_remote_budget_accounting.py": {
+      "beforeLfSha256": "760df32f10919577294356d8b98457eefcb4ecadeac8ce2a68709dc699c74305",
+      "afterLfSha256": "760df32f10919577294356d8b98457eefcb4ecadeac8ce2a68709dc699c74305"
+    },
+    "tests/test_remote_callback_before_sync_replay.py": {
+      "beforeLfSha256": "1b8485197a6f0ddd6ca6d008ff841467eab4ef3ac3d0ad24d872522b1c838d14",
+      "afterLfSha256": "1b8485197a6f0ddd6ca6d008ff841467eab4ef3ac3d0ad24d872522b1c838d14"
+    },
+    "tests/test_remote_card_resolver.py": {
+      "beforeLfSha256": "d6f0d19bb63adcbe22adb8a55429216bc0b7819a57cea2e2419a2ced3ca3164b",
+      "afterLfSha256": "d6f0d19bb63adcbe22adb8a55429216bc0b7819a57cea2e2419a2ced3ca3164b"
+    },
+    "tests/test_remote_client.py": {
+      "beforeLfSha256": "ab23e7239ce997d806bfca7eb322e8f00974bead740f3d32d8a2dcf2f5986a85",
+      "afterLfSha256": "ab23e7239ce997d806bfca7eb322e8f00974bead740f3d32d8a2dcf2f5986a85"
+    },
+    "tests/test_remote_concurrency_budget_is_shared.py": {
+      "beforeLfSha256": "5fe4ca5bee6ada065bd3b5f538232a239088e9c6f962c2fd6e8d36bc8975d02d",
+      "afterLfSha256": "5fe4ca5bee6ada065bd3b5f538232a239088e9c6f962c2fd6e8d36bc8975d02d"
+    },
+    "tests/test_remote_continuation_routing.py": {
+      "beforeLfSha256": "f8fda390b6e40beeeac3f5b4a17120de114d2dd92a2cc0b87861e69f5ed9f1b0",
+      "afterLfSha256": "f8fda390b6e40beeeac3f5b4a17120de114d2dd92a2cc0b87861e69f5ed9f1b0"
+    },
+    "tests/test_remote_coordinator.py": {
+      "beforeLfSha256": "510e56429098b7f89cd4b667f28908e6b5941d0d035d0f8908ebd251ed43e0b8",
+      "afterLfSha256": "510e56429098b7f89cd4b667f28908e6b5941d0d035d0f8908ebd251ed43e0b8"
+    },
+    "tests/test_remote_defaults_locked.py": {
+      "beforeLfSha256": "5f315f032252a2f4a6f53282593593c5f89b4977e7ce415b1e32c3034dab3550",
+      "afterLfSha256": "5f315f032252a2f4a6f53282593593c5f89b4977e7ce415b1e32c3034dab3550"
+    },
+    "tests/test_remote_delegation_rail.py": {
+      "beforeLfSha256": "1e9f5271355648aab2ed80d6166d0e3350df9beade5a45a8e506f0105bc3ebf0",
+      "afterLfSha256": "1e9f5271355648aab2ed80d6166d0e3350df9beade5a45a8e506f0105bc3ebf0"
+    },
+    "tests/test_remote_delegation_rail_real_framework.py": {
+      "beforeLfSha256": "22cd27295692456a13c613820020923f8b071b28d36f2f3aa9a293ae3332498d",
+      "afterLfSha256": "22cd27295692456a13c613820020923f8b071b28d36f2f3aa9a293ae3332498d"
+    },
+    "tests/test_remote_directory.py": {
+      "beforeLfSha256": "97874aa380ac2659c1765cebd5a0d0aa10e2de8e6a7819d5c01bbfe634df0820",
+      "afterLfSha256": "97874aa380ac2659c1765cebd5a0d0aa10e2de8e6a7819d5c01bbfe634df0820"
+    },
+    "tests/test_remote_endpoint_wiring.py": {
+      "beforeLfSha256": "563b1b25622d2e23ef2286041e4377df3f1014b8b0e19950ed74f44b7bd1cd38",
+      "afterLfSha256": "563b1b25622d2e23ef2286041e4377df3f1014b8b0e19950ed74f44b7bd1cd38"
+    },
+    "tests/test_remote_failure_descriptor_reaches_backfill.py": {
+      "beforeLfSha256": "31e1ede30f0b89d10b82fc6bcbafae8f19404c6e342cfd543fa6419c0b60d925",
+      "afterLfSha256": "31e1ede30f0b89d10b82fc6bcbafae8f19404c6e342cfd543fa6419c0b60d925"
+    },
+    "tests/test_remote_invocation_config_reaches_the_wiring.py": {
+      "beforeLfSha256": "0d04fd630ce55cb5ad7efe912324b5386b5794d4272ead90174b4d69e38a354e",
+      "afterLfSha256": "0d04fd630ce55cb5ad7efe912324b5386b5794d4272ead90174b4d69e38a354e"
+    },
+    "tests/test_remote_json_rpc_error_data_in_backfill.py": {
+      "beforeLfSha256": "b1d64351a0ddaadd3a89b5db78fbe71a49054a4ac1902c393c01e1df3a519d86",
+      "afterLfSha256": "b1d64351a0ddaadd3a89b5db78fbe71a49054a4ac1902c393c01e1df3a519d86"
+    },
+    "tests/test_remote_mirror_result_edges.py": {
+      "beforeLfSha256": "24f8311bdf82c405ee0bb9e7869fc3e8c03112c054fcfdfa75f1528280237eeb",
+      "afterLfSha256": "24f8311bdf82c405ee0bb9e7869fc3e8c03112c054fcfdfa75f1528280237eeb"
+    },
+    "tests/test_remote_outbound_parts.py": {
+      "beforeLfSha256": "0e0b3c7137f01807d2314f254e66cc842d06d5a0bd4acd86b43f1ce7c41e7170",
+      "afterLfSha256": "0e0b3c7137f01807d2314f254e66cc842d06d5a0bd4acd86b43f1ce7c41e7170"
+    },
+    "tests/test_remote_outcome_over_the_wire.py": {
+      "beforeLfSha256": "fdacf484352d680635dde9080e823c3b409078318761be5c3a7c3c01305be35e",
+      "afterLfSha256": "fdacf484352d680635dde9080e823c3b409078318761be5c3a7c3c01305be35e"
+    },
+    "tests/test_remote_output_forwarding.py": {
+      "beforeLfSha256": "4432c42fe06d5e44160c3e294a5dde56c3225b87a387dd129f49068507d9a3b7",
+      "afterLfSha256": "4432c42fe06d5e44160c3e294a5dde56c3225b87a387dd129f49068507d9a3b7"
+    },
+    "tests/test_remote_output_reaches_both_entrypoints.py": {
+      "beforeLfSha256": "8fa2d03a9535b272cfef3b7f8f68291569d6428bc574406b066ccff12afc53d3",
+      "afterLfSha256": "8fa2d03a9535b272cfef3b7f8f68291569d6428bc574406b066ccff12afc53d3"
+    },
+    "tests/test_remote_overload_reaches_the_local_agent.py": {
+      "beforeLfSha256": "16aa63df60ef106251e0df55116a4fd4d0009d1a5dbcad1e7a60874af22ca022",
+      "afterLfSha256": "16aa63df60ef106251e0df55116a4fd4d0009d1a5dbcad1e7a60874af22ca022"
+    },
+    "tests/test_remote_ports.py": {
+      "beforeLfSha256": "3cd5fc2a22d7c931ca7e1e3e338db1a6fb0afc1fce38fac0d949bec817f0e79d",
+      "afterLfSha256": "3cd5fc2a22d7c931ca7e1e3e338db1a6fb0afc1fce38fac0d949bec817f0e79d"
+    },
+    "tests/test_remote_ready_batch_resume.py": {
+      "beforeLfSha256": "d5efac2a7f098e77e34223eef4268c1aeef2f302130ad51e7455d3ec337bc49d",
+      "afterLfSha256": "d5efac2a7f098e77e34223eef4268c1aeef2f302130ad51e7455d3ec337bc49d"
+    },
+    "tests/test_remote_resume_carries_remote_task_id.py": {
+      "beforeLfSha256": "7a1a8e2c0ecbb2e317ec399901d77962c65c024d36588b3d51de4ab38097bb4f",
+      "afterLfSha256": "7a1a8e2c0ecbb2e317ec399901d77962c65c024d36588b3d51de4ab38097bb4f"
+    },
+    "tests/test_remote_terminal_semantics.py": {
+      "beforeLfSha256": "af76884415e8f7c383c5376dfb49677af362e84b9598e84d7688c4f2eb52af70",
+      "afterLfSha256": "af76884415e8f7c383c5376dfb49677af362e84b9598e84d7688c4f2eb52af70"
+    },
+    "tests/test_remote_timeout_single_source.py": {
+      "beforeLfSha256": "680d8783d46029977d4cb88c08c375e8979a39ba9b39495ce2ca3cfaefbbc82e",
+      "afterLfSha256": "680d8783d46029977d4cb88c08c375e8979a39ba9b39495ce2ca3cfaefbbc82e"
+    },
+    "tests/test_remote_tool.py": {
+      "beforeLfSha256": "5abbc73e27d749f26e6b434a326644266d78f7bfe777e0a3b8dec7d8f132b5af",
+      "afterLfSha256": "5abbc73e27d749f26e6b434a326644266d78f7bfe777e0a3b8dec7d8f132b5af"
+    },
+    "tests/test_remote_tool_a2a_roundtrip.py": {
+      "beforeLfSha256": "3f525f1a9784d9dc9588d678e5afdb2152b1970d06a00e070f5b988683c6109b",
+      "afterLfSha256": "3f525f1a9784d9dc9588d678e5afdb2152b1970d06a00e070f5b988683c6109b"
+    },
+    "tests/test_remote_tool_placeholder.py": {
+      "beforeLfSha256": "b3dedf272f4a392f382c22e8d99da8528d0b84eb1aac839d322ab7b7b108efcc",
+      "afterLfSha256": "b3dedf272f4a392f382c22e8d99da8528d0b84eb1aac839d322ab7b7b108efcc"
+    },
+    "tests/test_remote_wiring.py": {
+      "beforeLfSha256": "5b3af89d5bb7271455c9d89a478a29a78c5a2958df6ea39ff893ac9b9e4eb506",
+      "afterLfSha256": "5b3af89d5bb7271455c9d89a478a29a78c5a2958df6ea39ff893ac9b9e4eb506"
+    },
+    "tests/test_remote_wiring_carries_session_context.py": {
+      "beforeLfSha256": "a16917bf1a639f010597980497a07c10e08c33707858c44a9cbdec368a0bd1c2",
+      "afterLfSha256": "a16917bf1a639f010597980497a07c10e08c33707858c44a9cbdec368a0bd1c2"
+    },
+    "tests/test_request_isolation.py": {
+      "beforeLfSha256": "7c08d95731729f93651580bdaaaf9b2ddb3c46bd49b0da7cb1ff635de2ed1f4b",
+      "afterLfSha256": "7c08d95731729f93651580bdaaaf9b2ddb3c46bd49b0da7cb1ff635de2ed1f4b"
+    },
+    "tests/test_rest_aggregate_terminal_semantics.py": {
+      "beforeLfSha256": "9b6af9763796142bf57aed484a4124dc05db1be946dded016aacb51ced9f3749",
+      "afterLfSha256": "9b6af9763796142bf57aed484a4124dc05db1be946dded016aacb51ced9f3749"
+    },
+    "tests/test_rest_batch_wait_items.py": {
+      "beforeLfSha256": "b3ec8273e708156cd59f79e8348588a365691365308c754be63dd0127851bb76",
+      "afterLfSha256": "b3ec8273e708156cd59f79e8348588a365691365308c754be63dd0127851bb76"
+    },
+    "tests/test_rest_binding_survives_restart.py": {
+      "beforeLfSha256": "c5bb5b1c1bbe12b8f206606ae0481c4c7bc71b6bbaa61a2672eed89ff229575f",
+      "afterLfSha256": "c5bb5b1c1bbe12b8f206606ae0481c4c7bc71b6bbaa61a2672eed89ff229575f"
+    },
+    "tests/test_rest_cancel_advances_task_state.py": {
+      "beforeLfSha256": "df60e42ca671be0ec7f6ac6407b64d8c70314b416e1f150d1612bfc69ee0225f",
+      "afterLfSha256": "df60e42ca671be0ec7f6ac6407b64d8c70314b416e1f150d1612bfc69ee0225f"
+    },
+    "tests/test_rest_cancel_endpoint.py": {
+      "beforeLfSha256": "a200f8b768fef788937a49d809b05c9c56edc42db2bde57dc7c422782c010422",
+      "afterLfSha256": "a200f8b768fef788937a49d809b05c9c56edc42db2bde57dc7c422782c010422"
+    },
+    "tests/test_rest_channel_host_compat.py": {
+      "beforeLfSha256": "280717a58f72ab86fde443975f23e791cc50109c36594035225fb441f5fc44fa",
+      "afterLfSha256": "280717a58f72ab86fde443975f23e791cc50109c36594035225fb441f5fc44fa"
+    },
+    "tests/test_rest_continuation_by_task_state.py": {
+      "beforeLfSha256": "5e1434c598c25a61c06f2e264a5eec97611cd493ccd658b76ba92ccdefcdae89",
+      "afterLfSha256": "5e1434c598c25a61c06f2e264a5eec97611cd493ccd658b76ba92ccdefcdae89"
+    },
+    "tests/test_rest_error_then_delegation.py": {
+      "beforeLfSha256": "5fa643bcbec3d0939b2c0132434518400cf25f76a5e799b64a0d36914174dcdc",
+      "afterLfSha256": "5fa643bcbec3d0939b2c0132434518400cf25f76a5e799b64a0d36914174dcdc"
+    },
+    "tests/test_rest_interrupt_batch.py": {
+      "beforeLfSha256": "e7d6c2f85467898f83141fe5b3ba4709ada175ab944e9ea0f89ec3c965a20cd6",
+      "afterLfSha256": "e7d6c2f85467898f83141fe5b3ba4709ada175ab944e9ea0f89ec3c965a20cd6"
+    },
+    "tests/test_rest_json_request_unchanged.py": {
+      "beforeLfSha256": "611e2124e0f8296e2dab88286f7176962949acd8042adb701266424cf5354ad2",
+      "afterLfSha256": "611e2124e0f8296e2dab88286f7176962949acd8042adb701266424cf5354ad2"
+    },
+    "tests/test_rest_multipart_inbound.py": {
+      "beforeLfSha256": "e8cd057eadd0e7054e339c91f92f2c0af06c2533f0e7bffc3132c0d9e08dc620",
+      "afterLfSha256": "e8cd057eadd0e7054e339c91f92f2c0af06c2533f0e7bffc3132c0d9e08dc620"
+    },
+    "tests/test_rest_multipart_limits.py": {
+      "beforeLfSha256": "8956151d8e86634c8a564ce1edc94cfe89b5c44325fabcdc0f76e9380b339cbf",
+      "afterLfSha256": "8956151d8e86634c8a564ce1edc94cfe89b5c44325fabcdc0f76e9380b339cbf"
+    },
+    "tests/test_rest_resume_uses_standard_task.py": {
+      "beforeLfSha256": "10256e7fe5fd34f2af10fa3b9df72fd5b11854a08f6b4beb780ddeba16428dd0",
+      "afterLfSha256": "10256e7fe5fd34f2af10fa3b9df72fd5b11854a08f6b4beb780ddeba16428dd0"
+    },
+    "tests/test_rest_route_advances_task_state.py": {
+      "beforeLfSha256": "c6f6f690889e5afdebfc433d272a2988584880d1436e3ca5ced6a0a0ac9a2d93",
+      "afterLfSha256": "c6f6f690889e5afdebfc433d272a2988584880d1436e3ca5ced6a0a0ac9a2d93"
+    },
+    "tests/test_rest_route_rejects_multipart.py": {
+      "beforeLfSha256": "71ccacb6d91bd786bd0471d190dd02f74537df275c766459250b44c34d97af61",
+      "afterLfSha256": "71ccacb6d91bd786bd0471d190dd02f74537df275c766459250b44c34d97af61"
+    },
+    "tests/test_rest_router_admission.py": {
+      "beforeLfSha256": "34d6fadeb1b000ba07b83399272883710c467fabbe49471f5df9441bf5dd4f95",
+      "afterLfSha256": "34d6fadeb1b000ba07b83399272883710c467fabbe49471f5df9441bf5dd4f95"
+    },
+    "tests/test_rest_router_e2e.py": {
+      "beforeLfSha256": "81d577ffb162d07529d89052babc3041fbacc0d919bee8ad80605f4bf532785a",
+      "afterLfSha256": "81d577ffb162d07529d89052babc3041fbacc0d919bee8ad80605f4bf532785a"
+    },
+    "tests/test_rest_single_wait_payload.py": {
+      "beforeLfSha256": "c9a53078ad3b099b66b1a665ae02bce0737ee35b8e4c6a66d16b6f442d96ad84",
+      "afterLfSha256": "c9a53078ad3b099b66b1a665ae02bce0737ee35b8e4c6a66d16b6f442d96ad84"
+    },
+    "tests/test_rest_single_wait_text.py": {
+      "beforeLfSha256": "34d30e2b1e3f0dc1940169f022eeed93b1ff3597289c85f4de7c5480fc8ab4a0",
+      "afterLfSha256": "34d30e2b1e3f0dc1940169f022eeed93b1ff3597289c85f4de7c5480fc8ab4a0"
+    },
+    "tests/test_rest_stream_end_writes.py": {
+      "beforeLfSha256": "427a5f75ee15f6c2ce722ed68eb59026f6bc15a10c2317ebb5c6ae5e625062f8",
+      "afterLfSha256": "427a5f75ee15f6c2ce722ed68eb59026f6bc15a10c2317ebb5c6ae5e625062f8"
+    },
+    "tests/test_rest_stream_terminal_semantics.py": {
+      "beforeLfSha256": "a460af7c328ae1c098357580b5aa4696dbc5c6d40255eb4693fc0a97785c1a9d",
+      "afterLfSha256": "a460af7c328ae1c098357580b5aa4696dbc5c6d40255eb4693fc0a97785c1a9d"
+    },
+    "tests/test_rest_sync_state_fields.py": {
+      "beforeLfSha256": "604a7cf2072095d026d50eb4e9c1b15aca08a360063d0b38f3119d743c10dd1f",
+      "afterLfSha256": "604a7cf2072095d026d50eb4e9c1b15aca08a360063d0b38f3119d743c10dd1f"
+    },
+    "tests/test_rest_task_state_advances.py": {
+      "beforeLfSha256": "06e93728decd7a8afccba2468a02962694b08e071e6e3a4dde48a7017453a4b6",
+      "afterLfSha256": "06e93728decd7a8afccba2468a02962694b08e071e6e3a4dde48a7017453a4b6"
+    },
+    "tests/test_resume_claim_in_process.py": {
+      "beforeLfSha256": "2813a5b8d3add1d0e1e5da3c058339be6105f462095fbb7034c31792285d8ac1",
+      "afterLfSha256": "2813a5b8d3add1d0e1e5da3c058339be6105f462095fbb7034c31792285d8ac1"
+    },
+    "tests/test_resume_java_alignment.py": {
+      "beforeLfSha256": "79378c30c2f64969a14508a3dfd32671dfae83165ebb58c21f697991171010bc",
+      "afterLfSha256": "79378c30c2f64969a14508a3dfd32671dfae83165ebb58c21f697991171010bc"
+    },
+    "tests/test_resume_projection_keeps_outcome_status.py": {
+      "beforeLfSha256": "6fc4439f42c83b55654f202a4877273e7aa51eb8680e731f46d22f9375dc0409",
+      "afterLfSha256": "6fc4439f42c83b55654f202a4877273e7aa51eb8680e731f46d22f9375dc0409"
+    },
+    "tests/test_routing_decision_has_no_io.py": {
+      "beforeLfSha256": "edebef5be3be2d9655b09dcbe42ebe865c1f3cb77a695809a645d9d5c9f4f6d5",
+      "afterLfSha256": "edebef5be3be2d9655b09dcbe42ebe865c1f3cb77a695809a645d9d5c9f4f6d5"
+    },
+    "tests/test_runtime_injects_no_keepalive.py": {
+      "beforeLfSha256": "cf62c8971615e86012acd942435eb907da09c50617190b106baae2f8955e5c86",
+      "afterLfSha256": "cf62c8971615e86012acd942435eb907da09c50617190b106baae2f8955e5c86"
+    },
+    "tests/test_runtime_redis_client_port.py": {
+      "beforeLfSha256": "da107001d475f799f78308e1d65613fa441dc32dbc4b1b8414d95060821be9e9",
+      "afterLfSha256": "da107001d475f799f78308e1d65613fa441dc32dbc4b1b8414d95060821be9e9"
+    },
+    "tests/test_secret_value.py": {
+      "beforeLfSha256": "8371fc188117ba9c3125d9025a4128322bd095a33f32ecc9bb0d00a98d1443b9",
+      "afterLfSha256": "8371fc188117ba9c3125d9025a4128322bd095a33f32ecc9bb0d00a98d1443b9"
+    },
+    "tests/test_sensitive_points.py": {
+      "beforeLfSha256": "a4c3d1213fbc19fd4d9df58ad0cc1fb95f91f1f905a8ec2f21e1e387091ad614",
+      "afterLfSha256": "a4c3d1213fbc19fd4d9df58ad0cc1fb95f91f1f905a8ec2f21e1e387091ad614"
+    },
+    "tests/test_serve_delegation_interception.py": {
+      "beforeLfSha256": "54173aea6c0c203ec126292f9c4cef0418c7b53b94fc90d20ab94dc3f2078b33",
+      "afterLfSha256": "54173aea6c0c203ec126292f9c4cef0418c7b53b94fc90d20ab94dc3f2078b33"
+    },
+    "tests/test_serve_holds_interrupts_in_mixed_round.py": {
+      "beforeLfSha256": "05faa32e69e0469d93e9ad915268a48d770f7fbde37d06926db54fade7d89979",
+      "afterLfSha256": "05faa32e69e0469d93e9ad915268a48d770f7fbde37d06926db54fade7d89979"
+    },
+    "tests/test_serve_orchestrator.py": {
+      "beforeLfSha256": "db25d77023e37eb719e421c0f2073aba44f44ea71e5ffae3b37dc64a55504aeb",
+      "afterLfSha256": "db25d77023e37eb719e421c0f2073aba44f44ea71e5ffae3b37dc64a55504aeb"
+    },
+    "tests/test_serve_request_domain.py": {
+      "beforeLfSha256": "46910fd1ba0f81511516a151ac8965aa2fa6480ded5ce5b8538c8a297fcd06c7",
+      "afterLfSha256": "46910fd1ba0f81511516a151ac8965aa2fa6480ded5ce5b8538c8a297fcd06c7"
+    },
+    "tests/test_session_lock_survives_pressure.py": {
+      "beforeLfSha256": "686208db429da4a89fbc2aeecf06c7cdf29b9b7cd66cebb70e90720decd6ddb6",
+      "afterLfSha256": "686208db429da4a89fbc2aeecf06c7cdf29b9b7cd66cebb70e90720decd6ddb6"
+    },
+    "tests/test_shadow_deleted_after_continuation.py": {
+      "beforeLfSha256": "4e1af17487b766ab90e2bc2897235f16ec1d039469c33838aa54da3d424fad4d",
+      "afterLfSha256": "4e1af17487b766ab90e2bc2897235f16ec1d039469c33838aa54da3d424fad4d"
+    },
+    "tests/test_shadow_task_isolation.py": {
+      "beforeLfSha256": "633302261dd781cd8a2ecf7623a14eaa94749524da4f9e771fcbe3a30beb82fe",
+      "afterLfSha256": "633302261dd781cd8a2ecf7623a14eaa94749524da4f9e771fcbe3a30beb82fe"
+    },
+    "tests/test_shared_session_keys.py": {
+      "beforeLfSha256": "b5d1cb8dea8019ed0b5c9648a62853c6b6a3e70a9d0381d4116edd6c06f471fd",
+      "afterLfSha256": "b5d1cb8dea8019ed0b5c9648a62853c6b6a3e70a9d0381d4116edd6c06f471fd"
+    },
+    "tests/test_shutdown_cancel_settlement.py": {
+      "beforeLfSha256": "da0f1e5a078f0eb78673f65d4022bcf733b487d8674340bcb2185ce64aeff048",
+      "afterLfSha256": "da0f1e5a078f0eb78673f65d4022bcf733b487d8674340bcb2185ce64aeff048"
+    },
+    "tests/test_shutdown_drain.py": {
+      "beforeLfSha256": "4c6ecb455fe850740349401a96a828198adac89adb668f6a89fcbc5bc7f48734",
+      "afterLfSha256": "4c6ecb455fe850740349401a96a828198adac89adb668f6a89fcbc5bc7f48734"
+    },
+    "tests/test_shutdown_over_reported_failure.py": {
+      "beforeLfSha256": "d5122e1247e71312c8d0c52e01b7bcae6fa579c0ac476c5c15e62ed8ef28ef5e",
+      "afterLfSha256": "d5122e1247e71312c8d0c52e01b7bcae6fa579c0ac476c5c15e62ed8ef28ef5e"
+    },
+    "tests/test_skill_hub_coordinator.py": {
+      "beforeLfSha256": "5e80cd32a3ecb45cc53e6f1ede26b698298bdb23e2927b92520cfe7f0335432f",
+      "afterLfSha256": "5e80cd32a3ecb45cc53e6f1ede26b698298bdb23e2927b92520cfe7f0335432f"
+    },
+    "tests/test_skill_hub_end_to_end.py": {
+      "beforeLfSha256": "723efb60eebe6e883c0eb5632decec04a728202158ce2071bae09d372b4d3911",
+      "afterLfSha256": "723efb60eebe6e883c0eb5632decec04a728202158ce2071bae09d372b4d3911"
+    },
+    "tests/test_skill_hub_factory.py": {
+      "beforeLfSha256": "b842a1039714b5f175e1f3157ed1089b10b2c2097be21d1a2a6a3949149a8d54",
+      "afterLfSha256": "b842a1039714b5f175e1f3157ed1089b10b2c2097be21d1a2a6a3949149a8d54"
+    },
+    "tests/test_skill_hub_port_contract.py": {
+      "beforeLfSha256": "272d8a01c86d440f090c5850fa1cc22114291f37d5f2264e3aabc2c87fda4dc4",
+      "afterLfSha256": "272d8a01c86d440f090c5850fa1cc22114291f37d5f2264e3aabc2c87fda4dc4"
+    },
+    "tests/test_skill_hub_provider_openjiuwen.py": {
+      "beforeLfSha256": "252ec964fedecf029b5d044ad69a0ca072b87b3334b788b90ad1227f469370c5",
+      "afterLfSha256": "252ec964fedecf029b5d044ad69a0ca072b87b3334b788b90ad1227f469370c5"
+    },
+    "tests/test_skill_hub_proxy_handler.py": {
+      "beforeLfSha256": "7dd00a73c70c399b8f59ad55e18726d7a9ed45944b7e23203c8ad69e4823da17",
+      "afterLfSha256": "7dd00a73c70c399b8f59ad55e18726d7a9ed45944b7e23203c8ad69e4823da17"
+    },
+    "tests/test_snapshot_read_failure_keeps_the_snapshot.py": {
+      "beforeLfSha256": "161c8efd14b5bb5c61a6d6c76ed6494c1c66715db510a5c0aec5da9c4a365461",
+      "afterLfSha256": "161c8efd14b5bb5c61a6d6c76ed6494c1c66715db510a5c0aec5da9c4a365461"
+    },
+    "tests/test_southbound_frames_vs_legacy.py": {
+      "beforeLfSha256": "8e4c24808ee29335acf0401e0bef20b858899870364159bc636f897fa5d42c8e",
+      "afterLfSha256": "8e4c24808ee29335acf0401e0bef20b858899870364159bc636f897fa5d42c8e"
+    },
+    "tests/test_southbound_roundtrip.py": {
+      "beforeLfSha256": "dcc403bc4f6fcd4c1e2f133e5625b292c80e4205c168a92c239e4940febb0836",
+      "afterLfSha256": "dcc403bc4f6fcd4c1e2f133e5625b292c80e4205c168a92c239e4940febb0836"
+    },
+    "tests/test_targeted_input_without_waiting_member.py": {
+      "beforeLfSha256": "602321be2ed177481947449bd0712889df4a07bf8b792673986e97cef8215b93",
+      "afterLfSha256": "602321be2ed177481947449bd0712889df4a07bf8b792673986e97cef8215b93"
+    },
+    "tests/test_targeted_remote_resume.py": {
+      "beforeLfSha256": "673d3904a7602272ecaa18088235e08be54a6f5ed2dfa759a68c1c8b6ea29c68",
+      "afterLfSha256": "673d3904a7602272ecaa18088235e08be54a6f5ed2dfa759a68c1c8b6ea29c68"
+    },
+    "tests/test_task_admission.py": {
+      "beforeLfSha256": "def9865abb7887a437b1ad7b728f4acbb1b1d8a264ceb4a50ab4f04249933570",
+      "afterLfSha256": "def9865abb7887a437b1ad7b728f4acbb1b1d8a264ceb4a50ab4f04249933570"
+    },
+    "tests/test_task_lifecycle_wire_facts.py": {
+      "beforeLfSha256": "bf406cfe00e84f3feecfaaf33daa50998086d85dd8ea9938c622904f9eda902a",
+      "afterLfSha256": "bf406cfe00e84f3feecfaaf33daa50998086d85dd8ea9938c622904f9eda902a"
+    },
+    "tests/test_task_state_machine.py": {
+      "beforeLfSha256": "63f002a19f5671b415f6fc69dfe189551a31528b46aaefed6591c0625959a4e1",
+      "afterLfSha256": "63f002a19f5671b415f6fc69dfe189551a31528b46aaefed6591c0625959a4e1"
+    },
+    "tests/test_task_state_no_second_copy.py": {
+      "beforeLfSha256": "b8e9b10523a5e86eace7a2a71e8d2244a14920ca296a8d434adfb58266921221",
+      "afterLfSha256": "b8e9b10523a5e86eace7a2a71e8d2244a14920ca296a8d434adfb58266921221"
+    },
+    "tests/test_task_status_timestamp.py": {
+      "beforeLfSha256": "f6595221c4a14397bd0f97424d55b7e3b6f0941ad0ae0c3b576d7ce32baa6c31",
+      "afterLfSha256": "f6595221c4a14397bd0f97424d55b7e3b6f0941ad0ae0c3b576d7ce32baa6c31"
+    },
+    "tests/test_task_store_db_track.py": {
+      "beforeLfSha256": "5235c16c397789f336544f490bf347bbe78e3ab9cfd2a2f12fd13c564a8bea39",
+      "afterLfSha256": "5235c16c397789f336544f490bf347bbe78e3ab9cfd2a2f12fd13c564a8bea39"
+    },
+    "tests/test_task_store_db_track_on_foundation.py": {
+      "beforeLfSha256": "c73e610d46def03f2e48c34a23187e2009e23c508bde4c1ab2f105d7b1ac108b",
+      "afterLfSha256": "c73e610d46def03f2e48c34a23187e2009e23c508bde4c1ab2f105d7b1ac108b"
+    },
+    "tests/test_task_store_write_ordering.py": {
+      "beforeLfSha256": "0c4a21761edcfb09de7940f9e454cf040ac8e4def39d8186783518ced394ba55",
+      "afterLfSha256": "0c4a21761edcfb09de7940f9e454cf040ac8e4def39d8186783518ced394ba55"
+    },
+    "tests/test_todolist_seam.py": {
+      "beforeLfSha256": "4389633280cce7ec9a1e9f786f476b8fbf5fb5d986d5296590148f859612a2ee",
+      "afterLfSha256": "4389633280cce7ec9a1e9f786f476b8fbf5fb5d986d5296590148f859612a2ee"
+    },
+    "tests/test_trace_identity_propagation.py": {
+      "beforeLfSha256": "cf3b641cb44d89bf871a4bb2802c513bfa6036d4435642a22e15969ceafb4213",
+      "afterLfSha256": "cf3b641cb44d89bf871a4bb2802c513bfa6036d4435642a22e15969ceafb4213"
+    },
+    "tests/test_trajectory_blackbox_fixes.py": {
+      "beforeLfSha256": "f9b8ad2ad78714982e8635cb413af99744a5e5ae6fbe4ba039a1f927234a7f2c",
+      "afterLfSha256": "f9b8ad2ad78714982e8635cb413af99744a5e5ae6fbe4ba039a1f927234a7f2c"
+    },
+    "tests/test_trajectory_config.py": {
+      "beforeLfSha256": "f92c870f2cebe32f96ecc4ea7bbcf20521482f2068037611382689a2431f8743",
+      "afterLfSha256": "f92c870f2cebe32f96ecc4ea7bbcf20521482f2068037611382689a2431f8743"
+    },
+    "tests/test_trajectory_legacy_format.py": {
+      "beforeLfSha256": "4c82c6f6fbe9c5a8642c5f391b9c780edc092626b68aa5a29d196f78accec81d",
+      "afterLfSha256": "4c82c6f6fbe9c5a8642c5f391b9c780edc092626b68aa5a29d196f78accec81d"
+    },
+    "tests/test_trajectory_link_identity.py": {
+      "beforeLfSha256": "a3be07fcfdfa5cd649ab008600cfba14cd9a773c2f186401b63bf9d2541e83ff",
+      "afterLfSha256": "a3be07fcfdfa5cd649ab008600cfba14cd9a773c2f186401b63bf9d2541e83ff"
+    },
+    "tests/test_trajectory_link_runtree.py": {
+      "beforeLfSha256": "3687ee5ab4339ed63831adf9bc6154f1d7d856efc01ea51a21c95194bdd05c83",
+      "afterLfSha256": "3687ee5ab4339ed63831adf9bc6154f1d7d856efc01ea51a21c95194bdd05c83"
+    },
+    "tests/test_trajectory_link_store.py": {
+      "beforeLfSha256": "2e2d2fdc7843762956c50d0645a7fba50084600802d5ad1f5c9d618c287b66b3",
+      "afterLfSha256": "2e2d2fdc7843762956c50d0645a7fba50084600802d5ad1f5c9d618c287b66b3"
+    },
+    "tests/test_trajectory_middleware.py": {
+      "beforeLfSha256": "6b466dd1b0865b91dad62fa440ac2a7180a713c25883f01aeb589935e81079a5",
+      "afterLfSha256": "6b466dd1b0865b91dad62fa440ac2a7180a713c25883f01aeb589935e81079a5"
+    },
+    "tests/test_trajectory_provider.py": {
+      "beforeLfSha256": "d3ae96772bbd5b127b65f2b05aa7ffb896e227941d2be68be0ae12f9b272079d",
+      "afterLfSha256": "d3ae96772bbd5b127b65f2b05aa7ffb896e227941d2be68be0ae12f9b272079d"
+    },
+    "tests/test_trajectory_rail.py": {
+      "beforeLfSha256": "2b53a5e6d44d57a170e57c6edbf1139c1da23b07e22ee80893fb2f7c6518d7aa",
+      "afterLfSha256": "2b53a5e6d44d57a170e57c6edbf1139c1da23b07e22ee80893fb2f7c6518d7aa"
+    },
+    "tests/test_trajectory_review_fixes.py": {
+      "beforeLfSha256": "66208b2a6aa7459c93815b69e3c1c212a33a5f736abb43ebffe05ec46c054d17",
+      "afterLfSha256": "66208b2a6aa7459c93815b69e3c1c212a33a5f736abb43ebffe05ec46c054d17"
+    },
+    "tests/test_trajectory_review_round2.py": {
+      "beforeLfSha256": "9ceecc1a836ca22cafdda199223a181ffe7c82e92b77574c5fb9782c15a1fa35",
+      "afterLfSha256": "9ceecc1a836ca22cafdda199223a181ffe7c82e92b77574c5fb9782c15a1fa35"
+    },
+    "tests/test_ttl_reaches_the_task_store.py": {
+      "beforeLfSha256": "4bebbdfdc96b0cea3fceb9b431e377645f7052a3d490d2a872d1a1efdb5ed3fe",
+      "afterLfSha256": "4bebbdfdc96b0cea3fceb9b431e377645f7052a3d490d2a872d1a1efdb5ed3fe"
+    },
+    "tests/test_unexposed_methods.py": {
+      "beforeLfSha256": "3c9d1c667f6e7f23dff7d9275f9c6c208a587f640e77a24a3495419578c1f654",
+      "afterLfSha256": "3c9d1c667f6e7f23dff7d9275f9c6c208a587f640e77a24a3495419578c1f654"
+    },
+    "tests/test_versatile_adapter.py": {
+      "beforeLfSha256": "f277d075f82559d38376231e61f29922fa054584d12f3e12f99ba4c54840bbd5",
+      "afterLfSha256": "f277d075f82559d38376231e61f29922fa054584d12f3e12f99ba4c54840bbd5"
+    },
+    "tests/test_versatile_client_reuse.py": {
+      "beforeLfSha256": "792da7c10d0f2bd06188eaebd25356773ef69a2ac877cccecdd6f7595aa00968",
+      "afterLfSha256": "792da7c10d0f2bd06188eaebd25356773ef69a2ac877cccecdd6f7595aa00968"
+    },
+    "tests/test_versatile_end_heartbeat.py": {
+      "beforeLfSha256": "56b20a8a7b3d6d13c3ca052d069ff62e4031dc03fc9babd59ea8f0ee2cc7af74",
+      "afterLfSha256": "56b20a8a7b3d6d13c3ca052d069ff62e4031dc03fc9babd59ea8f0ee2cc7af74"
+    },
+    "tests/test_versatile_error_event_names.py": {
+      "beforeLfSha256": "6ec5b67482dedeb5108ceeafa62f90fbc7bc7f7603a21b35eab160f07a176134",
+      "afterLfSha256": "6ec5b67482dedeb5108ceeafa62f90fbc7bc7f7603a21b35eab160f07a176134"
+    },
+    "tests/test_versatile_http_status_no_url_leak.py": {
+      "beforeLfSha256": "36ea86ac856024e66106ef6735a1ccc8be59d68f3a10975a55e6851243cc6f0c",
+      "afterLfSha256": "36ea86ac856024e66106ef6735a1ccc8be59d68f3a10975a55e6851243cc6f0c"
+    },
+    "tests/test_versatile_non_dict_frame.py": {
+      "beforeLfSha256": "a5858917738101e0ddec43abedd75dd09602860c1e7befb842362fd0a4de6584",
+      "afterLfSha256": "a5858917738101e0ddec43abedd75dd09602860c1e7befb842362fd0a4de6584"
+    },
+    "tests/test_versatile_url_format_rejection.py": {
+      "beforeLfSha256": "7fc18d09edf4ffdfe978fe1a7a02ee0397e9c1d09aeadfdb8ca849298eaef708",
+      "afterLfSha256": "7fc18d09edf4ffdfe978fe1a7a02ee0397e9c1d09aeadfdb8ca849298eaef708"
+    },
+    "tests/test_versatile_url_template.py": {
+      "beforeLfSha256": "ba24d1420419a3d0d642c9fbeec7010c24c1a068944ec95ecade6853d3a1ddff",
+      "afterLfSha256": "ba24d1420419a3d0d642c9fbeec7010c24c1a068944ec95ecade6853d3a1ddff"
+    },
+    "tests/test_wait_windows.py": {
+      "beforeLfSha256": "dde8ce87aa8f50828f38ac7bb002c732eb2e24dc7f89f8ff411f2a629029ea33",
+      "afterLfSha256": "dde8ce87aa8f50828f38ac7bb002c732eb2e24dc7f89f8ff411f2a629029ea33"
+    },
+    "tests/test_waiting_registry_bounded.py": {
+      "beforeLfSha256": "38661f0154277a6fdf301d6259f26b8c0b893236d75ba3503cd4e0cf6ee8793b",
+      "afterLfSha256": "38661f0154277a6fdf301d6259f26b8c0b893236d75ba3503cd4e0cf6ee8793b"
+    },
+    "tests/test_waiting_survives_failure.py": {
+      "beforeLfSha256": "ebe09dfc469ed3ae10893e7fbdd817f8c0b25161a432b82c468b004e5fcc432a",
+      "afterLfSha256": "ebe09dfc469ed3ae10893e7fbdd817f8c0b25161a432b82c468b004e5fcc432a"
+    },
+    "tests/test_wire_value_normalization.py": {
+      "beforeLfSha256": "ff6ff7d1cbf3f1cf394a29ab7a600b0b64189a7a6f400b848b43c6c5db892ac8",
+      "afterLfSha256": "ff6ff7d1cbf3f1cf394a29ab7a600b0b64189a7a6f400b848b43c6c5db892ac8"
+    }
+  },
+  "packageInputs": {
+    "pyproject.toml": {
+      "path": "common/agent-runtime-ext-python/pyproject.toml",
+      "sha256Lf": "551a024068a4f6d7b3a7ad8ebb394a74558a284931d7561a8a88f159e7627846"
+    },
+    "README.md": {
+      "path": "common/agent-runtime-ext-python/README.md",
+      "sha256Lf": "dbf998a15d27701e81fc861dd4bad02820046a9ee0a62edbed91150ae74b1be5"
+    },
+    "LICENSE": {
+      "path": "LICENSE",
+      "sha256Lf": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  },
+  "supplyDeclaredReadme": true
+}

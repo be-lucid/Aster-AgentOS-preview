@@ -1,0 +1,10 @@
+CREATE TABLE federation_shared_schema(version TEXT PRIMARY KEY CHECK(version='federation-1/002'),ddl_digest TEXT NOT NULL);
+CREATE TABLE federation_shared_scopes(tenant_id TEXT NOT NULL,domain_id TEXT NOT NULL,scope_id TEXT NOT NULL,effect_scope TEXT NOT NULL,digest TEXT NOT NULL,body BLOB NOT NULL,PRIMARY KEY(tenant_id,domain_id,scope_id),UNIQUE(tenant_id,domain_id,effect_scope),FOREIGN KEY(tenant_id,domain_id) REFERENCES domain_state);
+CREATE TABLE federation_shared_claims(tenant_id TEXT NOT NULL,domain_id TEXT NOT NULL,action_id TEXT NOT NULL,scope_id TEXT NOT NULL,claim_id TEXT NOT NULL,fence INTEGER NOT NULL CHECK(fence>0),digest TEXT NOT NULL,body BLOB NOT NULL,PRIMARY KEY(tenant_id,domain_id,action_id),UNIQUE(tenant_id,domain_id,claim_id),FOREIGN KEY(tenant_id,domain_id,action_id) REFERENCES actions,FOREIGN KEY(tenant_id,domain_id,scope_id) REFERENCES federation_shared_scopes);
+CREATE TABLE federation_shared_observations(tenant_id TEXT NOT NULL,domain_id TEXT NOT NULL,proof_digest TEXT NOT NULL,action_id TEXT NOT NULL,result BLOB NOT NULL,PRIMARY KEY(tenant_id,domain_id,proof_digest),FOREIGN KEY(tenant_id,domain_id,action_id) REFERENCES actions);
+CREATE TRIGGER shared_scope_immutable BEFORE UPDATE ON federation_shared_scopes BEGIN SELECT RAISE(ABORT,'immutable declared shared scope'); END;
+CREATE TRIGGER shared_scope_retain BEFORE DELETE ON federation_shared_scopes BEGIN SELECT RAISE(ABORT,'retain declared shared scope'); END;
+CREATE TRIGGER shared_claim_immutable BEFORE UPDATE ON federation_shared_claims BEGIN SELECT RAISE(ABORT,'immutable original shared claim'); END;
+CREATE TRIGGER shared_claim_retain BEFORE DELETE ON federation_shared_claims BEGIN SELECT RAISE(ABORT,'retain original shared claim'); END;
+CREATE TRIGGER shared_observation_immutable BEFORE UPDATE ON federation_shared_observations BEGIN SELECT RAISE(ABORT,'immutable shared evidence'); END;
+CREATE TRIGGER shared_observation_retain BEFORE DELETE ON federation_shared_observations BEGIN SELECT RAISE(ABORT,'retain shared evidence'); END;

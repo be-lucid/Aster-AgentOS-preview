@@ -1,0 +1,389 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agentos:v40-reference:commands:1",
+  "title": "V40-REF-WIN1 extension command candidate",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "protocolVersion",
+    "schemaVersion",
+    "extensionId",
+    "requestId",
+    "targetRef",
+    "expectedVersions",
+    "payloadType",
+    "payload",
+    "payloadDigest",
+    "deadline"
+  ],
+  "properties": {
+    "protocolVersion": {"const":"agentos/1"},
+    "schemaVersion": {"const":"1"},
+    "extensionId": {"const":"v40-reference-1"},
+    "requestId": {"$ref":"#/$defs/Id"},
+    "targetRef": {"$ref":"#/$defs/Ref"},
+    "expectedVersions": {"type":"object"},
+    "payloadType": {
+      "enum": [
+        "AdoptReferenceFact",
+        "RecordVerificationResult",
+        "AdoptWorkOutcome",
+        "BeginManagedCut",
+        "AdoptCutWitness",
+        "AdoptContextWitness",
+        "ReserveServiceInference",
+        "QueryOriginalResult",
+        "AdmitAttempt",
+        "RecordAdaptiveRound",
+        "PrepareContinuation",
+        "CommitContinuation",
+        "ConfirmEnvironment",
+        "ActivateBinding"
+      ]
+    },
+    "payload": {"type":"object"},
+    "payloadDigest": {"allOf":[{"$ref":"#/$defs/Digest"},{"properties":{"kind":{"const":"COMMAND_PAYLOAD"}}}]},
+    "deadline": {"$ref":"#/$defs/Instant"},
+    "correlationRef": {"$ref":"#/$defs/Ref"}
+  },
+  "oneOf": [
+    {"$ref":"#/$defs/AdoptReferenceFact"},
+    {"$ref":"#/$defs/RecordVerificationResult"},
+    {"$ref":"#/$defs/AdoptWorkOutcome"},
+    {"$ref":"#/$defs/BeginManagedCut"},
+    {"$ref":"#/$defs/AdoptCutWitness"},
+    {"$ref":"#/$defs/AdoptContextWitness"},
+    {"$ref":"#/$defs/ReserveServiceInference"},
+    {"$ref":"#/$defs/QueryOriginalResult"},
+    {"$ref":"urn:agentos:v40-reference:enhanced-operations:1#/$defs/AdmitAttempt"},
+    {"$ref":"urn:agentos:v40-reference:enhanced-operations:1#/$defs/RecordAdaptiveRound"},
+    {"$ref":"urn:agentos:v40-reference:enhanced-operations:1#/$defs/PrepareContinuation"},
+    {"$ref":"urn:agentos:v40-reference:enhanced-operations:1#/$defs/CommitContinuation"},
+    {"$ref":"urn:agentos:v40-reference:enhanced-operations:1#/$defs/ConfirmEnvironment"},
+    {"$ref":"urn:agentos:v40-reference:enhanced-operations:1#/$defs/ActivateBinding"}
+  ],
+  "$defs": {
+    "Id": {"allOf":[{"$ref":"urn:agentos:phase1:commands:1#/$defs/Id"},{"not":{"pattern":"[^A-Za-z0-9._:-]"}}]},
+    "Qty": {"allOf":[{"$ref":"urn:agentos:phase1:commands:1#/$defs/Qty"},{"not":{"pattern":"[^0-9]"}}]},
+    "Instant": {"allOf":[{"$ref":"urn:agentos:phase1:commands:1#/$defs/Instant"},{"not":{"pattern":"[^0-9TZ:.-]"}}]},
+    "Ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tenantId", "authorityDomain", "objectId"],
+      "properties": {
+        "tenantId": {"$ref":"#/$defs/Id"},
+        "authorityDomain": {"$ref":"#/$defs/Id"},
+        "objectId": {"$ref":"#/$defs/Id"}
+      }
+    },
+    "Digest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "schemaVersion", "algorithm", "hex"],
+      "properties": {
+        "kind": {"type":"string","pattern":"^[A-Z][A-Z0-9_]{0,63}(?![\\s\\S])"},
+        "schemaVersion": {"const":"1"},
+        "algorithm": {"const":"SHA-256"},
+        "hex": {"type":"string","pattern":"^[0-9a-f]{64}(?![\\s\\S])"}
+      }
+    },
+    "Version": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ref", "revision"],
+      "properties": {"ref":{"$ref":"#/$defs/Ref"},"revision":{"$ref":"#/$defs/Qty"}}
+    },
+    "AdoptReferenceFact": {
+      "properties": {
+        "payloadType": {"const":"AdoptReferenceFact"},
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sourceRef",
+            "eventId",
+            "resourceRef",
+            "sourceVersion",
+            "observedAt",
+            "expiresAt",
+            "contentDigest",
+            "provenanceRef"
+          ],
+          "properties": {
+            "sourceRef": {"$ref":"#/$defs/Ref"},
+            "eventId": {"$ref":"#/$defs/Id"},
+            "resourceRef": {"$ref":"#/$defs/Ref"},
+            "sourceVersion": {"$ref":"#/$defs/Qty"},
+            "observedAt": {"$ref":"#/$defs/Instant"},
+            "expiresAt": {"$ref":"#/$defs/Instant"},
+            "contentDigest": {"$ref":"#/$defs/Digest"},
+            "provenanceRef": {"$ref":"#/$defs/Ref"}
+          }
+        },
+        "expectedVersions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["domain", "source"],
+          "properties": {"domain":{"$ref":"#/$defs/Version"},"source":{"$ref":"#/$defs/Version"}}
+        }
+      }
+    },
+    "RecordVerificationResult": {
+      "properties": {
+        "payloadType": {"const":"RecordVerificationResult"},
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "obligationRef",
+            "targetDigest",
+            "specVersion",
+            "verifierVersion",
+            "environmentDigest",
+            "evidenceRefs",
+            "verdict",
+            "validUntil"
+          ],
+          "properties": {
+            "obligationRef": {"$ref":"#/$defs/Ref"},
+            "targetDigest": {"$ref":"#/$defs/Digest"},
+            "specVersion": {"$ref":"#/$defs/Id"},
+            "verifierVersion": {"$ref":"#/$defs/Id"},
+            "environmentDigest": {"$ref":"#/$defs/Digest"},
+            "evidenceRefs": {"type":"array","items":{"$ref":"#/$defs/Ref"},"minItems":0,"maxItems":128,"uniqueItems":true},
+            "verdict": {"enum":["PASS","FAIL","UNKNOWN"]},
+            "validUntil": {"$ref":"#/$defs/Instant"}
+          },
+          "allOf": [
+            {
+              "if": {"properties":{"verdict":{"const":"PASS"}}},
+              "then": {"properties":{"evidenceRefs":{"minItems":1}}}
+            }
+          ]
+        },
+        "expectedVersions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["domain", "work", "criteria"],
+          "properties": {
+            "domain": {"$ref":"#/$defs/Version"},
+            "work": {"$ref":"#/$defs/Version"},
+            "criteria": {"$ref":"#/$defs/Version"}
+          }
+        }
+      }
+    },
+    "AdoptWorkOutcome": {
+      "properties": {
+        "payloadType": {"const":"AdoptWorkOutcome"},
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "handoffId",
+            "producerWorkRef",
+            "artifactRef",
+            "artifactDigest",
+            "verificationRefs",
+            "dependencyRef",
+            "useScope",
+            "expiresAt"
+          ],
+          "properties": {
+            "handoffId": {"$ref":"#/$defs/Id"},
+            "producerWorkRef": {"$ref":"#/$defs/Ref"},
+            "artifactRef": {"$ref":"#/$defs/Ref"},
+            "artifactDigest": {"allOf":[{"$ref":"#/$defs/Digest"},{"properties":{"kind":{"const":"ARTIFACT_CONTENT"}}}]},
+            "verificationRefs": {"type":"array","items":{"$ref":"#/$defs/Ref"},"minItems":0,"maxItems":128,"uniqueItems":true},
+            "dependencyRef": {"$ref":"#/$defs/Ref"},
+            "useScope": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["allowedRefs", "purposes"],
+              "properties": {
+                "allowedRefs": {"type":"array","items":{"$ref":"#/$defs/Ref"},"minItems":1,"maxItems":128,"uniqueItems":true},
+                "purposes": {"type":"array","items":{"$ref":"#/$defs/Id"},"minItems":1,"maxItems":128,"uniqueItems":true}
+              }
+            },
+            "expiresAt": {"$ref":"#/$defs/Instant"}
+          }
+        },
+        "expectedVersions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["domain", "work", "contract", "criteria"],
+          "properties": {
+            "domain": {"$ref":"#/$defs/Version"},
+            "work": {"$ref":"#/$defs/Version"},
+            "contract": {"$ref":"#/$defs/Version"},
+            "criteria": {"$ref":"#/$defs/Version"}
+          }
+        }
+      }
+    },
+    "BeginManagedCut": {
+      "properties": {
+        "payloadType": {"const":"BeginManagedCut"},
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["controlReason", "causeRef"],
+          "properties": {
+            "controlReason": {"enum":["PLAN_SWITCH","REVOKE","CANCEL","CLOSE","DRAIN","DEPENDENCY_INVALIDATED"]},
+            "causeRef": {"$ref":"#/$defs/Ref"},
+            "candidatePlanRef": {"$ref":"#/$defs/Ref"}
+          }
+        },
+        "expectedVersions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["domain", "work", "control"],
+          "properties": {
+            "domain": {"$ref":"#/$defs/Version"},
+            "work": {"$ref":"#/$defs/Version"},
+            "control": {"$ref":"#/$defs/Version"},
+            "contract": {"$ref":"#/$defs/Version"},
+            "plan": {"$ref":"#/$defs/Version"}
+          }
+        }
+      },
+      "if": {"properties":{"payload":{"properties":{"controlReason":{"const":"PLAN_SWITCH"}}}}},
+      "then": {
+        "properties": {"payload":{"required":["candidatePlanRef"]},"expectedVersions":{"required":["contract","plan"]}}
+      },
+      "else": {
+        "properties": {
+          "payload": {"not":{"required":["candidatePlanRef"]}},
+          "expectedVersions": {"not":{"anyOf":[{"required":["contract"]},{"required":["plan"]}]}}
+        }
+      }
+    },
+    "AdoptCutWitness": {
+      "properties": {
+        "payloadType": {"const":"AdoptCutWitness"},
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "cutId",
+            "egressRef",
+            "installRef",
+            "coverageDigest",
+            "installedEpoch",
+            "senderFence",
+            "journalWatermark",
+            "witnessRef"
+          ],
+          "properties": {
+            "cutId": {"$ref":"#/$defs/Id"},
+            "egressRef": {"$ref":"#/$defs/Ref"},
+            "installRef": {"$ref":"#/$defs/Ref"},
+            "coverageDigest": {"$ref":"#/$defs/Digest"},
+            "installedEpoch": {"$ref":"#/$defs/Qty"},
+            "senderFence": {"$ref":"#/$defs/Qty"},
+            "journalWatermark": {"$ref":"#/$defs/Qty"},
+            "witnessRef": {"$ref":"#/$defs/Ref"}
+          }
+        },
+        "expectedVersions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["domain", "cut", "egress"],
+          "properties": {
+            "domain": {"$ref":"#/$defs/Version"},
+            "cut": {"$ref":"#/$defs/Version"},
+            "egress": {"$ref":"#/$defs/Version"}
+          }
+        }
+      }
+    },
+    "AdoptContextWitness": {
+      "properties": {
+        "payloadType": {"const":"AdoptContextWitness"},
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["controlRef", "bindingRef", "contextEpoch", "boundaryKind", "coverageDigest", "witnessRef"],
+          "properties": {
+            "controlRef": {"$ref":"#/$defs/Ref"},
+            "bindingRef": {"$ref":"#/$defs/Ref"},
+            "contextEpoch": {"$ref":"#/$defs/Qty"},
+            "boundaryKind": {"$ref":"#/$defs/Id"},
+            "coverageDigest": {"$ref":"#/$defs/Digest"},
+            "witnessRef": {"$ref":"#/$defs/Ref"}
+          }
+        },
+        "expectedVersions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["domain", "control", "binding"],
+          "properties": {
+            "domain": {"$ref":"#/$defs/Version"},
+            "control": {"$ref":"#/$defs/Version"},
+            "binding": {"$ref":"#/$defs/Version"}
+          }
+        }
+      }
+    },
+    "ReserveServiceInference": {
+      "properties": {
+        "payloadType": {"const":"ReserveServiceInference"},
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "role",
+            "purpose",
+            "stepRef",
+            "inputDigest",
+            "materialRefs",
+            "policyVersion",
+            "budgetRef",
+            "maxUnits",
+            "maxDurationMs"
+          ],
+          "properties": {
+            "role": {"$ref":"#/$defs/Id"},
+            "purpose": {"$ref":"#/$defs/Id"},
+            "stepRef": {"$ref":"#/$defs/Ref"},
+            "inputDigest": {"$ref":"#/$defs/Digest"},
+            "materialRefs": {"type":"array","items":{"$ref":"#/$defs/Ref"},"minItems":0,"maxItems":128,"uniqueItems":true},
+            "policyVersion": {"$ref":"#/$defs/Id"},
+            "budgetRef": {"$ref":"#/$defs/Ref"},
+            "maxUnits": {"$ref":"#/$defs/Qty"},
+            "maxDurationMs": {"allOf":[{"$ref":"#/$defs/Qty"},{"not":{"const":"0"}}]}
+          }
+        },
+        "expectedVersions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["domain", "work", "contract", "context"],
+          "properties": {
+            "domain": {"$ref":"#/$defs/Version"},
+            "work": {"$ref":"#/$defs/Version"},
+            "contract": {"$ref":"#/$defs/Version"},
+            "context": {"$ref":"#/$defs/Version"},
+            "coordination": {"$ref":"#/$defs/Version"},
+            "criteria": {"$ref":"#/$defs/Version"}
+          }
+        }
+      }
+    },
+    "QueryOriginalResult": {
+      "properties": {
+        "payloadType": {"const":"QueryOriginalResult"},
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["originalClientRef", "originalRequestId", "originalTargetRef"],
+          "properties": {
+            "originalClientRef": {"$ref":"#/$defs/Ref"},
+            "originalRequestId": {"$ref":"#/$defs/Id"},
+            "originalTargetRef": {"$ref":"#/$defs/Ref"}
+          }
+        },
+        "expectedVersions": {"type":"object","additionalProperties":false,"required":[],"properties":{}}
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "status": "LOCAL_PATCHES_LICENSE_AND_COMPATIBILITY_REVIEW_PENDING",
+  "baselineManifestSha256": "9c791779edff140c1d93a8e0e72fd823ddbc4595064501d85380f8cb07d422e8",
+  "agentscopeWheelSha256": "9b602aebc76d349425193469f2c4dd413d2bff837a4d22b27cac57653349877a",
+  "patches": [
+    {
+      "engine": "openjiuwen",
+      "target": "openjiuwen/agent_teams/__init__.py",
+      "beforeSha256": "0fcfc0423827434764451bfd9558861a060210aa68f042e842f81ce06733fb46",
+      "afterSha256": "e8f5d3e4cdd6cb0c1d9f8cbf8ad4250e536607782fa5fc507f6aee9e0b3831e7",
+      "patch": "adapters/sdk-patches/openjiuwen-openjiuwen-agent_teams-init.patch",
+      "patchSha256": "0820305add760979807bbd9ec3caac18bf0fbf52f30a025d3de503bb42fc3d1c",
+      "c67ImageMember": ".tools/native-worker/ce9ab55a8d910180d2d9c50acb164c881de3ba722b632aeeaa50b631209a6af4/packages/openjiuwen/agent_teams/__init__.py"
+    },
+    {
+      "engine": "openjiuwen",
+      "target": "openjiuwen/agent_teams/runtime/__init__.py",
+      "beforeSha256": "fa2f77d7b43c081e5a4f6f66334187b96f1c112028a2d1df216ac2e332f0a32c",
+      "afterSha256": "364534e4b2242d16910731e428d2b023daa92582f095fc04f7e6a0695292f238",
+      "patch": "adapters/sdk-patches/openjiuwen-openjiuwen-agent_teams-runtime-init.patch",
+      "patchSha256": "dbc4f8393fd3f24b972bed27e7640bd47b496da5513f01aa1324c404f4007a5e",
+      "c67ImageMember": ".tools/native-worker/ce9ab55a8d910180d2d9c50acb164c881de3ba722b632aeeaa50b631209a6af4/packages/openjiuwen/agent_teams/runtime/__init__.py"
+    },
+    {
+      "engine": "agentscope",
+      "target": "agentscope/agent/__init__.py",
+      "beforeSha256": "3dc8dc0e40e6f27ef04118a7bf5f78a9f89bacb827db3fbb0a27bca1c98cea35",
+      "afterSha256": "c3b9e0b5475bc701b2837c6dbeabaa9f4f5108b8b2ae2b307d8bb8d4d6d18324",
+      "patch": "adapters/sdk-patches/agentscope-agentscope-agent-init.patch",
+      "patchSha256": "215ba9c21467ba604230cca9dae78f2c4f4dbbdc70e9d426d560de647294e680",
+      "c67ImageMember": ".tools/agentscope-images/73f9b6117ff1a3889e773835f16e0ad2c9679348778ffc6640abd4e7ec2afcb8/packages/agentscope/agent/__init__.py"
+    },
+    {
+      "engine": "agentscope",
+      "target": "agentscope/model/__init__.py",
+      "beforeSha256": "89b86f856aa58b0a59743e2b3f88b9348a94ef04e2fbe42477f28fd15d3204f7",
+      "afterSha256": "b166f46395c625133978b8bb1d9499226e1c3980341c03cb2559161fb11dc80d",
+      "patch": "adapters/sdk-patches/agentscope-agentscope-model-init.patch",
+      "patchSha256": "d1fd8ddd43807e313546f787c15ec3bbcdca98a36a453b97bd07e6b56b817cf8",
+      "c67ImageMember": ".tools/agentscope-images/73f9b6117ff1a3889e773835f16e0ad2c9679348778ffc6640abd4e7ec2afcb8/packages/agentscope/model/__init__.py"
+    },
+    {
+      "engine": "agentscope",
+      "target": "agentscope/formatter/__init__.py",
+      "beforeSha256": "7a7802f3fc9ea724e010e96564060ea8304f7c298d8815a808a7ce184b48eb3f",
+      "afterSha256": "4d89f7d34d2ee086deed1645cb3de71d844c58f2620b4463a95e475071d648fe",
+      "patch": "adapters/sdk-patches/agentscope-agentscope-formatter-init.patch",
+      "patchSha256": "ad39c0add1a7e6dc4a9b13cf81f21f6056ae64c9b2c87e1b760c96c220168e37",
+      "c67ImageMember": ".tools/agentscope-images/73f9b6117ff1a3889e773835f16e0ad2c9679348778ffc6640abd4e7ec2afcb8/packages/agentscope/formatter/__init__.py"
+    },
+    {
+      "engine": "agentscope",
+      "target": "agentscope/credential/__init__.py",
+      "beforeSha256": "8913c475f6176a0fb50afcbabaa9e0c87fb9c18163a185f55d4abb41ba9a5a06",
+      "afterSha256": "1ece89e1bbdefae86dd401afd9b8b914f15b23d276156b916fc3dea67dc61a6a",
+      "patch": "adapters/sdk-patches/agentscope-agentscope-credential-init.patch",
+      "patchSha256": "d96baf0bf91c4c42a5a9c10cc1aa60967b11b7e4d93ce4908677f4e7edd3706c",
+      "c67ImageMember": ".tools/agentscope-images/73f9b6117ff1a3889e773835f16e0ad2c9679348778ffc6640abd4e7ec2afcb8/packages/agentscope/credential/__init__.py"
+    },
+    {
+      "engine": "agentscope",
+      "target": "agentscope/tool/__init__.py",
+      "beforeSha256": "967ea9079f2a123f7773c238e0c71ca59e2d3d3f0389635945df1f35c653efed",
+      "afterSha256": "0b1865dd305836fe0dc39d44bfdc1763400caef93ef389d74b085f19bdc8e128",
+      "patch": "adapters/sdk-patches/agentscope-agentscope-tool-init.patch",
+      "patchSha256": "c154bb418ab1797bfa850ed9f82c4fa57ab579333553a843dbf59a3d6f1a134e",
+      "c67ImageMember": ".tools/agentscope-images/73f9b6117ff1a3889e773835f16e0ad2c9679348778ffc6640abd4e7ec2afcb8/packages/agentscope/tool/__init__.py"
+    }
+  ],
+  "localVerification": "PASS_PATCH_APPLICATION_AND_C67_BYTES_ONLY_NOT_SDK_RUNTIME"
+}

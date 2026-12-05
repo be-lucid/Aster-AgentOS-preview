@@ -1,0 +1,13 @@
+{
+  "scope": "RPLUS_INDEPENDENT_VERIFICATION_SYNTHETIC_HOLDOUT",
+  "comparison": ["fixed", "compare"],
+  "armLabels": {"fixed": "rank_v1", "compare": "rank_with_verification_reserve"},
+  "scenarioSeed": 762113,
+  "resampleSeed": 791506,
+  "bootstrapDraws": 2000,
+  "minimumGainPercentagePoints": 10,
+  "pairsPerStratum": 12,
+  "strata": ["undisputed", "dispute-immediate", "dispute-delayed", "dispute-unavailable"],
+  "acceptance": "With visible disagreement, resolving the gap requires a direct observation from an independent source group. An unknown reply retains the original exposure and ends autonomous exploration.",
+  "interpretation": "Descriptive synthetic holdout of catalog coverage and explicit disagreements. No actual source or business-value qualification."
+}

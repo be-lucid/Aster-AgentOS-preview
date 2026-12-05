@@ -1,0 +1,55 @@
+{
+  "version": "agentos-adapter-installation/1",
+  "engines": {
+    "openjiuwen/python": {
+      "files": {
+        "worker_boot.py": "ee5098c7f7b4430f46995543e723161649fd0d0135aa77ffdad4c996c3c61085",
+        "worker_boundary_probes.py": "98c6ec2248a3f91006b071c7268ec822cb7b9f5a57175ff37a0dee6a78dd82d4",
+        "agentos_contracts.py": "11d17fa454d59bdbe59375d947de92918f692e57b095cf8342b239e1d9994109",
+        "adapter_v40.py": "1ab0a01484881d590bda97f80db61e672a1833e0a79395c3fdca9e81046401de",
+        "worker_startup_timing.py": "40a052ee1ab488ec798edb021280ca51b334d768fad64c5045c41d6754df3a48",
+        "worker_tempdir.py": "da7d1242b9ab15cceb1962242458eff18b131519acebdac946c7b0a69c129a3e",
+        "delivery_workflow.py": "5eba6b2a167af0c063b09fd31b67a07437e6ed14e6f182a62da3097c53d82960",
+        "purchase_workflow.py": "bd1aaa50460ab34b27e312d8fefc8555bfd063e42b95d43e590155947876e503"
+      },
+      "digest": "018c421e1e360aad123179bbef00c4261b56b5d07700b574d396f580dfa5e660",
+      "relativePath": "adapter/018c421e1e360aad123179bbef00c4261b56b5d07700b574d396f580dfa5e660",
+      "sources": [
+        "runtime/worker_boot.py",
+        "runtime/worker_boundary_probes.py",
+        "clients/python/agentos_contracts.py",
+        "runtime/adapter_v40.py",
+        "runtime/worker_startup_timing.py",
+        "runtime/worker_tempdir.py",
+        "runtime/delivery_workflow.py",
+        "runtime/purchase_workflow.py"
+      ]
+    },
+    "agentscope/python": {
+      "files": {
+        "worker_boot.py": "ee5098c7f7b4430f46995543e723161649fd0d0135aa77ffdad4c996c3c61085",
+        "worker_boundary_probes.py": "98c6ec2248a3f91006b071c7268ec822cb7b9f5a57175ff37a0dee6a78dd82d4",
+        "agentos_contracts.py": "11d17fa454d59bdbe59375d947de92918f692e57b095cf8342b239e1d9994109",
+        "adapter_v40.py": "1ab0a01484881d590bda97f80db61e672a1833e0a79395c3fdca9e81046401de",
+        "worker_startup_timing.py": "40a052ee1ab488ec798edb021280ca51b334d768fad64c5045c41d6754df3a48",
+        "worker_tempdir.py": "da7d1242b9ab15cceb1962242458eff18b131519acebdac946c7b0a69c129a3e",
+        "agentscope_worker.py": "f8662038b07ed9707d2883d0248544f1f6ed0ab07dc7585bf95616a08de3311a",
+        "delivery_agents.py": "37e0834a773a3764af096209b25c48f9215bada740abbba210eebe1118077053",
+        "agentscope_original_disposition.py": "a662ab5cb09d84dcc271e1403c28c7d729921f109b52501852bb86940fb9083c"
+      },
+      "digest": "f09b8cf1570a26cdf6a4d312b86b3d982ba0497be209f1c9c004431300bad11c",
+      "relativePath": "adapter/f09b8cf1570a26cdf6a4d312b86b3d982ba0497be209f1c9c004431300bad11c",
+      "sources": [
+        "runtime/worker_boot.py",
+        "runtime/worker_boundary_probes.py",
+        "clients/python/agentos_contracts.py",
+        "runtime/adapter_v40.py",
+        "runtime/worker_startup_timing.py",
+        "runtime/worker_tempdir.py",
+        "runtime/agentscope_worker.py",
+        "runtime/delivery_agents.py",
+        "runtime/agentscope_original_disposition.py"
+      ]
+    }
+  }
+}

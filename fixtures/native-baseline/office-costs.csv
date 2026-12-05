@@ -1,0 +1,4 @@
+category,amount_minor,currency
+paper,12,TEST_CNY_FEN
+supplies,18,TEST_CNY_FEN
+delivery,30,TEST_CNY_FEN

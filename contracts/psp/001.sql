@@ -1,0 +1,16 @@
+CREATE TABLE psp_storage_schema(id INTEGER PRIMARY KEY CHECK(id=1),version TEXT NOT NULL,ddl_digest TEXT NOT NULL);
+CREATE TABLE psp_authority_heads(authority_ref TEXT PRIMARY KEY,epoch TEXT NOT NULL,watermark TEXT NOT NULL,body BLOB NOT NULL);
+CREATE TABLE psp_host_config_heads(tenant_id TEXT NOT NULL,domain_id TEXT NOT NULL,revision INTEGER NOT NULL CHECK(revision>=1),digest TEXT NOT NULL CHECK(length(digest)=64 AND digest NOT GLOB '*[^0-9a-f]*'),PRIMARY KEY(tenant_id,domain_id),FOREIGN KEY(tenant_id,domain_id) REFERENCES domain_state);
+CREATE TRIGGER psp_host_config_delete BEFORE DELETE ON psp_host_config_heads BEGIN SELECT RAISE(ABORT,'PSP_HOST_CONFIG_HEAD_PROTECTED'); END;
+CREATE TRIGGER psp_host_config_insert BEFORE INSERT ON psp_host_config_heads WHEN EXISTS(SELECT 1 FROM psp_host_config_heads WHERE tenant_id=NEW.tenant_id AND domain_id=NEW.domain_id) BEGIN SELECT RAISE(ABORT,'PSP_HOST_CONFIG_HEAD_PROTECTED'); END;
+CREATE TRIGGER psp_host_config_update BEFORE UPDATE ON psp_host_config_heads WHEN NEW.tenant_id!=OLD.tenant_id OR NEW.domain_id!=OLD.domain_id OR NEW.revision!=OLD.revision+1 BEGIN SELECT RAISE(ABORT,'PSP_HOST_CONFIG_HEAD_PROTECTED'); END;
+CREATE TABLE psp_decision_receipts(tenant_id TEXT NOT NULL,domain_id TEXT NOT NULL,logical_client_id TEXT NOT NULL,request_id TEXT NOT NULL,command_fingerprint TEXT NOT NULL,decision_digest TEXT NOT NULL,body BLOB NOT NULL,PRIMARY KEY(tenant_id,domain_id,logical_client_id,request_id));
+CREATE TRIGGER psp_storage_floor_update BEFORE UPDATE ON hetero_schema BEGIN SELECT RAISE(ABORT,'PSP_STORAGE_FLOOR_PROTECTED'); END;
+CREATE TRIGGER psp_storage_floor_delete BEFORE DELETE ON hetero_schema BEGIN SELECT RAISE(ABORT,'PSP_STORAGE_FLOOR_PROTECTED'); END;
+CREATE TRIGGER psp_storage_floor_insert BEFORE INSERT ON hetero_schema BEGIN SELECT RAISE(ABORT,'PSP_STORAGE_FLOOR_PROTECTED'); END;
+CREATE TRIGGER psp_storage_schema_update BEFORE UPDATE ON psp_storage_schema BEGIN SELECT RAISE(ABORT,'PSP_STORAGE_SCHEMA_PROTECTED'); END;
+CREATE TRIGGER psp_storage_schema_delete BEFORE DELETE ON psp_storage_schema BEGIN SELECT RAISE(ABORT,'PSP_STORAGE_SCHEMA_PROTECTED'); END;
+CREATE TRIGGER psp_storage_schema_insert BEFORE INSERT ON psp_storage_schema WHEN EXISTS(SELECT 1 FROM psp_storage_schema) BEGIN SELECT RAISE(ABORT,'PSP_STORAGE_SCHEMA_PROTECTED'); END;
+CREATE TRIGGER psp_decision_receipt_update BEFORE UPDATE ON psp_decision_receipts BEGIN SELECT RAISE(ABORT,'PSP_DECISION_RECEIPT_IMMUTABLE'); END;
+CREATE TRIGGER psp_decision_receipt_delete BEFORE DELETE ON psp_decision_receipts BEGIN SELECT RAISE(ABORT,'PSP_DECISION_RECEIPT_IMMUTABLE'); END;
+CREATE TRIGGER psp_decision_receipt_insert BEFORE INSERT ON psp_decision_receipts WHEN EXISTS(SELECT 1 FROM psp_decision_receipts WHERE tenant_id=NEW.tenant_id AND domain_id=NEW.domain_id AND logical_client_id=NEW.logical_client_id AND request_id=NEW.request_id) BEGIN SELECT RAISE(ABORT,'PSP_DECISION_RECEIPT_IMMUTABLE'); END;

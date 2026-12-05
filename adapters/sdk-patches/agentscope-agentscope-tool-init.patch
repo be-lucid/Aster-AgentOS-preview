@@ -1,0 +1,84 @@
+--- a/agentscope/tool/__init__.py
++++ b/agentscope/tool/__init__.py
+@@ -1,70 +1,11 @@
+-# -*- coding: utf-8 -*-
+-"""The tool module in agentscope."""
+-
+-from ._types import ToolChoice, Function, RegisteredTool
+-from ._response import ToolResponse, ToolChunk
+-from ._toolkit import Toolkit
+-from ._base import ToolBase, ParamsBase, ToolMiddlewareBase
+-from ._adapters import MCPTool, FunctionTool
+-from ._builtin import (
+-    AskUser,
+-    AskUserAnswer,
+-    AskUserMetadata,
+-    AskUserParams,
+-    ResetTools,
+-    Bash,
+-    PowerShell,
+-    Edit,
+-    Glob,
+-    Grep,
+-    Read,
+-    Write,
+-    BackendBase,
+-    DirEntry,
+-    ExecResult,
+-    LocalBackend,
+-)
+-from ._task import (
+-    TaskUpdate,
+-    TaskGet,
+-    TaskList,
+-    TaskCreate,
+-)
+-from ._tool_group import ToolGroup
+-
+-__all__ = [
+-    "AskUser",
+-    "AskUserAnswer",
+-    "AskUserMetadata",
+-    "AskUserParams",
+-    # Basic tool related types and functions
+-    "ToolChoice",
+-    "Function",
+-    "ToolBase",
+-    "ParamsBase",
+-    "ToolMiddlewareBase",
+-    "MCPTool",
+-    "FunctionTool",
+-    "ToolGroup",
+-    "Toolkit",
+-    "ToolChunk",
+-    "ToolResponse",
+-    "RegisteredTool",
+-    # Builtin tools
+-    "BackendBase",
+-    "LocalBackend",
+-    "DirEntry",
+-    "ExecResult",
+-    "ResetTools",
+-    "Bash",
+-    "PowerShell",
+-    "Edit",
+-    "Glob",
+-    "Grep",
+-    "Read",
+-    "Write",
+-    "TaskUpdate",
+-    "TaskGet",
+-    "TaskList",
+-    "TaskCreate",
+-]
++"""Lazy forwarding of the original SDK namespace; class implementations are unchanged."""
++from importlib import import_module as _import_module
++_EXPORTS = {'ToolChoice': ('._types', 'ToolChoice'), 'Function': ('._types', 'Function'), 'RegisteredTool': ('._types', 'RegisteredTool'), 'ToolResponse': ('._response', 'ToolResponse'), 'ToolChunk': ('._response', 'ToolChunk'), 'Toolkit': ('._toolkit', 'Toolkit'), 'ToolBase': ('._base', 'ToolBase'), 'ParamsBase': ('._base', 'ParamsBase'), 'ToolMiddlewareBase': ('._base', 'ToolMiddlewareBase'), 'MCPTool': ('._adapters', 'MCPTool'), 'FunctionTool': ('._adapters', 'FunctionTool'), 'AskUser': ('._builtin', 'AskUser'), 'AskUserAnswer': ('._builtin', 'AskUserAnswer'), 'AskUserMetadata': ('._builtin', 'AskUserMetadata'), 'AskUserParams': ('._builtin', 'AskUserParams'), 'ResetTools': ('._builtin', 'ResetTools'), 'Bash': ('._builtin', 'Bash'), 'PowerShell': ('._builtin', 'PowerShell'), 'Edit': ('._builtin', 'Edit'), 'Glob': ('._builtin', 'Glob'), 'Grep': ('._builtin', 'Grep'), 'Read': ('._builtin', 'Read'), 'Write': ('._builtin', 'Write'), 'BackendBase': ('._builtin', 'BackendBase'), 'DirEntry': ('._builtin', 'DirEntry'), 'ExecResult': ('._builtin', 'ExecResult'), 'LocalBackend': ('._builtin', 'LocalBackend'), 'TaskUpdate': ('._task', 'TaskUpdate'), 'TaskGet': ('._task', 'TaskGet'), 'TaskList': ('._task', 'TaskList'), 'TaskCreate': ('._task', 'TaskCreate'), 'ToolGroup': ('._tool_group', 'ToolGroup')}
++__all__ = ['AskUser', 'AskUserAnswer', 'AskUserMetadata', 'AskUserParams', 'ToolChoice', 'Function', 'ToolBase', 'ParamsBase', 'ToolMiddlewareBase', 'MCPTool', 'FunctionTool', 'ToolGroup', 'Toolkit', 'ToolChunk', 'ToolResponse', 'RegisteredTool', 'BackendBase', 'LocalBackend', 'DirEntry', 'ExecResult', 'ResetTools', 'Bash', 'PowerShell', 'Edit', 'Glob', 'Grep', 'Read', 'Write', 'TaskUpdate', 'TaskGet', 'TaskList', 'TaskCreate']
++def __getattr__(name):
++    target=_EXPORTS.get(name)
++    if target is None:raise AttributeError("module %r has no attribute %r" % (__name__,name))
++    value=getattr(_import_module(target[0],__name__),target[1])
++    globals()[name]=value
++    return value
++def __dir__():return sorted(set(globals())|set(__all__))

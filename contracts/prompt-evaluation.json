@@ -1,0 +1,26 @@
+{
+  "profile": {
+    "id": "risk-prompt-scripted/1",
+    "runtime": "openjiuwen",
+    "model": "scripted-fixture",
+    "scope": "risk-review/1",
+    "skillSlot": "NONE",
+    "mode": "DEVELOPMENT"
+  },
+  "hostedProfile": {
+    "id": "risk-prompt-hosted-scripted/1",
+    "runtime": "openjiuwen/python",
+    "model": "scripted-fixture",
+    "scope": "risk-review/1",
+    "skillSlot": "NONE",
+    "mode": "HOSTED_TRIAL"
+  },
+  "protocol": {
+    "id": "risk-prompt-paired-development/1",
+    "outcomes": ["QUALIFIED", "FAILED", "TIMEOUT", "CANCELLED", "UNKNOWN", "MISSING_EVIDENCE"],
+    "costUnit": "TEST_UNITS",
+    "pairedArms": ["base", "candidate"],
+    "purpose": "risk-prompt-evaluation",
+    "ceiling": "DEV_BOUNDED"
+  }
+}

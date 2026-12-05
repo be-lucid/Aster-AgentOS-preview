@@ -1,0 +1,136 @@
+{
+  "extensionId": "federation-1",
+  "commands": [
+    {
+      "id": "F01",
+      "name": "RegisterFederationPeer",
+      "permission": "federation.peer.register",
+      "cas": [
+        "peerHead"
+      ]
+    },
+    {
+      "id": "F02",
+      "name": "OfferDelegation",
+      "permission": "delegation.offer",
+      "cas": [
+        "parent",
+        "contract",
+        "allocation",
+        "dispositionAllocation",
+        "peerHead"
+      ]
+    },
+    {
+      "id": "F03",
+      "name": "PrepareDelegation",
+      "permission": "delegation.prepare",
+      "cas": [
+        "inbox",
+        "peerHead",
+        "dispositionAllocation"
+      ]
+    },
+    {
+      "id": "F04",
+      "name": "GrantDelegation",
+      "permission": "delegation.grant",
+      "cas": [
+        "delegation",
+        "parent",
+        "peerHead"
+      ]
+    },
+    {
+      "id": "F05",
+      "name": "ActivateDelegation",
+      "permission": "delegation.activate",
+      "cas": [
+        "delegation",
+        "peerHead"
+      ]
+    },
+    {
+      "id": "F06",
+      "name": "RequestDelegationStop",
+      "permission": "delegation.stop",
+      "cas": [
+        "delegation"
+      ]
+    },
+    {
+      "id": "F07",
+      "name": "ApplyDelegationStop",
+      "permission": "delegation.stop.apply",
+      "cas": [
+        "inbox",
+        "peerHead"
+      ]
+    },
+    {
+      "id": "F08",
+      "name": "RecordDelegationEvidence",
+      "permission": "delegation.evidence",
+      "cas": [
+        "delegation",
+        "peerHead"
+      ]
+    },
+    {
+      "id": "F09",
+      "name": "FreezeDelegationSlice",
+      "permission": "delegation.freeze",
+      "cas": [
+        "delegation"
+      ]
+    },
+    {
+      "id": "F10",
+      "name": "SealDelegationSettlement",
+      "permission": "delegation.settle.seal",
+      "cas": [
+        "delegation"
+      ]
+    },
+    {
+      "id": "F11",
+      "name": "ApplyDelegationSettlement",
+      "permission": "delegation.settle.apply",
+      "cas": [
+        "delegation",
+        "peerHead"
+      ]
+    },
+    {
+      "id": "F12",
+      "name": "QueryDelegationOriginal",
+      "permission": "delegation.query",
+      "cas": [
+        "delegation",
+        "allocation"
+      ]
+    }
+  ],
+  "recordTypes": [
+    "ResultPackage",
+    "PeerQualification",
+    "SliceFreeze",
+    "SettlementAppliedReceipt",
+    "SharedClaimReceipt",
+    "SourceGateProof",
+    "FederationRecoveryProof",
+    "PeerProfile",
+    "DelegationContract",
+    "PreparedReceipt",
+    "DelegationGrant",
+    "ActivationReceipt",
+    "DelegationStop",
+    "StopAppliedReceipt",
+    "DelegationEvidence",
+    "DelegationSettlement"
+  ],
+  "waitConditions": [
+    "DELEGATION_STATUS",
+    "DELEGATION_RESULT"
+  ]
+}

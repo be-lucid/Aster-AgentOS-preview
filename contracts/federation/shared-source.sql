@@ -1,0 +1,14 @@
+CREATE TABLE IF NOT EXISTS shared_fixtures(business_key TEXT PRIMARY KEY,parameters_digest TEXT NOT NULL,body BLOB NOT NULL);
+CREATE TABLE IF NOT EXISTS shared_gates(claim_id TEXT PRIMARY KEY,business_key TEXT NOT NULL,fence INTEGER NOT NULL CHECK(fence>0),state TEXT NOT NULL CHECK(state IN('ACTIVE','FROZEN')),spec BLOB NOT NULL,revision INTEGER NOT NULL CHECK(revision>=0),UNIQUE(business_key,fence));
+CREATE UNIQUE INDEX IF NOT EXISTS one_active_shared_gate ON shared_gates(business_key) WHERE state='ACTIVE';
+CREATE TABLE IF NOT EXISTS shared_invocations(invocation_id TEXT PRIMARY KEY,claim_id TEXT NOT NULL REFERENCES shared_gates,request_digest TEXT NOT NULL,state TEXT NOT NULL CHECK(state IN('ACCEPTED','FINAL')),body BLOB NOT NULL,UNIQUE(claim_id));
+CREATE TABLE IF NOT EXISTS shared_effects(effect_id TEXT PRIMARY KEY,business_key TEXT NOT NULL UNIQUE,invocation_id TEXT NOT NULL UNIQUE REFERENCES shared_invocations,body BLOB NOT NULL);
+CREATE TABLE IF NOT EXISTS shared_bills(bill_id TEXT PRIMARY KEY,invocation_id TEXT NOT NULL UNIQUE REFERENCES shared_invocations,amount INTEGER NOT NULL CHECK(amount>=0),unit TEXT NOT NULL,finality INTEGER NOT NULL CHECK(finality=1),body BLOB NOT NULL);
+CREATE TRIGGER IF NOT EXISTS gate_identity BEFORE UPDATE ON shared_gates WHEN NEW.business_key<>OLD.business_key OR NEW.fence<>OLD.fence OR NEW.spec<>OLD.spec OR OLD.state='FROZEN' AND NEW.state<>'FROZEN' BEGIN SELECT RAISE(ABORT,'immutable/frozen shared gate'); END;
+CREATE TRIGGER IF NOT EXISTS gate_no_delete BEFORE DELETE ON shared_gates BEGIN SELECT RAISE(ABORT,'retain gate'); END;
+CREATE TRIGGER IF NOT EXISTS shared_effect_no_update BEFORE UPDATE ON shared_effects BEGIN SELECT RAISE(ABORT,'immutable effect'); END;
+CREATE TRIGGER IF NOT EXISTS shared_effect_no_delete BEFORE DELETE ON shared_effects BEGIN SELECT RAISE(ABORT,'retain original effect'); END;
+CREATE TRIGGER IF NOT EXISTS shared_bill_no_update BEFORE UPDATE ON shared_bills BEGIN SELECT RAISE(ABORT,'immutable original bill'); END;
+CREATE TRIGGER IF NOT EXISTS shared_bill_no_delete BEFORE DELETE ON shared_bills BEGIN SELECT RAISE(ABORT,'retain original bill'); END;
+CREATE TRIGGER IF NOT EXISTS shared_fixture_no_update BEFORE UPDATE ON shared_fixtures BEGIN SELECT RAISE(ABORT,'immutable source fixture'); END;
+CREATE TRIGGER IF NOT EXISTS shared_fixture_no_delete BEFORE DELETE ON shared_fixtures BEGIN SELECT RAISE(ABORT,'retain source fixture'); END;

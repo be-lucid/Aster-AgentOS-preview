@@ -1,0 +1,10 @@
+//! One absolute budget across connect, all writes and all reads; no timeout reset.
+use std::{net::{TcpStream,SocketAddr},time::{Instant,Duration},io::{Read,Write}};
+fn remaining(deadline:Instant)->Result<Duration,String>{deadline.checked_duration_since(Instant::now()).filter(|d|!d.is_zero()).ok_or("TRANSPORT_DEADLINE".into())}
+pub fn connect(address:&SocketAddr,deadline:Instant)->Result<TcpStream,String>{TcpStream::connect_timeout(address,remaining(deadline)?).map_err(|_|"TRANSPORT_UNKNOWN".into())}
+pub fn write(socket:&mut TcpStream,raw:&[u8],deadline:Instant)->Result<(),String>{let mut rest=raw;while !rest.is_empty(){socket.set_write_timeout(Some(remaining(deadline)?)).map_err(|_|"TRANSPORT_UNKNOWN")?;let n=socket.write(rest).map_err(|_|"TRANSPORT_UNKNOWN")?;if n==0{return Err("TRANSPORT_UNKNOWN".into());}rest=&rest[n..];}remaining(deadline)?;Ok(())}
+pub fn read(socket:&mut TcpStream,limit:usize,deadline:Instant)->Result<Vec<u8>,String>{let mut raw=Vec::new();loop{socket.set_read_timeout(Some(remaining(deadline)?)).map_err(|_|"TRANSPORT_UNKNOWN")?;let mut chunk=[0;8192];let n=socket.read(&mut chunk).map_err(|_|"TRANSPORT_UNKNOWN")?;if n==0{remaining(deadline)?;return Ok(raw);}if raw.len()+n>limit{return Err("FRAME_LIMIT".into());}raw.extend_from_slice(&chunk[..n]);}}
+#[cfg(test)] mod tests{use super::*;use std::{net::TcpListener,thread};
+ #[test] fn trickle_does_not_extend_budget(){let listener=TcpListener::bind("127.0.0.1:0").unwrap();let address=listener.local_addr().unwrap();let worker=thread::spawn(move||{let(mut s,_)=listener.accept().unwrap();for _ in 0..8{if s.write_all(b"x").is_err(){break;}thread::sleep(Duration::from_millis(25));}});let start=Instant::now();let end=start+Duration::from_millis(90);let mut s=connect(&address,end).unwrap();assert!(read(&mut s,1024,end).is_err());assert!(start.elapsed()<Duration::from_millis(500));drop(s);worker.join().unwrap();}
+ #[test] fn expired_budget_prevents_connect(){assert!(connect(&"127.0.0.1:1".parse().unwrap(),Instant::now()).is_err());}
+}

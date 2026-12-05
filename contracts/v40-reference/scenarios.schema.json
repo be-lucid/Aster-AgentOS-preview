@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "V40-REF-WIN1 R/P fixture candidate",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "profileRef", "clockOrigin", "riskReview", "syntheticPurchase"],
+  "properties": {
+    "schemaVersion": {"const": "1"},
+    "profileRef": {"const": "V40-REF-WIN1"},
+    "clockOrigin": {"const": "2026-11-10T00:00:00Z"},
+    "riskReview": {"$ref": "#/$defs/riskReview"},
+    "syntheticPurchase": {"$ref": "#/$defs/syntheticPurchase"}
+  },
+  "$defs": {
+    "count": {"type": "string", "maxLength": 19, "pattern": "^(0|[1-9][0-9]*)(?![\\s\\S])"},
+    "identifier": {"type": "string", "maxLength": 64, "pattern": "^[A-Za-z0-9][A-Za-z0-9-]*(?![\\s\\S])"},
+    "resource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["supplier", "sku"],
+      "properties": {"supplier": {"$ref": "#/$defs/identifier"}, "sku": {"$ref": "#/$defs/identifier"}}
+    },
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "quantity", "purpose"],
+      "properties": {
+        "version": {"$ref": "#/$defs/identifier"},
+        "quantity": {"$ref": "#/$defs/count"},
+        "purpose": {"enum": ["inventory-observation", "supplier-statement"]}
+      }
+    },
+    "riskReview": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "contract", "resource", "roles", "demand", "inventory", "supplierStatement",
+        "expectedShortfall", "verificationObligation", "limits"
+      ],
+      "properties": {
+        "contract": {"const": "risk-review/1"},
+        "resource": {"$ref": "#/$defs/resource"},
+        "roles": {
+          "type": "object",
+          "propertyNames": {"enum": ["owner", "runner", "coordinator", "reviewer", "acceptor", "inventorySource"]},
+          "required": ["owner", "runner", "coordinator", "reviewer", "acceptor", "inventorySource"],
+          "additionalProperties": {"$ref": "#/$defs/identifier"}
+        },
+        "demand": {"$ref": "#/$defs/count"},
+        "inventory": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/observation",
+            "properties": {"purpose": {"const": "inventory-observation"}}
+          }
+        },
+        "supplierStatement": {
+          "$ref": "#/$defs/observation",
+          "properties": {"purpose": {"const": "supplier-statement"}}
+        },
+        "expectedShortfall": {"$ref": "#/$defs/count"},
+        "verificationObligation": {"const": "VO-R1"},
+        "limits": {
+          "type": "object",
+          "propertyNames": {"enum": [
+            "executionSeconds", "candidateRounds", "noProgressRounds", "roundSeconds", "coordinatorSeconds",
+            "inventoryObservationSeconds", "waitSeconds", "scanIntervalMaxSeconds", "inventoryReads",
+            "runtimeModelCalls", "serviceInferenceCalls", "unitsPerRead", "unitsPerRuntimeModelCall",
+            "totalExecutionUnits", "deliveryDecisionSeconds"
+          ]},
+          "minProperties": 15,
+          "additionalProperties": {"$ref": "#/$defs/count"}
+        }
+      }
+    },
+    "syntheticPurchase": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "contract", "resource", "roles", "requisition", "approvalLot", "operation", "conflictKey",
+        "quantity", "quote", "exactAmount", "executeReserve", "originalQueryBudget",
+        "verificationObligation", "dependencyValidity", "limits"
+      ],
+      "properties": {
+        "contract": {"const": "synthetic-purchase/1"},
+        "resource": {"$ref": "#/$defs/resource"},
+        "roles": {
+          "type": "object",
+          "propertyNames": {"enum": ["owner", "approver", "runner", "recoveryOperator", "acceptor", "sourceSigner", "billingSigner"]},
+          "required": ["owner", "approver", "runner", "recoveryOperator", "acceptor", "sourceSigner", "billingSigner"],
+          "additionalProperties": {"$ref": "#/$defs/identifier"}
+        },
+        "requisition": {"$ref": "#/$defs/identifier"},
+        "approvalLot": {"$ref": "#/$defs/identifier"},
+        "operation": {"const": "CREATE_ORDER"},
+        "conflictKey": {"const": ["tenant", "domain", "caseRunId", "requisition", "approvalLot", "operation"]},
+        "quantity": {"$ref": "#/$defs/count"},
+        "quote": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["ref", "revision", "changedRevision", "currency", "unitPrice", "conditionCapabilityRequired"],
+          "properties": {
+            "ref": {"$ref": "#/$defs/identifier"},
+            "revision": {"$ref": "#/$defs/count"},
+            "changedRevision": {"$ref": "#/$defs/count"},
+            "currency": {"const": "TEST"},
+            "unitPrice": {"$ref": "#/$defs/count"},
+            "conditionCapabilityRequired": {"const": true}
+          }
+        },
+        "exactAmount": {"$ref": "#/$defs/count"},
+        "executeReserve": {"$ref": "#/$defs/count"},
+        "originalQueryBudget": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["maxQueries", "unitsPerQuery", "totalUnits"],
+          "properties": {
+            "maxQueries": {"$ref": "#/$defs/count"},
+            "unitsPerQuery": {"$ref": "#/$defs/count"},
+            "totalUnits": {"$ref": "#/$defs/count"}
+          }
+        },
+        "verificationObligation": {"const": "VO-P1"},
+        "dependencyValidity": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "adoptedRiskOutcome", "riskVerificationPass", "consumerContract",
+            "preciseApprovalAndExecutionWindow", "originalQuote", "admissionOnlySupplement"
+          ],
+          "properties": {
+            "adoptedRiskOutcome": {"const": ["B_ADMISSION", "D_CONSUMPTION"]},
+            "riskVerificationPass": {"const": ["B_ADMISSION", "D_CONSUMPTION"]},
+            "consumerContract": {"const": ["B_ADMISSION"]},
+            "preciseApprovalAndExecutionWindow": {"const": ["B_ADMISSION", "D_CONSUMPTION"]},
+            "originalQuote": {"const": ["SOURCE_COMMIT"]},
+            "admissionOnlySupplement": {"const": ["B_ADMISSION"]}
+          }
+        },
+        "limits": {
+          "type": "object",
+          "propertyNames": {"enum": ["executionSeconds", "sendGrantMaxSeconds", "originalDispositionSeconds", "deliveryDecisionSeconds"]},
+          "required": ["executionSeconds", "sendGrantMaxSeconds", "originalDispositionSeconds", "deliveryDecisionSeconds"],
+          "additionalProperties": {"$ref": "#/$defs/count"}
+        }
+      }
+    }
+  }
+}

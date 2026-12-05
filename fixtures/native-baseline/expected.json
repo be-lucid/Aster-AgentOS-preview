@@ -1,0 +1,11 @@
+{
+  "scope": "DETERMINISTIC_SYNTHETIC_MODEL_NATIVE_TOOL_BASELINE",
+  "office": {"totalMinor": "60", "decision": "REPORT_ONLY"},
+  "procurement": {"totalMinor": "240", "supplier": "supplier-a", "decision": "PROPOSE_ONLY"},
+  "readCount": 5,
+  "searchCount": 3,
+  "modelCallsPerSample": 9,
+  "invocationDeadlineMs": 5000,
+  "samplesPerScenario": 2,
+  "notTested": ["inference quality with a real model", "native wait/resume", "native cancellation", "AgentOS managed comparison", "production performance"]
+}
