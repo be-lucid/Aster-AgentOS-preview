@@ -1,4 +1,4 @@
-# AgentOS-DEMO C67 source preview
+# Aster AgentOS source preview
 
 [中文](README.zh-CN.md) · [User guide](docs/USER-GUIDE.md) · [Build](docs/BUILD.md) · [Architecture](docs/ARCHITECTURE.md)
 
