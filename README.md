@@ -1,4 +1,4 @@
-# Aster AgentOS source preview
+# Aster AgentOS source preview v0.1.0
 
 [中文](README.zh-CN.md) · [User guide](docs/USER-GUIDE.md) · [Build](docs/BUILD.md) · [Architecture](docs/ARCHITECTURE.md)
 
